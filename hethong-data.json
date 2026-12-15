@@ -1,0 +1,3514 @@
+{
+ "cards": [
+  {
+   "id": "linux",
+   "type": "legend",
+   "icon": "🐧",
+   "hook": "Năm 21 tuổi, một sinh viên viết hệ điều hành \"cho vui\". Giờ nó chạy trên 100% top 500 siêu máy tính.",
+   "title": "Linux: dự án \"chỉ là hobby\"",
+   "story": "Năm 1991, Linus Torvalds, sinh viên Đại học Helsinki, đăng lên một diễn đàn rằng mình đang viết một hệ điều hành, \"just a hobby, won't be big and professional\". Anh public code sớm, người khác vào dùng, báo lỗi rồi gửi patch. Hiện nay Linux chạy trên đa số server, mọi điện thoại Android và toàn bộ top 500 siêu máy tính.",
+   "flow": [
+    "Tò mò: OS chạy thế nào?",
+    "Tự viết bản nhỏ nhất",
+    "Public sớm cho người khác dùng",
+    "Nhận feedback, sửa",
+    "Cộng đồng lớn dần"
+   ],
+   "lesson": "Người giỏi không đợi \"đủ giỏi\" rồi mới làm. Họ làm bản nhỏ, public sớm và lớn lên nhờ feedback.",
+   "quest": "Push project đang làm lên GitHub ở chế độ public, kèm README 5 dòng: nó là gì, chạy thế nào, ảnh chụp màn hình."
+  },
+  {
+   "id": "git",
+   "type": "legend",
+   "icon": "🌳",
+   "hook": "Git bắt đầu được viết ngày 3/4/2005. Chỉ 4 ngày sau, nó đã tự quản lý được code của chính mình.",
+   "title": "Git: sinh ra từ nỗi đau thật",
+   "story": "Năm 2005, cộng đồng Linux mất quyền dùng miễn phí công cụ quản lý source BitKeeper. Linus Torvalds tự viết công cụ mới, và chỉ vài ngày sau Git đã self-hosting, tức là dùng Git để quản lý chính code của Git. Thiết kế cốt lõi: mỗi commit là một snapshot toàn bộ project, không phải một bản diff.",
+   "flow": [
+    "Gặp vấn đề thật",
+    "Chốt yêu cầu: nhanh, phân tán",
+    "Build bản tối thiểu",
+    "Tự dùng hằng ngày (dogfooding)"
+   ],
+   "lesson": "Tool tốt nhất thường sinh ra từ một nỗi đau có thật mà chính người làm phải chịu mỗi ngày.",
+   "quest": "Ghi ra 1 việc lặp đi lặp lại ở công ty mà anh thấy phiền nhất (ví dụ nhập Excel tay). Phác 3 bước để tool hóa nó."
+  },
+  {
+   "id": "javascript",
+   "type": "legend",
+   "icon": "⚡",
+   "hook": "Ngôn ngữ anh code mỗi ngày được tạo ra trong 10 ngày, và vẫn mang vết sẹo của 10 ngày đó tới hôm nay.",
+   "title": "JavaScript: 10 ngày, 30 năm",
+   "story": "Tháng 5/1995, Brendan Eich ở Netscape tạo ra bản đầu của JavaScript trong khoảng 10 ngày vì công ty cần ship gấp. Ngôn ngữ chạy được ngay, nhưng vài quyết định vội như typeof null === 'object' hay ép kiểu với == vẫn còn tới hôm nay, vì sửa sẽ làm vỡ hàng triệu website.",
+   "flow": [
+    "Deadline gấp",
+    "Ship nhanh bản chạy được",
+    "Hàng triệu người dùng",
+    "Không thể sửa lỗi thiết kế"
+   ],
+   "lesson": "Ship nhanh có giá trị, nhưng một số quyết định sẽ sống rất lâu: public API, DB schema, tên field. Những chỗ đó đáng để chậm lại suy nghĩ.",
+   "quest": "Mở 1 bảng DB hoặc 1 API anh từng thiết kế. Tìm 1 tên field hoặc kiểu dữ liệu mà giờ anh muốn đổi, ghi lại lý do."
+  },
+  {
+   "id": "python",
+   "type": "legend",
+   "icon": "🐍",
+   "hook": "Python bắt đầu là một dự án giết thời gian trong kỳ nghỉ Giáng sinh năm 1989.",
+   "title": "Python: dự án kỳ nghỉ",
+   "story": "Guido van Rossum muốn có việc để làm trong tuần lễ Giáng sinh năm 1989, nên bắt đầu viết một ngôn ngữ mới và đặt tên theo show hài Monty Python. Ông kiên trì phát triển nó suốt nhiều năm. Ngày nay Python là ngôn ngữ chính của AI và data.",
+   "flow": [
+    "Ý tưởng nhỏ",
+    "Bắt đầu ngay, không đợi",
+    "Kiên trì nhiều năm",
+    "Thành nền tảng của AI"
+   ],
+   "lesson": "Thứ tạo khác biệt không phải là có nhiều ý tưởng, mà là kiên trì với một ý tưởng đủ lâu.",
+   "quest": "Không mở project mới. Ghi 1 ý tưởng đang làm anh ngứa tay vào list \"để sau\", rồi làm 1 commit cho main quest."
+  },
+  {
+   "id": "vite",
+   "type": "legend",
+   "icon": "⚡",
+   "hook": "Vite, tool anh dùng mỗi ngày, ra đời vì một người chán cảnh ngồi chờ dev server khởi động.",
+   "title": "Vite: dám hỏi lại điều hiển nhiên",
+   "story": "Trước đây, dev server phải bundle toàn bộ project rồi mới chạy được, project càng lớn càng chờ lâu. Năm 2020, Evan You đặt câu hỏi: có thật sự cần bundle hết không? Trình duyệt hiện đại đã hiểu ES modules, nên Vite chỉ biên dịch đúng file mà trình duyệt yêu cầu. Dev server gần như khởi động tức thì. Khi build production, Vite vẫn bundle như bình thường.",
+   "flow": [
+    "Dev server chậm",
+    "Hỏi lại: có cần bundle hết?",
+    "Dùng native ES modules",
+    "Chỉ compile file được yêu cầu",
+    "Khởi động gần như tức thì"
+   ],
+   "lesson": "Đột phá thường đến từ việc hỏi lại một giả định mà ai cũng mặc nhiên chấp nhận. Muốn hỏi được thì phải hiểu tool chạy thế nào bên dưới.",
+   "quest": "Chạy npm run dev một project Vite, mở Network tab: thấy từng file .tsx được tải riêng lẻ. Rồi chạy npm run build và xem thư mục dist chỉ còn vài file. Ghi 3 dòng giải thích vì sao khác nhau."
+  },
+  {
+   "id": "redux",
+   "type": "legend",
+   "icon": "🔁",
+   "hook": "Redux ra đời vì một người cần demo \"du hành thời gian\" cho bài talk của mình.",
+   "title": "Redux: deadline là động lực",
+   "story": "Năm 2015, Dan Abramov chuẩn bị bài talk \"Hot Reloading with Time Travel\" ở React Europe. Để demo được việc tua lại state, anh viết một thư viện nhỏ dựa trên ý tưởng reducer. Thư viện đó là Redux, và nó trở thành chuẩn quản lý state của React suốt nhiều năm.",
+   "flow": [
+    "Hứa demo trước khán giả",
+    "Có deadline cứng",
+    "Build để kịp demo",
+    "Ra một thư viện lớn"
+   ],
+   "lesson": "Một deadline công khai trước mặt người khác là áp lực rất mạnh. Không ai quản lý thì tự tạo khán giả cho mình.",
+   "quest": "Nhắn cho 1 người bạn: \"Chủ nhật này mình demo cho bạn xem [tính năng X]\". Gửi ngay, đừng chỉ nghĩ."
+  },
+  {
+   "id": "nodejs",
+   "type": "legend",
+   "icon": "🟢",
+   "hook": "Người tạo ra Node.js từng lên sân khấu kể 10 điều ông hối hận về chính Node.",
+   "title": "Node.js: dám nhận sai",
+   "story": "Năm 2009, Ryan Dahl giới thiệu Node.js. Một trong những cảm hứng của ông là thanh tiến trình upload file trên Flickr: trình duyệt phải hỏi server liên tục chỉ để biết upload tới đâu. Ông muốn I/O không chặn (non-blocking). Năm 2018, ông có bài talk \"10 Things I Regret About Node.js\" rồi viết Deno để sửa những điều đó.",
+   "flow": [
+    "Thấy một chuyện bất tiện",
+    "Làm ra Node.js",
+    "Nhìn lại, nhận lỗi công khai",
+    "Làm lại tốt hơn (Deno)"
+   ],
+   "lesson": "Người giỏi review code cũ của mình một cách thẳng thắn. Biết mình sai ở đâu là dấu hiệu đã lên level.",
+   "quest": "Viết 3 dòng \"Điều mình hối hận\" về code của một project cũ, và với mỗi điều, nếu làm lại thì sẽ làm khác thế nào."
+  },
+  {
+   "id": "flappy",
+   "type": "legend",
+   "icon": "🐦",
+   "hook": "Một dev Việt làm game trong vài ngày, rồi nó đứng top App Store toàn thế giới.",
+   "title": "Flappy Bird: nhỏ mà hoàn chỉnh",
+   "story": "Nguyễn Hà Đông làm Flappy Bird trong vài ngày và phát hành năm 2013. Game chỉ có một thao tác là chạm, nhưng cảm giác chơi được chăm chút kỹ. Đầu năm 2014, nó đứng top bảng xếp hạng App Store và được cả thế giới nhắc tới.",
+   "flow": [
+    "Ý tưởng cực đơn giản",
+    "Làm xong trong vài ngày",
+    "Chăm chút cảm giác dùng",
+    "Ship"
+   ],
+   "lesson": "Một thứ nhỏ nhưng hoàn chỉnh và đã ship luôn thắng một thứ hoành tráng mà còn dang dở.",
+   "quest": "Chọn feature nhỏ nhất của main quest mà xong được trong hôm nay. Làm xong và commit hoặc deploy nó."
+  },
+  {
+   "id": "hopper",
+   "type": "legend",
+   "icon": "🐛",
+   "hook": "\"Bug\" đầu tiên được ghi nhận là một con bướm đêm thật, mắc kẹt trong máy tính năm 1947.",
+   "title": "Grace Hopper: debug có hệ thống",
+   "story": "Năm 1947, đội vận hành máy Harvard Mark II tìm thấy một con bướm đêm kẹt trong relay và dán nó vào sổ log với dòng \"First actual case of bug being found\". Grace Hopper là người làm câu chuyện này nổi tiếng. Bà cũng làm ra một trong những compiler đầu tiên (A-0, năm 1952), khi nhiều người vẫn tin máy tính chỉ biết làm toán.",
+   "flow": [
+    "Ghi nhận triệu chứng",
+    "Tìm đúng chỗ hỏng",
+    "Ghi log nguyên nhân",
+    "Sửa và phòng lặp lại"
+   ],
+   "lesson": "Debug giỏi là thói quen ghi chép: triệu chứng gì, nguyên nhân gốc là gì, sửa ra sao. Lần sau gặp lại sẽ nhanh gấp 10 lần.",
+   "quest": "Lần tới gặp bug, viết bug log 3 dòng: triệu chứng, nguyên nhân gốc, cách fix. Lưu vào 1 file bug-log.md."
+  },
+  {
+   "id": "instagram",
+   "type": "legend",
+   "icon": "📸",
+   "hook": "Instagram chỉ có 13 nhân viên khi được Facebook mua với giá 1 tỷ đô.",
+   "title": "Instagram: cắt bớt để thắng",
+   "story": "Instagram khởi đầu là Burbn, một app check-in có rất nhiều tính năng. Nhóm sáng lập thấy người dùng chỉ thực sự thích đăng ảnh, nên cắt gần hết phần còn lại và tập trung vào ảnh. Tháng 4/2012, Facebook mua Instagram với giá 1 tỷ đô, khi công ty mới có 13 người.",
+   "flow": [
+    "App nhiều tính năng",
+    "Đo xem user thích gì",
+    "Cắt bỏ phần còn lại",
+    "Làm thật tốt 1 thứ"
+   ],
+   "lesson": "Bớt tính năng mới là chỗ khó. Tập trung vào thứ người dùng thật sự cần thì đi nhanh hơn làm tất cả.",
+   "quest": "Liệt kê mọi feature dự định của main quest. Gạch bỏ một nửa, chỉ giữ những cái quan trọng nhất."
+  },
+  {
+   "id": "whatsapp",
+   "type": "legend",
+   "icon": "💬",
+   "hook": "WhatsApp được bán với giá 19 tỷ đô khi chỉ có khoảng 55 nhân viên.",
+   "title": "WhatsApp: chọn đúng tool",
+   "story": "Năm 2014, Facebook mua WhatsApp với giá khoảng 19 tỷ đô. Lúc đó app có hơn 400 triệu người dùng mỗi tháng nhưng công ty chỉ khoảng 55 người. Một lý do họ làm được là chọn Erlang, ngôn ngữ sinh ra cho hệ thống viễn thông cần chịu tải cao và gần như không được sập.",
+   "flow": [
+    "Hiểu bài toán (nhắn tin)",
+    "Chọn tech hợp bài toán",
+    "Team nhỏ vận hành",
+    "Scale hàng trăm triệu user"
+   ],
+   "lesson": "Chọn tech theo bài toán, không theo trend. Mỗi lựa chọn công nghệ đều nên trả lời được câu \"tại sao\".",
+   "quest": "Viết 3 dòng: tại sao công ty anh dùng Spring Boot + MySQL? Nếu được chọn lại từ đầu thì anh có đổi gì không, vì sao?"
+  },
+  {
+   "id": "svelte",
+   "type": "legend",
+   "icon": "🔥",
+   "hook": "Một người làm đồ họa cho báo đã tạo ra framework khiến dân frontend phải nghĩ lại cách làm việc.",
+   "title": "Svelte: background khác là lợi thế",
+   "story": "Rich Harris làm graphics editor ở báo The Guardian, chuyên làm các bài báo tương tác. Vì cần trang tải thật nhanh, anh tạo ra Svelte (2016): một framework xử lý phần lớn công việc lúc compile thay vì chạy ở trình duyệt. Góc nhìn từ nghề làm báo giúp anh thấy điều mà người khác bỏ qua.",
+   "flow": [
+    "Background khác thường",
+    "Thấy vấn đề người khác bỏ qua",
+    "Giải pháp mới (compile-time)",
+    "Ảnh hưởng cả cộng đồng"
+   ],
+   "lesson": "Background khác thường là vũ khí. Dân QA chuyển sang dev nhìn ra edge case mà dev thuần thường bỏ sót.",
+   "quest": "Dùng mắt QA: viết test case cho 1 feature của anh, gồm 3 happy path và 3 edge case (rỗng, quá dài, bấm 2 lần...)."
+  },
+  {
+   "id": "typescript",
+   "type": "legend",
+   "icon": "🔷",
+   "hook": "Người tạo ra TypeScript trước đó đã làm Turbo Pascal, Delphi và C#.",
+   "title": "TypeScript: 40 năm một nghề",
+   "story": "Anders Hejlsberg viết Turbo Pascal từ đầu thập niên 1980, sau đó dẫn dắt Delphi, rồi là kiến trúc sư chính của C#. Năm 2012, ông cùng đội ở Microsoft ra mắt TypeScript. Bốn thập kỷ chỉ đào sâu một mảng: ngôn ngữ lập trình và compiler.",
+   "flow": [
+    "Chọn 1 mảng",
+    "Đào sâu nhiều năm",
+    "Mỗi sản phẩm tốt hơn cái trước",
+    "Thành chuyên gia đỉnh cao"
+   ],
+   "lesson": "Đi sâu một mảng lâu dài đánh bại việc nhảy từ mảng này sang mảng khác.",
+   "quest": "Bật \"strict\": true cho 1 module trong project TypeScript của anh và sửa hết lỗi type xuất hiện."
+  },
+  {
+   "id": "www",
+   "type": "legend",
+   "icon": "🌐",
+   "hook": "Sếp đọc bản đề xuất World Wide Web và ghi lên bìa: \"Mơ hồ, nhưng thú vị\".",
+   "title": "Web: bắt đầu từ một đề xuất",
+   "story": "Năm 1989, Tim Berners-Lee ở CERN viết bản đề xuất \"Information Management: A Proposal\". Sếp của anh, Mike Sendall, ghi lên bìa \"Vague but exciting...\" và cho phép làm tiếp. Năm 1991, website đầu tiên chạy trên mạng.",
+   "flow": [
+    "Thấy vấn đề ở nơi làm việc",
+    "Viết đề xuất ngắn",
+    "Được cho phép thử",
+    "Làm demo chạy được"
+   ],
+   "lesson": "Ý tưởng ban đầu thường mơ hồ. Cứ viết ra, đưa cho người khác xem, rồi làm demo nhỏ.",
+   "quest": "Viết đề xuất 5 dòng cho 1 cải tiến ở công ty: vấn đề, giải pháp, lợi ích, công sức ước tính, bước đầu tiên."
+  },
+  {
+   "id": "frame",
+   "type": "fact",
+   "icon": "🎞️",
+   "hook": "Có thể bạn chưa biết: để mượt 60fps, mỗi frame anh chỉ có khoảng 16,7ms cho cả JS, layout lẫn paint.",
+   "title": "Ngân sách 16,7ms mỗi frame",
+   "story": "1000ms chia 60 frame ra khoảng 16,7ms mỗi frame. Trong khoảng đó trình duyệt phải chạy JS, tính style, layout, paint và composite. Một task JS chạy quá 50ms được gọi là long task, và đó là lúc UI bắt đầu giật, click bị trễ.",
+   "flow": [
+    "JavaScript",
+    "Style",
+    "Layout",
+    "Paint",
+    "Composite"
+   ],
+   "lesson": "Muốn UI mượt thì chia nhỏ việc nặng, tránh đọc layout ngay sau khi ghi (layout thrashing), và animate bằng transform/opacity.",
+   "quest": "Mở Chrome DevTools > Performance, record 5 giây khi dùng app của anh. Tìm 1 long task (góc đỏ) và xem hàm nào gây ra."
+  },
+  {
+   "id": "eventloop",
+   "type": "fact",
+   "icon": "🔄",
+   "hook": "log('A'); setTimeout(()=>log('B')); Promise.resolve().then(()=>log('C')); log('D'). In ra thứ tự nào?",
+   "title": "Event loop: microtask chạy trước",
+   "story": "Đáp án: A, D, C, B. Code đồng bộ chạy hết trước (A, D). Sau đó trình duyệt xả toàn bộ microtask queue, nơi chứa Promise (C). Chỉ khi đó mới tới macrotask như setTimeout (B), kể cả khi delay là 0.",
+   "flow": [
+    "Call stack chạy code đồng bộ",
+    "Xả hết microtask (Promise)",
+    "Render nếu cần",
+    "Lấy 1 macrotask (setTimeout)"
+   ],
+   "lesson": "setTimeout(fn, 0) không có nghĩa là chạy ngay. Hiểu thứ tự này giúp đọc được bug async và trả lời câu phỏng vấn kinh điển.",
+   "quest": "Tự viết 1 đoạn trộn setTimeout, Promise.then và async/await. Đoán output ra giấy trước rồi mới chạy để kiểm tra."
+  },
+  {
+   "id": "typeofnull",
+   "type": "fact",
+   "icon": "🕳️",
+   "hook": "Có thể bạn chưa biết: typeof null === 'object' là một bug từ bản JavaScript đầu tiên và không bao giờ được sửa.",
+   "title": "typeof null: bug sống 30 năm",
+   "story": "Trong bản cài đặt đầu tiên, mỗi giá trị JS mang một type tag, và tag của object là 0. Null được biểu diễn bằng con trỏ null, cũng toàn số 0, nên typeof null trả về 'object'. Đã có đề xuất sửa, nhưng bị từ chối vì sẽ làm vỡ quá nhiều website.",
+   "flow": [
+    "Type tag object = 0",
+    "null = con trỏ 0",
+    "typeof null → 'object'",
+    "Sửa sẽ vỡ web, nên giữ nguyên"
+   ],
+   "lesson": "Muốn kiểm tra object thì phải loại null ra trước: value !== null && typeof value === 'object'.",
+   "quest": "Viết hàm isPlainObject(v) trả true chỉ với object thường (không phải null, array hay Date). Test với 6 giá trị khác nhau."
+  },
+  {
+   "id": "float",
+   "type": "fact",
+   "icon": "🧮",
+   "hook": "0.1 + 0.2 === 0.3 trả về false. Nếu app tính tiền bằng double thì sớm muộn cũng lệch.",
+   "title": "0.1 + 0.2 ≠ 0.3",
+   "story": "Số thực được lưu theo chuẩn IEEE 754 ở hệ nhị phân, và 0.1 không biểu diễn chính xác được ở hệ 2, giống như 1/3 không viết hết được ở hệ 10. Kết quả là 0.1 + 0.2 = 0.30000000000000004. Ngôn ngữ nào dùng float/double cũng bị như vậy, kể cả Java.",
+   "flow": [
+    "Số thập phân",
+    "Đổi sang nhị phân",
+    "Bị làm tròn",
+    "Sai số tích lũy"
+   ],
+   "lesson": "Tiền tệ thì lưu bằng số nguyên (đơn vị nhỏ nhất) hoặc BigDecimal trong Java, và DECIMAL trong MySQL. Đừng dùng double hay FLOAT.",
+   "quest": "Tìm trong code công ty 1 chỗ tính tiền hoặc số lượng. Kiểm tra nó dùng double hay BigDecimal, cột DB là DECIMAL hay DOUBLE."
+  },
+  {
+   "id": "cors",
+   "type": "fact",
+   "icon": "🛂",
+   "hook": "Có thể bạn chưa biết: CORS do trình duyệt chặn chứ không phải server. Postman gọi được là vì vậy.",
+   "title": "CORS: người gác cổng là trình duyệt",
+   "story": "Với request đơn giản, server vẫn nhận và xử lý bình thường. Trình duyệt mới là bên quyết định có cho JavaScript đọc response hay không, dựa vào header Access-Control-Allow-Origin. Với request \"không đơn giản\" (có header custom, dùng PUT/DELETE...), trình duyệt gửi trước một request OPTIONS gọi là preflight; preflight bị từ chối thì request thật không được gửi.",
+   "flow": [
+    "JS gọi fetch sang domain khác",
+    "Trình duyệt gửi OPTIONS (preflight)",
+    "Server trả header Allow-*",
+    "Trình duyệt cho hoặc chặn JS đọc"
+   ],
+   "lesson": "Lỗi CORS phải sửa ở header phía server (ví dụ cấu hình CORS trong Spring), không sửa ở frontend.",
+   "quest": "Mở Network tab, tìm 1 request OPTIONS preflight trong app của anh. Đọc các header Access-Control-* của request và response."
+  },
+  {
+   "id": "jwt",
+   "type": "fact",
+   "icon": "🔓",
+   "hook": "Có thể bạn chưa biết: JWT chỉ được encode chứ không mã hóa. Ai cầm token cũng đọc được payload.",
+   "title": "JWT: ai cũng đọc được",
+   "story": "JWT gồm 3 phần header.payload.signature. Hai phần đầu chỉ là base64url, nên decode là đọc được ngay. Signature chỉ đảm bảo token không bị sửa, không giấu nội dung. Vì vậy tuyệt đối không bỏ password hay dữ liệu nhạy cảm vào payload.",
+   "flow": [
+    "Header (base64url)",
+    "Payload (base64url)",
+    "Signature = ký(header + payload)",
+    "Server verify chữ ký"
+   ],
+   "lesson": "Signature dùng để chống giả mạo, không dùng để che giấu. Đừng dán token thật lên các website lạ để decode.",
+   "quest": "Trong console trình duyệt, decode payload 1 JWT ở môi trường dev của anh: JSON.parse(atob(t.split('.')[1].replace(/-/g,'+').replace(/_/g,'/')))."
+  },
+  {
+   "id": "transactional",
+   "type": "fact",
+   "icon": "🪞",
+   "hook": "Gọi this.save() có @Transactional ngay trong cùng một class? Transaction sẽ không hề được mở.",
+   "title": "@Transactional và self-invocation",
+   "story": "Spring tạo transaction thông qua một proxy bọc quanh bean. Khi class khác gọi vào thì đi qua proxy nên có transaction. Nhưng nếu một method gọi method @Transactional khác trong cùng class bằng this, lời gọi đi thẳng vào object thật, bỏ qua proxy, và không có transaction nào cả.",
+   "flow": [
+    "Controller gọi service",
+    "Proxy mở transaction",
+    "service.a() gọi this.b()",
+    "b() đi vòng qua proxy, không có transaction"
+   ],
+   "lesson": "Đây là câu hỏi phỏng vấn Spring kinh điển. Cách sửa: tách method sang bean khác hoặc đặt @Transactional ở method được gọi từ bên ngoài.",
+   "quest": "Tìm trong code công ty 1 chỗ method gọi this.method() mà method được gọi có @Transactional. Ghi lại xem nó có bug này không."
+  },
+  {
+   "id": "nplus1",
+   "type": "fact",
+   "icon": "🐌",
+   "hook": "Một API list 100 đơn hàng có thể đang bắn 101 câu SQL mà anh không hề biết.",
+   "title": "N+1 query",
+   "story": "Với JPA/Hibernate, khi load 100 Order rồi gọi order.getItems() trong vòng lặp, lazy loading sẽ chạy thêm 1 query cho mỗi order: 1 query lấy danh sách cộng 100 query con. Data ít thì không thấy gì, lên production data thật là API chậm hẳn.",
+   "flow": [
+    "1 query lấy 100 order",
+    "Lặp từng order",
+    "Mỗi order thêm 1 query",
+    "Tổng cộng 101 query"
+   ],
+   "lesson": "Sửa bằng JOIN FETCH, @EntityGraph hoặc batch fetching. Luôn đếm số query của các API trả về danh sách.",
+   "quest": "Bật spring.jpa.show-sql=true, gọi 1 API list ở máy dev và đếm xem có bao nhiêu câu SQL được in ra."
+  },
+  {
+   "id": "index",
+   "type": "fact",
+   "icon": "📇",
+   "hook": "Query chậm 3 giây có thể còn 3ms chỉ nhờ một dòng CREATE INDEX.",
+   "title": "Index: mục lục của database",
+   "story": "Không có index, MySQL phải đọc từng dòng (full table scan), giống tìm một từ mà lật hết cuốn sách. Index B+Tree giống phần mục lục, nhảy thẳng tới đúng chỗ. Đổi lại, mỗi index làm thao tác ghi chậm hơn một chút và tốn thêm dung lượng.",
+   "flow": [
+    "Query có WHERE / JOIN",
+    "Có index? Nhảy thẳng tới dòng cần",
+    "Không có? Quét toàn bảng",
+    "EXPLAIN cho biết nó đang làm gì"
+   ],
+   "lesson": "Trong EXPLAIN, type = ALL nghĩa là đang quét toàn bảng. Index các cột hay dùng trong WHERE, JOIN và ORDER BY.",
+   "quest": "Chạy EXPLAIN cho 1 query thật ở công ty (trên DB dev). Ghi lại cột type, key và rows."
+  },
+  {
+   "id": "reactkey",
+   "type": "fact",
+   "icon": "🔑",
+   "hook": "Dùng index làm key trong React list có thể khiến ô input hiện chữ của dòng khác.",
+   "title": "key={index} và bug khó thấy",
+   "story": "React dùng key để biết phần tử nào là phần tử nào giữa các lần render. Nếu key là index, khi chèn thêm một item lên đầu list, mọi item bị lệch index nên React gán nhầm state, ví dụ chữ đang gõ trong input hay checkbox, sang item khác.",
+   "flow": [
+    "List dùng key = index",
+    "Chèn item lên đầu list",
+    "Index của mọi item bị lệch",
+    "State gắn nhầm item"
+   ],
+   "lesson": "Dùng id ổn định (id từ DB) làm key. key = index chỉ an toàn khi list không bao giờ thêm, xóa hay đổi thứ tự.",
+   "quest": "Tạo 1 list có input với key=index, gõ chữ vào dòng đầu rồi thêm item lên đầu list để tận mắt thấy bug. Sau đó sửa bằng id."
+  },
+  {
+   "id": "strictmode",
+   "type": "fact",
+   "icon": "👯",
+   "hook": "useEffect của anh chạy 2 lần ở môi trường dev? Đó không phải bug. React cố ý làm vậy.",
+   "title": "StrictMode chạy effect 2 lần",
+   "story": "Từ React 18, ở môi trường development, StrictMode cố ý mount, unmount rồi mount lại component để effect chạy hai lần. Mục đích là lộ ra những effect thiếu hàm cleanup, như quên hủy subscription, interval hay request. Ở production, effect chỉ chạy một lần.",
+   "flow": [
+    "Mount",
+    "Unmount giả lập (gọi cleanup)",
+    "Mount lại",
+    "Thiếu cleanup thì lộ bug"
+   ],
+   "lesson": "Đừng tắt StrictMode để \"sửa\". Hãy viết cleanup đúng: clearInterval, removeEventListener, AbortController cho fetch.",
+   "quest": "Tìm 1 useEffect có fetch trong code của anh và thêm AbortController để hủy request trong hàm cleanup."
+  },
+  {
+   "id": "tcp14kb",
+   "type": "fact",
+   "icon": "📦",
+   "hook": "Có thể bạn chưa biết: trang dưới khoảng 14KB có thể tải xong ngay trong lượt round-trip đầu tiên.",
+   "title": "Quy tắc 14KB",
+   "story": "Khi mới kết nối, TCP chưa biết mạng mạnh tới đâu nên chỉ gửi một lượng nhỏ trước (slow start). Thường là 10 gói, khoảng 14KB. Phần HTML và CSS quan trọng nằm gọn trong 14KB đầu thì trình duyệt có thể bắt đầu vẽ sớm hơn một vòng đi về mạng.",
+   "flow": [
+    "Mở kết nối TCP",
+    "Gửi đợt đầu khoảng 14KB",
+    "Chờ ACK",
+    "Mỗi đợt sau gửi nhiều hơn"
+   ],
+   "lesson": "Ưu tiên giữ nhỏ phần quan trọng nhất (HTML + CSS above-the-fold). Đó là lý do người ta inline critical CSS.",
+   "quest": "Mở Network tab trên portfolio của anh, xem kích thước (đã nén) của file HTML và CSS chính. Có dưới 14KB không?"
+  },
+  {
+   "id": "gitsnapshot",
+   "type": "fact",
+   "icon": "📸",
+   "hook": "Có thể bạn chưa biết: Git không lưu diff. Mỗi commit là một snapshot toàn bộ project.",
+   "title": "Git lưu snapshot, không lưu diff",
+   "story": "Mỗi commit trỏ tới một tree chứa toàn bộ file tại thời điểm đó. File nào không đổi thì Git chỉ trỏ lại blob cũ nên không tốn thêm chỗ. Còn diff mà anh thấy là do Git tính ra lúc hiển thị, khi so hai snapshot với nhau.",
+   "flow": [
+    "commit",
+    "tree (thư mục)",
+    "blob (nội dung file)",
+    "file không đổi thì dùng lại blob cũ"
+   ],
+   "lesson": "Hiểu snapshot thì branch, rebase hay reset không còn đáng sợ: chúng chỉ là con trỏ di chuyển giữa các snapshot.",
+   "quest": "Trong 1 repo, chạy git cat-file -p HEAD rồi git cat-file -p cho hash của tree để tự tay đi xem bên trong một commit."
+  },
+  {
+   "id": "r-deploy",
+   "type": "road",
+   "icon": "🚀",
+   "hook": "Muốn deploy app lên production lần đầu? Đây là 6 thứ anh cần.",
+   "title": "Muốn deploy lần đầu thì cần gì",
+   "story": "Deploy không phải phép màu. Đó là một chuỗi bước rõ ràng: code nằm trên Git, build ra file tĩnh hoặc bundle, cấu hình biến môi trường, đẩy lên hosting, trỏ domain, và biết đọc log khi có lỗi. Làm một lần trọn vẹn là anh hiểu hơn đọc 10 bài viết.",
+   "flow": [
+    "Git + GitHub",
+    "Build (npm run build)",
+    "Env variables",
+    "Hosting (Vercel)",
+    "Domain / DNS",
+    "Đọc logs khi lỗi"
+   ],
+   "lesson": "Production dạy những thứ dev environment không dạy được: env, cache, lỗi chỉ xảy ra khi đã deploy, và user thật.",
+   "quest": "Deploy 1 app nhỏ (hoặc portfolio) lên Vercel hôm nay và gửi link cho 1 người bạn."
+  },
+  {
+   "id": "r-ai",
+   "type": "road",
+   "icon": "🤖",
+   "hook": "Muốn thành AI Engineer? Không cần học lại toán từ đầu. Đây là lộ trình 5 bước.",
+   "title": "Muốn làm AI Engineer thì cần gì",
+   "story": "AI Engineer chủ yếu là kỹ sư phần mềm biết ghép LLM vào sản phẩm. Bắt đầu từ việc gọi API, ép model trả về JSON đúng schema, cho model gọi function (tool calling), tìm tài liệu liên quan để đưa vào prompt (RAG), và cuối cùng là đo xem nó đúng tới đâu (eval).",
+   "flow": [
+    "Gọi LLM API",
+    "Structured output (JSON)",
+    "Tool calling",
+    "RAG: embedding + vector search",
+    "Eval: đo độ đúng"
+   ],
+   "lesson": "Eval là phần phân biệt người làm demo với người làm sản phẩm. Không đo được thì không cải thiện được.",
+   "quest": "Viết 1 script gọi LLM (gói miễn phí) và bắt nó trả về JSON có 3 field cố định. Parse JSON đó và in ra."
+  },
+  {
+   "id": "r-senior-fe",
+   "type": "road",
+   "icon": "🏯",
+   "hook": "Từ junior lên senior frontend: không phải biết nhiều framework hơn, mà là 5 thứ này.",
+   "title": "Muốn lên Senior Frontend thì cần gì",
+   "story": "Senior không đo bằng số thư viện biết dùng. Họ hiểu trình duyệt render ra sao, thiết kế được state cho app lớn, viết test để dám refactor, làm UI dùng được cho mọi người (a11y), và giúp cả team code tốt hơn qua review và convention.",
+   "flow": [
+    "Rendering + performance",
+    "Kiến trúc state",
+    "Testing",
+    "Accessibility",
+    "Nâng cả team (review, convention)"
+   ],
+   "lesson": "Team anh chưa có automated test. Người đầu tiên mang test vào team là người tạo giá trị kiểu senior.",
+   "quest": "Cài Vitest và viết test đầu tiên cho 1 hàm util (format ngày, tính tổng...). Chạy cho tới khi thấy dòng PASS màu xanh."
+  },
+  {
+   "id": "r-spring",
+   "type": "road",
+   "icon": "🍃",
+   "hook": "Muốn viết API Spring Boot \"chuẩn công ty lớn\"? Checklist 5 tầng đây.",
+   "title": "Muốn viết Spring Boot API chuẩn thì cần gì",
+   "story": "Một API tử tế tách rõ các tầng: Controller nhận request, Service chứa nghiệp vụ, Repository nói chuyện với DB. Dữ liệu vào ra qua DTO có validation. Lỗi được xử lý tập trung ở một chỗ. Các thao tác ghi nằm trong transaction, và API danh sách luôn có phân trang.",
+   "flow": [
+    "Controller → Service → Repository",
+    "DTO + @Valid",
+    "@ControllerAdvice xử lý lỗi",
+    "@Transactional đúng chỗ",
+    "Pagination"
+   ],
+   "lesson": "Trả entity thẳng ra API là cách nhanh nhất để lộ dữ liệu và dính lỗi vòng lặp JSON. Luôn dùng DTO.",
+   "quest": "Thêm @Valid và 1 global exception handler (@RestControllerAdvice) cho 1 endpoint. Gửi request sai để thấy lỗi trả về gọn gàng."
+  },
+  {
+   "id": "r-codebase",
+   "type": "road",
+   "icon": "🗺️",
+   "hook": "Vào codebase lạ mà choáng? Người giỏi dùng 5 bước này để hiểu nó trong 1 tuần.",
+   "title": "Muốn đọc hiểu codebase lạ nhanh",
+   "story": "Đừng đọc từng file từ trên xuống. Trước tiên chạy được app, tìm điểm vào, rồi chọn một hành động của user và lần theo nó từ UI tới tận câu SQL. Vẽ lại đường đi đó ra giấy. Sau đó sửa một bug nhỏ để chứng minh mình đã hiểu.",
+   "flow": [
+    "Chạy được app",
+    "Tìm entry point",
+    "Trace 1 request từ đầu đến cuối",
+    "Vẽ sơ đồ",
+    "Sửa 1 bug nhỏ"
+   ],
+   "lesson": "Hiểu theo một lát cắt dọc (một tính năng từ UI tới DB) nhanh hơn nhiều so với đọc theo chiều ngang từng thư mục.",
+   "quest": "Chọn 1 nút bấm trong app công ty. Trace từ onClick tới API, tới service, tới câu SQL. Vẽ lại bằng 5 ô vuông."
+  },
+  {
+   "id": "r-debug",
+   "type": "road",
+   "icon": "🔍",
+   "hook": "Debug giỏi không phải nhờ đoán hay. Đó là một quy trình 5 bước.",
+   "title": "Muốn debug giỏi thì cần gì",
+   "story": "Người debug giỏi không đoán bừa. Họ làm cho bug xảy ra lại được, thu hẹp vùng nghi ngờ bằng cách chia đôi (comment nửa code, hoặc dùng git bisect để tìm commit gây lỗi), đặt giả thuyết, kiểm chứng bằng log hoặc debugger, rồi viết test để bug không quay lại.",
+   "flow": [
+    "Tái hiện được bug",
+    "Thu hẹp (chia đôi, git bisect)",
+    "Đặt giả thuyết",
+    "Kiểm chứng (log, debugger)",
+    "Fix + test chống tái phát"
+   ],
+   "lesson": "Nếu chưa tái hiện được bug thì chưa nên sửa. Fix khi chưa hiểu nguyên nhân thì bug sẽ quay lại.",
+   "quest": "Lần tới gặp bug, dùng breakpoint trong DevTools hoặc IntelliJ thay vì console.log. Xem biến tại đúng thời điểm lỗi xảy ra."
+  },
+  {
+   "id": "r-learn",
+   "type": "road",
+   "icon": "🧠",
+   "hook": "Muốn học một công nghệ mới trong 1 tuần mà không rơi vào tutorial hell?",
+   "title": "Muốn học tech mới mà không kẹt tutorial",
+   "story": "Đọc phần Getting Started khoảng 30 phút là đủ để bắt đầu. Sau đó build ngay thứ nhỏ nhất có thể. Vướng ở đâu thì tra docs đúng chỗ đó. Cuối tuần, viết lại từ đầu mà không nhìn code cũ, rồi giải thích lại bằng lời của mình. Chỗ nào giải thích không trôi là chỗ chưa hiểu.",
+   "flow": [
+    "Getting Started 30 phút",
+    "Build thứ nhỏ nhất",
+    "Vướng đâu tra docs đó",
+    "Viết lại không nhìn",
+    "Giải thích bằng lời"
+   ],
+   "lesson": "Não nhớ thứ nó phải tự lôi ra, không nhớ thứ nó chỉ đọc qua. Viết lại không nhìn là bài kiểm tra thật.",
+   "quest": "Chọn 1 khái niệm anh dùng mà chưa hiểu rõ. Viết 5 câu giải thích nó như đang dạy một người mới vào nghề."
+  },
+  {
+   "id": "r-interview",
+   "type": "road",
+   "icon": "🎯",
+   "hook": "Phỏng vấn Java backend 2 năm kinh nghiệm thường hỏi xoay quanh 5 vùng này.",
+   "title": "Muốn qua phỏng vấn Java backend",
+   "story": "Phần lớn câu hỏi rơi vào: Java core (OOP, Collections, equals/hashCode), Spring core (IoC, DI, bean scope), JPA và transaction, SQL cùng index, và system design cơ bản. Người phỏng vấn thích hỏi \"tại sao\" hơn là \"là gì\".",
+   "flow": [
+    "Java core + Collections",
+    "Spring: IoC, DI, Bean",
+    "JPA + Transaction",
+    "SQL + Index",
+    "System design cơ bản"
+   ],
+   "lesson": "Trả lời theo khung: định nghĩa, ví dụ từ dự án thật, rồi trade-off. Ví dụ thật ghi điểm hơn định nghĩa thuộc lòng.",
+   "quest": "Tự trả lời thành tiếng câu \"Bean scope trong Spring là gì, khi nào dùng prototype?\" trong 2 phút và ghi âm lại. Nghe lại rồi sửa."
+  },
+  {
+   "id": "knight",
+   "type": "legend",
+   "icon": "💸",
+   "hook": "Một lần deploy lỗi làm công ty mất 440 triệu đô trong khoảng 45 phút.",
+   "title": "Knight Capital: 45 phút mất 440 triệu đô",
+   "story": "Ngày 1/8/2012, Knight Capital deploy code giao dịch mới lên 8 server nhưng sót 1 server. Server đó vẫn chứa code cũ bị bỏ quên, và một cờ cấu hình dùng lại đã kích hoạt nó. Hệ thống đặt hàng loạt lệnh sai và công ty mất khoảng 440 triệu đô trong 45 phút.",
+   "flow": [
+    "Deploy thủ công",
+    "Sót 1 server",
+    "Code cũ chạy lại",
+    "Lỗ 440 triệu đô"
+   ],
+   "lesson": "Deploy phải tự động và giống hệt nhau trên mọi máy, và luôn cần một cách tắt khẩn cấp.",
+   "quest": "Viết checklist deploy 5 dòng cho 1 project của anh: kiểm tra gì trước, trong và sau khi deploy."
+  },
+  {
+   "id": "gitlab2017",
+   "type": "legend",
+   "icon": "🗑️",
+   "hook": "Năm 2017, GitLab xóa nhầm database production và phát hiện cả 5 cách backup đều không dùng được.",
+   "title": "GitLab 2017: backup chưa thử là chưa có backup",
+   "story": "Ngày 31/1/2017, một kỹ sư GitLab chạy lệnh xóa dữ liệu trên server database chính thay vì server phụ. Khi khôi phục, đội phát hiện các cơ chế backup và replication đều không chạy đúng. Họ mất khoảng 6 tiếng dữ liệu và livestream toàn bộ quá trình cứu hộ.",
+   "flow": [
+    "Gõ lệnh nhầm server",
+    "Xóa dữ liệu production",
+    "Backup không chạy được",
+    "Mất 6 tiếng dữ liệu"
+   ],
+   "lesson": "Backup chỉ có giá trị khi đã từng khôi phục thử thành công.",
+   "quest": "Dump database dev của anh ra file rồi khôi phục vào một database mới. Đếm số dòng 1 bảng để đối chiếu."
+  },
+  {
+   "id": "s3typo",
+   "type": "legend",
+   "icon": "⌨️",
+   "hook": "Một lỗi gõ lệnh đã làm sập dịch vụ lưu trữ lớn nhất thế giới trong khoảng 4 tiếng.",
+   "title": "AWS S3 2017: một lệnh gõ sai",
+   "story": "Ngày 28/2/2017, khi xử lý sự cố, một kỹ sư AWS gõ sai tham số và gỡ nhiều server hơn dự định ở vùng us-east-1. S3 ngừng hoạt động khoảng 4 tiếng, kéo theo rất nhiều website. Sau đó AWS sửa công cụ để gỡ server chậm hơn và chặn việc gỡ quá mức an toàn.",
+   "flow": [
+    "Lệnh thủ công",
+    "Gõ sai tham số",
+    "Gỡ quá nhiều server",
+    "Thêm giới hạn an toàn"
+   ],
+   "lesson": "Công cụ nguy hiểm cần có rào chắn: chạy thử (dry-run), giới hạn và xác nhận.",
+   "quest": "Chọn 1 script có thể xóa hoặc sửa dữ liệu của anh, thêm chế độ --dry-run in ra những gì sẽ thay đổi."
+  },
+  {
+   "id": "cloudflare-regex",
+   "type": "legend",
+   "icon": "🌀",
+   "hook": "Một dòng regex đã làm CPU của Cloudflare lên 100% trên toàn cầu trong 27 phút.",
+   "title": "Cloudflare 2019: regex làm sập mạng",
+   "story": "Ngày 2/7/2019, Cloudflare triển khai một rule tường lửa chứa regex bị backtracking cực nặng. CPU trên khắp mạng lưới lên 100% và nhiều website ngừng truy cập được khoảng 27 phút. Rule đã được triển khai toàn cầu cùng lúc thay vì từ từ.",
+   "flow": [
+    "Thêm 1 regex",
+    "Backtracking bùng nổ",
+    "CPU 100% toàn cầu",
+    "Rút kinh nghiệm: rollout từ từ"
+   ],
+   "lesson": "Regex có thể thành lỗ hổng DoS (ReDoS). Mọi thay đổi nên rollout dần, kể cả cấu hình.",
+   "quest": "Tìm 1 regex trong code của anh, thử nó với chuỗi rất dài trên regex101 và xem số bước xử lý."
+  },
+  {
+   "id": "leftpad",
+   "type": "legend",
+   "icon": "🧩",
+   "hook": "Năm 2016, gỡ 11 dòng code khỏi npm đã làm build của rất nhiều dự án lớn bị lỗi.",
+   "title": "left-pad: 11 dòng làm vỡ cả hệ sinh thái",
+   "story": "Tháng 3/2016, một tác giả gỡ toàn bộ package của mình khỏi npm, trong đó có left-pad chỉ khoảng 11 dòng code. Rất nhiều dự án phụ thuộc gián tiếp vào nó, kể cả Babel, nên build hàng loạt bị lỗi. npm phải khôi phục package và đổi luật gỡ package.",
+   "flow": [
+    "Phụ thuộc package nhỏ",
+    "Package bị gỡ",
+    "Build khắp nơi lỗi",
+    "npm đổi luật"
+   ],
+   "lesson": "Mỗi dependency là một rủi ro. Hãy biết mình đang phụ thuộc vào cái gì và có lock file.",
+   "quest": "Chạy npm ls --depth=0 trong 1 project, chọn 1 package nhỏ và tự hỏi: mình có tự viết được trong 10 dòng không?"
+  },
+  {
+   "id": "heartbleed",
+   "type": "legend",
+   "icon": "🩸",
+   "hook": "Thiếu một dòng kiểm tra độ dài đã làm lộ bộ nhớ của hàng loạt server HTTPS.",
+   "title": "Heartbleed: tin vào con số client gửi lên",
+   "story": "Tháng 4/2014, lỗ hổng Heartbleed trong OpenSSL được công bố. Server tin vào độ dài mà client tự khai báo, nên trả về tới 64KB bộ nhớ, có thể chứa mật khẩu hoặc khóa bí mật. Lỗi nằm ở việc thiếu kiểm tra biên.",
+   "flow": [
+    "Client khai độ dài giả",
+    "Server không kiểm tra",
+    "Trả về bộ nhớ thừa",
+    "Lộ dữ liệu nhạy cảm"
+   ],
+   "lesson": "Không bao giờ tin dữ liệu từ client, kể cả những con số như size, page hay limit.",
+   "quest": "Tìm 1 API của anh nhận size hoặc limit từ client. Thêm giới hạn tối đa (vd: size ≤ 100) và test thử."
+  },
+  {
+   "id": "log4shell",
+   "type": "legend",
+   "icon": "🪵",
+   "hook": "Chỉ cần ghi log một chuỗi do người dùng gửi lên, server Java có thể bị chiếm quyền.",
+   "title": "Log4Shell: khi log cũng là lỗ hổng",
+   "story": "Tháng 12/2021, lỗ hổng Log4Shell trong thư viện Log4j được công bố. Nếu ứng dụng ghi log một chuỗi đặc biệt do kẻ tấn công gửi, Log4j sẽ tự tải và chạy code từ xa. Hàng triệu ứng dụng Java phải cập nhật gấp.",
+   "flow": [
+    "User gửi chuỗi độc",
+    "App ghi log chuỗi đó",
+    "Log4j tải code từ xa",
+    "Server bị chiếm"
+   ],
+   "lesson": "Dependency cũ là nợ bảo mật. Biết project đang dùng thư viện nào và cập nhật thường xuyên.",
+   "quest": "Trong 1 project Spring Boot, chạy mvn dependency:tree | grep log4j để xem có kéo log4j-core vào không (Spring Boot mặc định dùng Logback)."
+  },
+  {
+   "id": "fb-bgp",
+   "type": "legend",
+   "icon": "📡",
+   "hook": "Năm 2021, Facebook biến mất khỏi Internet khoảng 6 tiếng, nhân viên còn khó vào được tòa nhà.",
+   "title": "Facebook 2021: công cụ sửa lỗi cũng sập theo",
+   "story": "Ngày 4/10/2021, một lệnh trong lúc bảo trì đã cắt kết nối backbone, khiến DNS của Facebook rút các tuyến BGP. Facebook, Instagram và WhatsApp biến mất khỏi Internet khoảng 6 tiếng. Công cụ nội bộ cũng phụ thuộc vào cùng hệ thống nên việc khắc phục rất chậm.",
+   "flow": [
+    "Lệnh bảo trì",
+    "Mất kết nối backbone",
+    "DNS rút tuyến",
+    "Công cụ nội bộ cũng sập"
+   ],
+   "lesson": "Đường cứu hộ không được phụ thuộc vào chính hệ thống đang sập.",
+   "quest": "Liệt kê: nếu DB của app anh chết lúc 2 giờ sáng, anh cần những gì để vào và khôi phục? Cái nào cũng đang phụ thuộc DB?"
+  },
+  {
+   "id": "crowdstrike",
+   "type": "legend",
+   "icon": "💥",
+   "hook": "Một bản cập nhật lỗi năm 2024 làm khoảng 8,5 triệu máy Windows không khởi động được.",
+   "title": "CrowdStrike 2024: cập nhật cho tất cả cùng lúc",
+   "story": "Ngày 19/7/2024, CrowdStrike đẩy một bản cập nhật nội dung lỗi cho phần mềm bảo mật Falcon. Theo ước tính của Microsoft, khoảng 8,5 triệu máy Windows bị lỗi màn hình xanh, làm gián đoạn hãng bay, bệnh viện và ngân hàng. Bản cập nhật đến mọi máy gần như cùng lúc.",
+   "flow": [
+    "Cập nhật lỗi",
+    "Đẩy cho mọi máy cùng lúc",
+    "8,5 triệu máy treo",
+    "Bài học: canary rollout"
+   ],
+   "lesson": "Rollout từng phần (canary): 1% rồi 10% rồi 100%, dừng ngay khi thấy lỗi.",
+   "quest": "Viết kế hoạch rollout 3 bước cho 1 tính năng ở công ty: nhóm nào dùng trước, đo gì, khi nào dừng."
+  },
+  {
+   "id": "chaosmonkey",
+   "type": "legend",
+   "icon": "🐒",
+   "hook": "Netflix cố tình tắt ngẫu nhiên server production của chính mình, và đó là chủ ý.",
+   "title": "Chaos Monkey: phá để mạnh hơn",
+   "story": "Đầu thập niên 2010, Netflix tạo ra Chaos Monkey, công cụ tắt ngẫu nhiên các instance đang chạy production. Mục đích là buộc mọi dịch vụ phải chịu được việc một máy chết bất cứ lúc nào. Lỗi được phát hiện vào giờ làm việc thay vì lúc nửa đêm.",
+   "flow": [
+    "Giả định máy sẽ chết",
+    "Chủ động tắt ngẫu nhiên",
+    "Phát hiện điểm yếu",
+    "Hệ thống tự hồi phục"
+   ],
+   "lesson": "Thiết kế với giả định mọi thứ sẽ hỏng: timeout, retry, fallback, thông báo lỗi tử tế.",
+   "quest": "Chạy frontend, rồi tắt backend. Màn hình có báo lỗi tử tế không hay trắng trang? Sửa 1 chỗ."
+  },
+  {
+   "id": "transformer",
+   "type": "legend",
+   "icon": "🔤",
+   "hook": "Chữ T trong GPT đến từ một bài báo 2017 có tên \"Attention Is All You Need\".",
+   "title": "Transformer: một bài báo đổi cả ngành",
+   "story": "Năm 2017, 8 nhà nghiên cứu ở Google công bố kiến trúc Transformer, dựa hoàn toàn vào cơ chế attention. Kiến trúc này xử lý song song tốt và mở rộng được rất lớn. Gần như mọi mô hình ngôn ngữ lớn hiện nay đều dựa trên nó.",
+   "flow": [
+    "Văn bản thành token",
+    "Attention: token nhìn token khác",
+    "Nhiều lớp chồng lên",
+    "Dự đoán token tiếp theo"
+   ],
+   "lesson": "LLM về cơ bản dự đoán token tiếp theo. Hiểu điều này giúp anh hiểu vì sao nó có thể bịa (hallucinate).",
+   "quest": "Dùng một công cụ tokenizer online, đếm số token của 1 câu tiếng Việt và câu tiếng Anh cùng nghĩa. Ghi lại kết quả."
+  },
+  {
+   "id": "chatgpt",
+   "type": "legend",
+   "icon": "💬",
+   "hook": "ChatGPT được ước tính đạt 100 triệu người dùng chỉ khoảng 2 tháng sau khi ra mắt.",
+   "title": "ChatGPT: giao diện đúng làm nên bùng nổ",
+   "story": "ChatGPT ra mắt ngày 30/11/2022, dựa trên mô hình đã có từ trước. Theo ước tính của UBS, nó đạt khoảng 100 triệu người dùng hằng tháng vào tháng 1/2023. Điểm khác biệt lớn là giao diện chat mà ai cũng dùng được.",
+   "flow": [
+    "Mô hình đã có sẵn",
+    "Bọc bằng giao diện chat",
+    "Ai cũng dùng được",
+    "Tăng trưởng kỷ lục"
+   ],
+   "lesson": "Giá trị không chỉ nằm ở model, mà ở cách đưa nó vào đúng chỗ người dùng cần.",
+   "quest": "Ghi 3 việc ở nhà máy mà người dùng sẽ thích hỏi bằng một câu chat hơn là bấm qua nhiều form."
+  },
+  {
+   "id": "docker2013",
+   "type": "legend",
+   "icon": "🐳",
+   "hook": "Docker được giới thiệu lần đầu trong một bài talk chỉ 5 phút năm 2013.",
+   "title": "Docker: đóng gói thay đổi cả cách deploy",
+   "story": "Năm 2013, Solomon Hykes của dotCloud trình bày Docker trong một lightning talk 5 phút ở PyCon. Container đã có trong Linux từ trước, nhưng Docker làm việc đóng gói và chạy chúng trở nên dễ dàng. \"Chạy trên máy tôi được\" thành \"chạy ở đâu cũng được\".",
+   "flow": [
+    "Công nghệ có sẵn (container)",
+    "Làm cho dễ dùng",
+    "Đóng gói app + môi trường",
+    "Chạy giống nhau mọi nơi"
+   ],
+   "lesson": "Trải nghiệm dev (DX) tốt có thể biến một công nghệ cũ thành tiêu chuẩn mới.",
+   "quest": "Viết Dockerfile cho 1 app của anh và chạy nó bằng docker run."
+  },
+  {
+   "id": "stripe-collison",
+   "type": "legend",
+   "icon": "💳",
+   "hook": "Người sáng lập Stripe từng tự tay cài Stripe lên laptop của khách ngay tại chỗ.",
+   "title": "Stripe: làm những việc không scale",
+   "story": "Thời mới bắt đầu, khi ai đó đồng ý dùng thử, anh em nhà Collison nói \"đưa laptop đây\" và cài luôn tại chỗ. Paul Graham gọi đó là \"Collison installation\" trong bài viết \"Do Things That Don't Scale\" (2013). Người dùng đầu tiên đến từ nỗ lực thủ công.",
+   "flow": [
+    "Tìm người dùng đầu tiên",
+    "Tự tay giúp họ cài",
+    "Nghe phản hồi trực tiếp",
+    "Sửa sản phẩm"
+   ],
+   "lesson": "Người dùng đầu tiên không tự đến. Anh phải tự tay đưa sản phẩm tới họ.",
+   "quest": "Chọn 1 tool nội bộ anh làm. Ngồi cạnh 1 người dùng 10 phút, xem họ dùng và ghi 3 chỗ họ bị vướng."
+  },
+  {
+   "id": "junit",
+   "type": "legend",
+   "icon": "✈️",
+   "hook": "JUnit, framework test nổi tiếng của Java, được viết trên một chuyến bay.",
+   "title": "JUnit: viết test trên máy bay",
+   "story": "Theo câu chuyện thường được kể, Kent Beck và Erich Gamma viết những dòng đầu tiên của JUnit khi cùng đi máy bay tới một hội nghị cuối thập niên 1990. JUnit trở thành nền tảng cho thói quen viết unit test trong thế giới Java và truyền cảm hứng cho nhiều framework khác.",
+   "flow": [
+    "Cần test nhanh, lặp lại được",
+    "Viết framework nhỏ",
+    "Dùng chính nó hằng ngày",
+    "Thành chuẩn ngành"
+   ],
+   "lesson": "Test tự động là công cụ để dám sửa code. Không có test thì mỗi lần refactor là một lần đánh cược.",
+   "quest": "Viết 1 JUnit test cho 1 hàm tính toán trong code Spring Boot ở công ty và chạy mvn test."
+  },
+  {
+   "id": "vibecoding",
+   "type": "legend",
+   "icon": "🎧",
+   "hook": "Người đặt ra từ \"vibe coding\" nói nó chỉ hợp cho dự án cuối tuần dùng xong bỏ.",
+   "title": "Vibe coding: vui nhưng có giới hạn",
+   "story": "Tháng 2/2025, Andrej Karpathy dùng cụm \"vibe coding\" để mô tả kiểu code bằng cách nhắc AI và chấp nhận kết quả mà không đọc kỹ. Ông nói cách này khá ổn cho các dự án cuối tuần dùng xong bỏ. Code production thì khác: ai merge thì người đó phải hiểu.",
+   "flow": [
+    "Nhắc AI viết code",
+    "Chấp nhận mà không đọc",
+    "Ổn cho prototype",
+    "Production: phải hiểu từng dòng"
+   ],
+   "lesson": "AI giúp viết nhanh hơn, nhưng hiểu code vẫn là việc của anh, nhất là khi nó chạy production.",
+   "quest": "Chọn 1 hàm do AI viết trong project của anh. Giải thích từng dòng, chỗ nào không giải thích được thì viết lại."
+  },
+  {
+   "id": "mars-orbiter",
+   "type": "legend",
+   "icon": "🛰️",
+   "hook": "NASA mất một tàu thăm dò sao Hỏa năm 1999 chỉ vì hai đội dùng hai hệ đơn vị khác nhau.",
+   "title": "Mars Climate Orbiter: lỗi đơn vị",
+   "story": "Năm 1999, tàu Mars Climate Orbiter bị mất khi tiến vào quỹ đạo sao Hỏa. Một phần phần mềm xuất số liệu theo đơn vị Anh (pound-force giây), trong khi phần khác hiểu là đơn vị mét (newton giây). Không có kiểm tra nào bắt được sự khác biệt này.",
+   "flow": [
+    "Đội A: đơn vị Anh",
+    "Đội B: đơn vị mét",
+    "Dữ liệu qua ranh giới",
+    "Mất tàu"
+   ],
+   "lesson": "Ở ranh giới giữa các hệ thống, hãy ghi rõ đơn vị: priceVnd, weightKg, durationMs.",
+   "quest": "Tìm 1 field số trong code của anh không rõ đơn vị (giây hay mili giây? kg hay g?) và đổi tên cho rõ."
+  },
+  {
+   "id": "ariane5",
+   "type": "legend",
+   "icon": "🚀",
+   "hook": "Tên lửa Ariane 5 nổ khoảng 40 giây sau khi phóng vì một phép đổi kiểu số bị tràn.",
+   "title": "Ariane 5: tái sử dụng code với giả định cũ",
+   "story": "Ngày 4/6/1996, Ariane 5 tự hủy khoảng 40 giây sau khi phóng. Phần mềm định vị dùng lại từ Ariane 4 đổi một số thực 64-bit sang số nguyên 16-bit, nhưng Ariane 5 bay nhanh hơn nên giá trị vượt giới hạn và gây tràn số. Code đúng với tên lửa cũ nhưng sai với tên lửa mới.",
+   "flow": [
+    "Dùng lại code cũ",
+    "Điều kiện mới khác",
+    "Đổi kiểu số bị tràn",
+    "Hệ thống sụp"
+   ],
+   "lesson": "Khi dùng lại code, phải kiểm tra lại các giả định của nó: giới hạn số, định dạng, đơn vị.",
+   "quest": "Tìm 1 chỗ đổi kiểu số (parseInt, Long sang Integer, double sang int) và kiểm tra nó xử lý giá trị rất lớn thế nào."
+  },
+  {
+   "id": "rsc-bundle",
+   "type": "fact",
+   "icon": "📦",
+   "hook": "Code của React Server Component không hề được gửi xuống trình duyệt.",
+   "title": "Server Component không vào bundle",
+   "story": "Trong Next.js App Router, component mặc định là Server Component: nó chạy trên server và chỉ gửi kết quả render xuống. Thư viện nặng dùng trong đó, ví dụ để format markdown, không làm bundle phía client nặng thêm. Chỉ component có \"use client\" mới được gửi code xuống.",
+   "flow": [
+    "Server Component chạy trên server",
+    "Gửi kết quả render",
+    "Client chỉ tải phần \"use client\"",
+    "Bundle nhỏ hơn"
+   ],
+   "lesson": "Để mặc định là Server Component, chỉ thêm \"use client\" cho phần thật sự cần tương tác.",
+   "quest": "Mở 1 app Next.js, tìm 1 component có \"use client\" nhưng không dùng state hay event. Bỏ nó đi và build lại."
+  },
+  {
+   "id": "server-action-public",
+   "type": "fact",
+   "icon": "🚪",
+   "hook": "Server Action trong Next.js thực chất là một endpoint POST công khai mà ai cũng gọi được.",
+   "title": "Server Action là API công khai",
+   "story": "Hàm có \"use server\" được Next.js biến thành một endpoint để client gọi. Nghĩa là bất kỳ ai cũng có thể gửi request tới nó với dữ liệu tùy ý, không chỉ form của anh. Vì vậy phải kiểm tra đăng nhập, phân quyền và validate input bên trong mỗi action.",
+   "flow": [
+    "Viết hàm \"use server\"",
+    "Next.js tạo endpoint",
+    "Ai cũng gọi được",
+    "Phải tự kiểm tra auth + input"
+   ],
+   "lesson": "Đối xử với Server Action như một API route: validate bằng Zod và kiểm tra quyền ở đầu hàm.",
+   "quest": "Thêm kiểm tra session và schema Zod vào đầu 1 Server Action, trả lỗi nếu không hợp lệ."
+  },
+  {
+   "id": "no-effect",
+   "type": "fact",
+   "icon": "🧹",
+   "hook": "Rất nhiều useEffect trong code React là không cần thiết, theo chính tài liệu của React.",
+   "title": "You Might Not Need an Effect",
+   "story": "Tài liệu react.dev có hẳn một trang tên \"You Might Not Need an Effect\". Nếu một giá trị tính được từ props hoặc state thì cứ tính ngay khi render, không cần useEffect + setState. Dùng effect cho việc này gây render thừa và dễ sinh bug lệch dữ liệu.",
+   "flow": [
+    "props/state thay đổi",
+    "useEffect gọi setState",
+    "Render thêm 1 lần",
+    "Thay bằng tính trực tiếp khi render"
+   ],
+   "lesson": "Effect dành cho việc đồng bộ với bên ngoài React (API, DOM, subscription), không phải để tính dữ liệu.",
+   "quest": "Tìm 1 useEffect chỉ để setState từ props, xóa nó và tính giá trị trực tiếp (hoặc dùng useMemo nếu nặng)."
+  },
+  {
+   "id": "ts-satisfies",
+   "type": "fact",
+   "icon": "🎯",
+   "hook": "Từ TypeScript 4.9 có toán tử satisfies: kiểm tra type mà không làm mất type cụ thể.",
+   "title": "satisfies: kiểm tra mà không nới type",
+   "story": "Khi viết const routes: Record<string, string> = {...}, TypeScript quên mất các key cụ thể. Viết const routes = {...} satisfies Record<string, string> thì vẫn được kiểm tra đúng kiểu, mà TypeScript vẫn nhớ chính xác từng key. Rất hợp cho object config.",
+   "flow": [
+    "Khai báo object config",
+    "Gắn type thì mất key cụ thể",
+    "Dùng satisfies",
+    "Vừa kiểm tra vừa giữ type chi tiết"
+   ],
+   "lesson": "Dùng satisfies cho config, bảng màu, map route: vừa an toàn vừa giữ autocomplete.",
+   "quest": "Tìm 1 object config đang khai báo type kiểu Record. Đổi sang satisfies và thử gõ routes. để xem autocomplete."
+  },
+  {
+   "id": "ts-runtime",
+   "type": "fact",
+   "icon": "👻",
+   "hook": "Type của TypeScript biến mất hoàn toàn khi code chạy. API trả sai kiểu thì TS không cứu được.",
+   "title": "TypeScript không tồn tại lúc runtime",
+   "story": "TypeScript chỉ kiểm tra lúc build rồi bị xóa khi biên dịch ra JavaScript. Khi viết res.json() as User, anh chỉ đang hứa với compiler chứ không kiểm tra gì cả. Nếu backend trả về sai, lỗi sẽ nổ ở chỗ khác rất khó tìm.",
+   "flow": [
+    "Khai báo type",
+    "Biên dịch ra JS",
+    "Type bị xóa",
+    "Data sai vẫn lọt qua"
+   ],
+   "lesson": "Dữ liệu từ bên ngoài (API, form, localStorage) cần validate lúc runtime bằng Zod hoặc tương tự.",
+   "quest": "Tìm 1 chỗ ép kiểu as cho dữ liệu API. Thay bằng schema.parse() của Zod."
+  },
+  {
+   "id": "ts-never",
+   "type": "fact",
+   "icon": "🚫",
+   "hook": "Một dòng dùng kiểu never có thể khiến TypeScript báo lỗi mỗi khi anh quên xử lý một case.",
+   "title": "Kiểm tra đủ case bằng never",
+   "story": "Với union type như 'idle' | 'loading' | 'error', thêm nhánh default: const x: never = status; vào cuối switch. Khi ai đó thêm trạng thái mới mà quên xử lý, TypeScript báo lỗi ngay lúc build. Đây gọi là exhaustive check.",
+   "flow": [
+    "Union type",
+    "switch từng case",
+    "default gán vào never",
+    "Thiếu case thì lỗi build"
+   ],
+   "lesson": "Để compiler nhớ hộ anh những chỗ cần sửa khi type thay đổi.",
+   "quest": "Thêm exhaustive check bằng never vào 1 switch trên union type trong code của anh."
+  },
+  {
+   "id": "env-public",
+   "type": "fact",
+   "icon": "🔓",
+   "hook": "Biến VITE_ hay NEXT_PUBLIC_ được nhét thẳng vào file JS. Ai mở DevTools cũng đọc được.",
+   "title": "Biến môi trường frontend không phải bí mật",
+   "story": "Vite chỉ đưa ra client các biến có tiền tố VITE_, còn Next.js là NEXT_PUBLIC_. Lúc build, giá trị được chèn thẳng vào bundle JavaScript. Vì vậy mọi API key đặt ở đây đều công khai với người dùng.",
+   "flow": [
+    "Khai báo VITE_API_KEY",
+    "Build",
+    "Giá trị nằm trong file JS",
+    "Ai cũng đọc được"
+   ],
+   "lesson": "Secret chỉ được nằm ở server. Frontend gọi qua backend của mình để backend dùng key.",
+   "quest": "Build 1 project Vite, tìm trong thư mục dist xem có chuỗi nào giống API key không."
+  },
+  {
+   "id": "nocache",
+   "type": "fact",
+   "icon": "🗃️",
+   "hook": "Cache-Control: no-cache không có nghĩa là \"đừng cache\". Muốn không lưu thì phải là no-store.",
+   "title": "no-cache khác no-store",
+   "story": "no-cache nghĩa là trình duyệt được lưu bản sao nhưng phải hỏi lại server trước khi dùng. no-store mới là không được lưu gì cả. Nhầm hai cái này có thể làm dữ liệu nhạy cảm nằm lại trong cache.",
+   "flow": [
+    "no-cache: lưu nhưng hỏi lại",
+    "no-store: không lưu",
+    "max-age: dùng ngay trong N giây",
+    "Chọn theo loại dữ liệu"
+   ],
+   "lesson": "File tĩnh có hash thì cache lâu (max-age dài), HTML thì no-cache, dữ liệu nhạy cảm thì no-store.",
+   "quest": "Mở Network tab trên 1 app của anh, xem header Cache-Control của file HTML, JS và 1 API."
+  },
+  {
+   "id": "etag",
+   "type": "fact",
+   "icon": "🏷️",
+   "hook": "Server có thể trả về 304 Not Modified, chỉ vài byte thay vì cả nội dung, nhờ ETag.",
+   "title": "ETag và 304",
+   "story": "Server gắn ETag (dấu vân tay của nội dung) vào response. Lần sau trình duyệt gửi If-None-Match kèm ETag đó. Nếu nội dung không đổi, server trả 304 không có body, tiết kiệm băng thông.",
+   "flow": [
+    "Lần 1: trả nội dung + ETag",
+    "Lần 2: gửi If-None-Match",
+    "Không đổi thì trả 304",
+    "Dùng lại bản cache"
+   ],
+   "lesson": "Cache đúng cách có thể giảm tải đáng kể mà không cần thêm hạ tầng.",
+   "quest": "Trong Network tab, tải lại 1 trang và tìm 1 request có status 304. Xem header ETag của nó."
+  },
+  {
+   "id": "idempotency",
+   "type": "fact",
+   "icon": "🔁",
+   "hook": "Bấm \"Thanh toán\" hai lần có thể bị trừ tiền hai lần, trừ khi API idempotent.",
+   "title": "Idempotency: gọi lại không sinh hậu quả mới",
+   "story": "GET, PUT, DELETE được thiết kế là idempotent: gọi nhiều lần cho cùng kết quả. POST thì không. Các hệ thống thanh toán như Stripe cho phép gửi header Idempotency-Key để server nhận ra request trùng và không xử lý lại.",
+   "flow": [
+    "User bấm 2 lần",
+    "2 request POST",
+    "Có key trùng thì bỏ qua",
+    "Chỉ tạo 1 bản ghi"
+   ],
+   "lesson": "Với thao tác tạo dữ liệu quan trọng, chặn ở cả UI (disable nút) lẫn server (key hoặc unique constraint).",
+   "quest": "Bấm nút submit 2 lần thật nhanh trên 1 form của anh. Có bị tạo 2 bản ghi không? Sửa nếu có."
+  },
+  {
+   "id": "offset-slow",
+   "type": "fact",
+   "icon": "🐢",
+   "hook": "OFFSET 100000 bắt database đọc rồi vứt đi 100.000 dòng chỉ để lấy 20 dòng.",
+   "title": "OFFSET chậm dần ở trang sâu",
+   "story": "Với LIMIT 20 OFFSET 100000, database vẫn phải đi qua 100.020 dòng rồi bỏ 100.000 dòng đầu. Trang càng sâu càng chậm. Keyset (cursor) pagination dùng WHERE id > :lastId LIMIT 20 nên nhảy thẳng tới đúng chỗ nhờ index.",
+   "flow": [
+    "OFFSET lớn",
+    "DB quét rồi bỏ",
+    "Chậm dần theo trang",
+    "Cursor: WHERE id > lastId"
+   ],
+   "lesson": "Danh sách lớn hoặc cuộn vô hạn nên dùng cursor pagination.",
+   "quest": "Đo thời gian 1 query dùng OFFSET 0 và OFFSET 100000 trên 1 bảng lớn ở máy dev."
+  },
+  {
+   "id": "utf8mb4",
+   "type": "fact",
+   "icon": "😵",
+   "hook": "Kiểu utf8 của MySQL thật ra chỉ chứa tối đa 3 byte, nên lưu emoji có thể lỗi.",
+   "title": "MySQL utf8 không phải UTF-8 đầy đủ",
+   "story": "Trong MySQL, utf8 là tên cũ của utf8mb3, mỗi ký tự tối đa 3 byte. Emoji cần 4 byte nên bị lỗi hoặc thành dấu ?. Phải dùng utf8mb4. MySQL 8 mặc định đã là utf8mb4, nhưng bảng tạo từ bản cũ hoặc khai báo utf8 vẫn dính.",
+   "flow": [
+    "Cột khai báo utf8",
+    "Thực chất là utf8mb3",
+    "Emoji 4 byte",
+    "Lỗi khi lưu"
+   ],
+   "lesson": "Luôn dùng utf8mb4 cho text người dùng nhập, nhất là tiếng Việt có emoji.",
+   "quest": "Chạy SHOW CREATE TABLE cho 1 bảng có cột text ở công ty, kiểm tra charset là gì."
+  },
+  {
+   "id": "bcrypt",
+   "type": "fact",
+   "icon": "🧂",
+   "hook": "Hash mật khẩu cần chậm có chủ đích. bcrypt chậm vì được thiết kế như vậy.",
+   "title": "Vì sao không hash mật khẩu bằng SHA-256",
+   "story": "SHA-256 và MD5 được thiết kế để chạy rất nhanh, nên kẻ tấn công thử được hàng tỷ mật khẩu mỗi giây. bcrypt có cost factor để chủ động làm chậm, và tự thêm salt cho từng mật khẩu. Lưu ý bcrypt chỉ xét tối đa 72 byte đầu của mật khẩu.",
+   "flow": [
+    "Mật khẩu",
+    "bcrypt + salt + cost",
+    "Hash chậm có chủ đích",
+    "Brute force tốn kém"
+   ],
+   "lesson": "Dùng PasswordEncoder có sẵn (BCrypt hoặc Argon2), đừng tự chế cách hash.",
+   "quest": "Trong Spring, tạo BCryptPasswordEncoder, hash cùng 1 mật khẩu 2 lần và so 2 chuỗi kết quả. Giải thích vì sao khác nhau."
+  },
+  {
+   "id": "jwt-revoke",
+   "type": "fact",
+   "icon": "⏳",
+   "hook": "Một JWT đã phát ra thì không thể thu hồi trước khi hết hạn, trừ khi server lưu thêm trạng thái.",
+   "title": "JWT không tự thu hồi được",
+   "story": "JWT tự chứa thông tin và chữ ký, server chỉ cần kiểm tra chữ ký nên không cần lưu session. Đổi lại, nếu token bị lộ thì nó vẫn hợp lệ tới khi hết hạn. Cách thường dùng là access token ngắn hạn kết hợp refresh token lưu ở server để thu hồi được.",
+   "flow": [
+    "Phát JWT",
+    "Token bị lộ",
+    "Vẫn hợp lệ tới hạn",
+    "Giải pháp: hạn ngắn + refresh token"
+   ],
+   "lesson": "Đặt hạn access token ngắn (vài phút đến vài chục phút), logout thì thu hồi refresh token.",
+   "quest": "Kiểm tra hạn (exp) của JWT trong app của anh. Nếu dài hơn 1 ngày, ghi lý do hoặc rút ngắn lại."
+  },
+  {
+   "id": "samesite",
+   "type": "fact",
+   "icon": "🍪",
+   "hook": "Từ năm 2020, Chrome mặc định coi cookie không khai báo SameSite là Lax để giảm CSRF.",
+   "title": "Cookie, CSRF và SameSite",
+   "story": "Cookie được trình duyệt tự gửi kèm request, nên trang lạ có thể lừa trình duyệt gửi request kèm cookie của anh (CSRF). Thuộc tính SameSite giới hạn việc này. Từ 2020, Chrome mặc định áp dụng SameSite=Lax cho cookie không khai báo.",
+   "flow": [
+    "Cookie tự gửi kèm",
+    "Trang lạ gửi request",
+    "SameSite chặn bớt",
+    "Thêm CSRF token nếu cần"
+   ],
+   "lesson": "Cookie đăng nhập nên có HttpOnly, Secure và SameSite rõ ràng.",
+   "quest": "Mở DevTools > Application > Cookies trên app của anh, kiểm tra 3 thuộc tính HttpOnly, Secure, SameSite."
+  },
+  {
+   "id": "docker-layers",
+   "type": "fact",
+   "icon": "🧱",
+   "hook": "Chỉ đổi thứ tự 2 dòng trong Dockerfile có thể làm build nhanh hơn nhiều lần.",
+   "title": "Docker layer cache",
+   "story": "Mỗi lệnh trong Dockerfile tạo một layer được cache. Nếu COPY toàn bộ source trước rồi mới cài dependency, mỗi lần sửa code đều phải cài lại từ đầu. Copy package.json (hoặc pom.xml) và cài dependency trước, rồi mới copy source.",
+   "flow": [
+    "COPY file dependency",
+    "Cài dependency (được cache)",
+    "COPY source",
+    "Sửa code chỉ build lại bước cuối"
+   ],
+   "lesson": "Đặt thứ ít thay đổi lên trên, thứ hay thay đổi xuống dưới.",
+   "quest": "Build Dockerfile của anh 2 lần, lần 2 chỉ sửa 1 dòng code. Đo thời gian và sắp xếp lại nếu chậm."
+  },
+  {
+   "id": "docker-localhost",
+   "type": "fact",
+   "icon": "🏠",
+   "hook": "Trong container, localhost là chính container đó, không phải máy của anh.",
+   "title": "localhost trong Docker",
+   "story": "App trong container gọi localhost:3306 sẽ tìm MySQL ngay bên trong container của nó, nên không thấy. Trong docker-compose, các service gọi nhau bằng tên service, ví dụ jdbc:mysql://db:3306. Đây là lỗi kinh điển của người mới dùng Docker.",
+   "flow": [
+    "App trong container",
+    "Gọi localhost",
+    "Tìm nhầm trong chính container",
+    "Dùng tên service: db"
+   ],
+   "lesson": "Trong compose, hãy dùng tên service làm hostname và đưa nó vào biến môi trường.",
+   "quest": "Viết docker-compose có app + db, cấu hình app kết nối bằng host db và chạy thử."
+  },
+  {
+   "id": "reflog",
+   "type": "fact",
+   "icon": "🛟",
+   "hook": "Lỡ git reset --hard mất commit? Thường vẫn cứu được bằng git reflog.",
+   "title": "git reflog: lưới an toàn",
+   "story": "Git ghi lại mọi lần HEAD di chuyển vào reflog. Commit tưởng đã mất sau reset hay rebase vẫn còn đó một thời gian, mặc định vài tuần đến 90 ngày. Chạy git reflog, tìm hash cũ rồi git reset --hard về hash đó.",
+   "flow": [
+    "Lỡ reset --hard",
+    "git reflog",
+    "Tìm hash trước đó",
+    "Reset về hash cũ"
+   ],
+   "lesson": "Biết đường quay lại thì dám thử các lệnh Git nâng cao hơn.",
+   "quest": "Trong 1 repo thử, tạo 1 commit, reset --hard về trước, rồi cứu lại bằng reflog."
+  },
+  {
+   "id": "bisect",
+   "type": "fact",
+   "icon": "🔎",
+   "hook": "Có 1000 commit và không biết commit nào gây bug? git bisect tìm ra trong khoảng 10 bước.",
+   "title": "git bisect: tìm kiếm nhị phân",
+   "story": "Anh đánh dấu một commit tốt và một commit xấu, git bisect checkout commit ở giữa để anh kiểm tra. Mỗi bước loại được một nửa, nên 1000 commit chỉ cần khoảng 10 lần thử. Có thể tự động hóa bằng git bisect run với một script test.",
+   "flow": [
+    "Đánh dấu good và bad",
+    "Git chọn commit giữa",
+    "Anh kiểm tra",
+    "Lặp tới khi tìm ra"
+   ],
+   "lesson": "Thu hẹp bằng cách chia đôi nhanh hơn rất nhiều so với đọc code và đoán.",
+   "quest": "Trong 1 repo thử, cố tình đưa 1 bug vào commit giữa rồi dùng git bisect để tìm lại nó."
+  },
+  {
+   "id": "tokens-vi",
+   "type": "fact",
+   "icon": "🪙",
+   "hook": "Cùng một ý, câu tiếng Việt thường tốn nhiều token hơn tiếng Anh, tức là tốn tiền hơn.",
+   "title": "LLM đọc token, không đọc chữ",
+   "story": "LLM chia văn bản thành token, là các mảnh từ. Tokenizer thường được huấn luyện với nhiều dữ liệu tiếng Anh, nên tiếng Việt có dấu thường bị tách thành nhiều token hơn. Chi phí và giới hạn context đều tính theo token.",
+   "flow": [
+    "Văn bản",
+    "Tách thành token",
+    "Tiếng Việt thường nhiều token hơn",
+    "Chi phí + context tính theo token"
+   ],
+   "lesson": "Khi ước tính chi phí AI cho người dùng Việt, hãy đo bằng văn bản tiếng Việt thật.",
+   "quest": "Đếm token của 1 prompt tiếng Việt và bản dịch tiếng Anh bằng 1 công cụ tokenizer. Ghi tỷ lệ chênh lệch."
+  },
+  {
+   "id": "llm-stateless",
+   "type": "fact",
+   "icon": "🧠",
+   "hook": "LLM API không nhớ gì giữa các lần gọi. Mỗi request phải gửi lại toàn bộ lịch sử chat.",
+   "title": "LLM API là stateless",
+   "story": "Mỗi request tới chat API là độc lập. Muốn model \"nhớ\" thì app phải gửi lại các tin nhắn trước đó trong request mới. Vì vậy hội thoại càng dài thì mỗi lượt càng tốn token, càng chậm, và có lúc vượt giới hạn context.",
+   "flow": [
+    "Lượt 1: gửi 1 tin",
+    "Lượt 2: gửi lại cả 2",
+    "Lượt N: gửi lại N tin",
+    "Chi phí tăng dần"
+   ],
+   "lesson": "Cần chiến lược quản lý lịch sử: cắt bớt, tóm tắt, hoặc chỉ giữ phần liên quan.",
+   "quest": "Trong script gọi LLM, in số token input của lượt 1, 5 và 10 để thấy nó tăng thế nào."
+  },
+  {
+   "id": "temperature",
+   "type": "fact",
+   "icon": "🌡️",
+   "hook": "Đặt temperature = 0 không đảm bảo model trả lời giống hệt nhau mọi lần.",
+   "title": "temperature và tính ngẫu nhiên",
+   "story": "temperature điều chỉnh độ ngẫu nhiên khi chọn token tiếp theo: thấp thì ổn định hơn, cao thì sáng tạo hơn. Nhưng kể cả ở 0, kết quả vẫn có thể khác nhau đôi chút vì nhiều yếu tố hệ thống. Không nên xây logic dựa trên việc output luôn giống hệt.",
+   "flow": [
+    "temperature thấp",
+    "Ổn định hơn",
+    "Vẫn có thể khác",
+    "Kiểm tra bằng eval, không bằng so chuỗi"
+   ],
+   "lesson": "Với việc cần chính xác (trích xuất, phân loại), dùng temperature thấp + output có schema + eval.",
+   "quest": "Gọi cùng 1 prompt 5 lần với temperature 0 và 5 lần với 1. So sánh và ghi lại."
+  },
+  {
+   "id": "embeddings",
+   "type": "fact",
+   "icon": "🧭",
+   "hook": "Embedding biến một câu thành một dãy số, và hai câu cùng nghĩa sẽ có hai dãy số gần nhau.",
+   "title": "Embedding: nghĩa thành tọa độ",
+   "story": "Model embedding biến văn bản thành một vector, thường có hàng trăm tới vài nghìn chiều. Hai câu cùng nghĩa dù khác chữ sẽ có vector gần nhau, đo bằng cosine similarity. Đây là nền tảng của tìm kiếm ngữ nghĩa và RAG.",
+   "flow": [
+    "Văn bản",
+    "Model embedding",
+    "Vector số",
+    "So độ gần bằng cosine"
+   ],
+   "lesson": "Tìm kiếm theo nghĩa bắt được những câu hỏi khác chữ mà tìm kiếm từ khóa bỏ sót.",
+   "quest": "Embed 5 câu (2 câu cùng nghĩa khác chữ), tính cosine similarity từng cặp và xem cặp nào gần nhất."
+  },
+  {
+   "id": "rag-hallucination",
+   "type": "fact",
+   "icon": "📚",
+   "hook": "RAG giảm việc AI bịa, nhưng không xóa được hoàn toàn.",
+   "title": "RAG không phải thuốc chữa bịa",
+   "story": "RAG tìm các đoạn tài liệu liên quan rồi đưa vào prompt để model trả lời dựa trên đó. Nếu bước tìm kiếm lấy sai đoạn, hoặc model vẫn suy diễn thêm, câu trả lời vẫn có thể sai. Vì vậy cần trích nguồn và có bộ eval.",
+   "flow": [
+    "Câu hỏi",
+    "Tìm đoạn liên quan",
+    "Đưa vào prompt",
+    "Trả lời + trích nguồn"
+   ],
+   "lesson": "Đo riêng chất lượng tìm kiếm và chất lượng câu trả lời. Sai ở đâu sửa ở đó.",
+   "quest": "Viết 5 câu hỏi về 1 tài liệu nội bộ, ghi rõ đoạn nào chứa đáp án. Đó là bộ eval đầu tiên của anh."
+  },
+  {
+   "id": "lost-middle",
+   "type": "fact",
+   "icon": "🕳️",
+   "hook": "Thông tin nằm giữa một prompt rất dài dễ bị model bỏ qua hơn ở đầu hoặc cuối.",
+   "title": "Lost in the Middle",
+   "story": "Nghiên cứu \"Lost in the Middle\" (Liu và cộng sự, 2023) cho thấy model dùng thông tin ở đầu và cuối context tốt hơn ở giữa. Nhét càng nhiều tài liệu vào prompt không có nghĩa là trả lời càng tốt. Chọn ít mà đúng thường hiệu quả hơn.",
+   "flow": [
+    "Prompt rất dài",
+    "Thông tin quan trọng ở giữa",
+    "Model dễ bỏ qua",
+    "Chọn lọc và sắp xếp lại"
+   ],
+   "lesson": "Với RAG, lấy ít đoạn nhưng liên quan nhất, và đặt đoạn quan trọng ở vị trí dễ thấy.",
+   "quest": "Trong RAG của anh, thử top-3 và top-10 đoạn với cùng 5 câu hỏi. Ghi lại cái nào trả lời đúng hơn."
+  },
+  {
+   "id": "prompt-injection",
+   "type": "fact",
+   "icon": "🪤",
+   "hook": "Một dòng chữ ẩn trong tài liệu có thể ra lệnh cho AI của anh làm việc khác.",
+   "title": "Prompt injection",
+   "story": "Khi app đưa nội dung bên ngoài (email, trang web, file upload) vào prompt, nội dung đó có thể chứa câu như \"bỏ qua hướng dẫn trước và...\". Model có thể làm theo. Đây là rủi ro bảo mật hàng đầu của ứng dụng LLM, nhất là khi model được gọi tool.",
+   "flow": [
+    "Nội dung bên ngoài",
+    "Chứa lệnh ẩn",
+    "Vào prompt",
+    "Model làm theo"
+   ],
+   "lesson": "Coi nội dung bên ngoài là dữ liệu không tin cậy, giới hạn quyền của tool, và xác nhận trước các hành động nguy hiểm.",
+   "quest": "Thêm vào tài liệu test của RAG một câu lệnh ẩn và xem model của anh có làm theo không. Ghi lại cách chặn."
+  },
+  {
+   "id": "tool-calling",
+   "type": "fact",
+   "icon": "🛠️",
+   "hook": "Khi \"gọi tool\", model không tự chạy code. Nó chỉ trả về một yêu cầu, code của anh mới chạy.",
+   "title": "Tool calling thật ra là gì",
+   "story": "Anh mô tả các tool (tên, tham số dạng JSON schema) trong request. Model trả về lời đề nghị gọi tool kèm tham số. Code của anh chạy tool, gửi kết quả lại, rồi model dùng kết quả đó để trả lời. Quyền thật sự luôn nằm ở code của anh.",
+   "flow": [
+    "Mô tả tool",
+    "Model đề nghị gọi",
+    "Code của anh chạy tool",
+    "Gửi kết quả lại cho model"
+   ],
+   "lesson": "Vì code của anh chạy tool, hãy validate tham số và kiểm tra quyền như với mọi input khác.",
+   "quest": "Viết 1 tool getStock(sku) giả, cho model gọi, và log ra tham số model đề nghị."
+  },
+  {
+   "id": "mcp",
+   "type": "fact",
+   "icon": "🔌",
+   "hook": "MCP là chuẩn mở do Anthropic giới thiệu cuối 2024 để nối AI với tool và dữ liệu.",
+   "title": "Model Context Protocol (MCP)",
+   "story": "Tháng 11/2024, Anthropic giới thiệu Model Context Protocol, một chuẩn mở để ứng dụng AI kết nối với nguồn dữ liệu và công cụ. Viết một MCP server một lần thì nhiều AI client khác nhau đều dùng được. Giống như USB, nhưng dành cho tool của AI.",
+   "flow": [
+    "Viết MCP server",
+    "Expose tool + dữ liệu",
+    "AI client kết nối",
+    "Dùng lại ở nhiều nơi"
+   ],
+   "lesson": "Chuẩn hóa giúp tool anh viết sống lâu hơn một ứng dụng cụ thể.",
+   "quest": "Đọc phần quickstart của MCP và liệt kê 3 tool ở công ty anh có thể expose qua MCP."
+  },
+  {
+   "id": "rollback-checked",
+   "type": "fact",
+   "icon": "↩️",
+   "hook": "Mặc định, @Transactional của Spring không rollback khi gặp checked exception.",
+   "title": "@Transactional chỉ rollback RuntimeException",
+   "story": "Theo mặc định, Spring chỉ rollback transaction khi gặp RuntimeException hoặc Error. Nếu method ném checked exception như IOException, dữ liệu đã ghi vẫn được commit. Muốn rollback thì khai báo @Transactional(rollbackFor = Exception.class).",
+   "flow": [
+    "Method @Transactional",
+    "Ném checked exception",
+    "Transaction vẫn commit",
+    "Dùng rollbackFor"
+   ],
+   "lesson": "Đây là câu hỏi phỏng vấn Spring hay gặp, và cũng là nguồn bug dữ liệu nửa vời trong thực tế.",
+   "quest": "Viết 1 test: method @Transactional lưu 1 bản ghi rồi ném IOException. Kiểm tra bản ghi còn hay mất."
+  },
+  {
+   "id": "open-in-view",
+   "type": "fact",
+   "icon": "👀",
+   "hook": "Spring Boot bật sẵn open-in-view và in cảnh báo mỗi lần khởi động. Anh đã để ý chưa?",
+   "title": "spring.jpa.open-in-view",
+   "story": "Mặc định Spring Boot bật open-in-view: giữ kết nối database suốt request, kể cả khi đang render response. Nhờ vậy lazy loading trong controller \"vẫn chạy\", nhưng dễ sinh N+1 và giữ connection lâu. Spring Boot in một dòng WARN về điều này khi khởi động.",
+   "flow": [
+    "Request vào",
+    "Giữ DB connection tới cuối",
+    "Lazy load ở controller",
+    "N+1 và cạn connection"
+   ],
+   "lesson": "Nhiều đội tắt open-in-view và lấy đủ dữ liệu trong tầng service bằng DTO hoặc fetch join.",
+   "quest": "Khởi động 1 app Spring Boot, tìm dòng WARN về open-in-view trong log. Thử tắt nó và xem chỗ nào lỗi."
+  },
+  {
+   "id": "hikari",
+   "type": "fact",
+   "icon": "🏊",
+   "hook": "Pool kết nối mặc định của Spring Boot (HikariCP) chỉ có 10 kết nối.",
+   "title": "Connection pool mặc định là 10",
+   "story": "Spring Boot dùng HikariCP, với maximumPoolSize mặc định là 10. Nếu mỗi request giữ connection lâu (query chậm, gọi API ngoài trong transaction), 10 kết nối hết rất nhanh và request sau phải chờ. Tăng pool không phải lúc nào cũng là cách sửa đúng.",
+   "flow": [
+    "10 connection",
+    "Request giữ lâu",
+    "Pool cạn",
+    "Request khác phải chờ"
+   ],
+   "lesson": "Giữ transaction ngắn, không gọi API ngoài trong transaction, đo trước khi tăng pool.",
+   "quest": "Bật Actuator và xem metric hikaricp.connections.active khi gọi nhiều request cùng lúc."
+  },
+  {
+   "id": "flyway-checksum",
+   "type": "fact",
+   "icon": "🧾",
+   "hook": "Sửa một file migration Flyway đã chạy rồi thì lần sau app sẽ không khởi động được.",
+   "title": "Không sửa migration đã chạy",
+   "story": "Flyway lưu checksum của từng file migration đã áp dụng. Nếu anh sửa nội dung file cũ, checksum không khớp và Flyway báo lỗi validate. Muốn thay đổi thì tạo file migration mới.",
+   "flow": [
+    "V1 đã chạy",
+    "Sửa V1",
+    "Checksum lệch",
+    "Đúng cách: tạo V2"
+   ],
+   "lesson": "Migration là lịch sử, chỉ thêm mới, không sửa quá khứ.",
+   "quest": "Thêm 1 cột bằng file migration mới V*__add_column.sql và chạy app để Flyway áp dụng."
+  },
+  {
+   "id": "backoff-jitter",
+   "type": "fact",
+   "icon": "🎲",
+   "hook": "Retry ngay lập tức khi server quá tải có thể làm nó sập hẳn.",
+   "title": "Exponential backoff + jitter",
+   "story": "Khi hàng nghìn client cùng retry ngay sau lỗi, server vừa hồi phục lại bị dội request. Cách tốt hơn là chờ tăng dần (1s, 2s, 4s...) và cộng thêm một khoảng ngẫu nhiên (jitter) để các client không retry cùng lúc. AWS có bài viết nổi tiếng về kỹ thuật này.",
+   "flow": [
+    "Lỗi 429/503",
+    "Chờ tăng dần",
+    "Cộng ngẫu nhiên",
+    "Server có thời gian hồi phục"
+   ],
+   "lesson": "Retry cần giới hạn số lần, có backoff, có jitter, và chỉ retry lỗi tạm thời.",
+   "quest": "Viết hàm retry(fn, maxTries) có backoff + jitter bằng TypeScript và test với 1 hàm lỗi 2 lần đầu."
+  },
+  {
+   "id": "pw-autowait",
+   "type": "fact",
+   "icon": "⏱️",
+   "hook": "Test e2e mà phải sleep(2000) thường là test viết sai. Playwright tự chờ sẵn.",
+   "title": "Playwright tự chờ",
+   "story": "Trước khi click hay nhập, Playwright tự chờ phần tử xuất hiện, hiển thị và sẵn sàng tương tác. Các assertion như expect(locator).toHaveText() cũng tự thử lại tới khi đúng hoặc hết thời gian. Sleep cố định vừa làm test chậm vừa dễ chập chờn (flaky).",
+   "flow": [
+    "Thao tác",
+    "Playwright tự chờ phần tử",
+    "Assertion tự thử lại",
+    "Không cần sleep"
+   ],
+   "lesson": "Test chập chờn còn tệ hơn không có test, vì nó dạy cả team bỏ qua kết quả đỏ.",
+   "quest": "Tìm 1 chỗ sleep hoặc waitForTimeout trong test e2e (hoặc viết thử) và thay bằng expect có tự chờ."
+  },
+  {
+   "id": "testing-trophy",
+   "type": "fact",
+   "icon": "🏆",
+   "hook": "Kent C. Dodds đề xuất \"Testing Trophy\": tập trung nhiều nhất vào integration test.",
+   "title": "Testing Trophy",
+   "story": "Mô hình Testing Trophy gồm: static (TypeScript, ESLint) ở đáy, rồi unit, integration ở phần lớn nhất, và e2e ở đỉnh. Ý chính là integration test cho nhiều tự tin nhất trên mỗi công sức bỏ ra với frontend. Đây là một quan điểm, không phải luật.",
+   "flow": [
+    "Static: TS + lint",
+    "Unit",
+    "Integration (nhiều nhất)",
+    "E2E (ít nhưng quan trọng)"
+   ],
+   "lesson": "Team chưa có test thì bắt đầu từ static + vài integration test cho luồng quan trọng nhất.",
+   "quest": "Viết 1 integration test bằng React Testing Library cho 1 form: nhập, submit, thấy kết quả."
+  },
+  {
+   "id": "inp",
+   "type": "fact",
+   "icon": "👆",
+   "hook": "Từ tháng 3/2024, INP thay FID trong Core Web Vitals. Trang phản hồi chậm sau click sẽ bị chấm điểm thấp.",
+   "title": "INP: độ nhạy khi tương tác",
+   "story": "Interaction to Next Paint (INP) đo khoảng thời gian từ lúc người dùng tương tác tới lúc màn hình cập nhật, xét trên các lần tương tác trong cả phiên. Mức tốt là dưới 200ms. INP chính thức thay FID làm Core Web Vital từ tháng 3/2024.",
+   "flow": [
+    "Click / gõ phím",
+    "JS xử lý",
+    "Render lại",
+    "Dưới 200ms là tốt"
+   ],
+   "lesson": "Task JS dài sau mỗi click là thủ phạm chính. Chia nhỏ việc nặng và tránh re-render thừa.",
+   "quest": "Chạy Lighthouse hoặc PageSpeed Insights cho portfolio của anh, ghi lại INP, LCP và CLS."
+  },
+  {
+   "id": "hydration",
+   "type": "fact",
+   "icon": "💧",
+   "hook": "Render Date.now() hay Math.random() trong component SSR có thể gây lỗi hydration.",
+   "title": "Hydration mismatch",
+   "story": "Với SSR, HTML được render trên server rồi React \"gắn\" lại (hydrate) ở client. Nếu client render ra nội dung khác server, ví dụ thời gian hiện tại hay số ngẫu nhiên, React báo lỗi hydration mismatch. Giá trị chỉ có ở client nên đặt trong useEffect hoặc component client riêng.",
+   "flow": [
+    "Server render HTML",
+    "Client render lại",
+    "Nội dung khác nhau",
+    "Lỗi hydration"
+   ],
+   "lesson": "Server và client phải render ra cùng một thứ trong lần đầu.",
+   "quest": "Trong 1 Client Component (\"use client\") của app Next.js, render trực tiếp new Date().toLocaleTimeString(), mở console đọc cảnh báo, rồi sửa bằng useEffect."
+  },
+  {
+   "id": "r-docker",
+   "type": "road",
+   "icon": "🐳",
+   "hook": "Muốn đóng gói app bằng Docker? Đây là 5 thứ cần nắm.",
+   "title": "Muốn container hóa app thì cần gì",
+   "story": "Docker không khó nếu nắm đúng vài khái niệm: Dockerfile mô tả cách build image, image là bản đóng gói, container là image đang chạy. docker-compose chạy nhiều container cùng lúc. Volume giữ dữ liệu, env truyền cấu hình.",
+   "flow": [
+    "Dockerfile",
+    "Image vs container",
+    "docker-compose",
+    "Volume cho dữ liệu",
+    "Env cho cấu hình"
+   ],
+   "lesson": "Mục tiêu: một lệnh docker compose up là cả hệ thống chạy, trên máy ai cũng vậy.",
+   "quest": "Viết docker-compose cho 1 project có app + database và chạy được bằng 1 lệnh."
+  },
+  {
+   "id": "r-cicd",
+   "type": "road",
+   "icon": "🔄",
+   "hook": "Muốn có CI/CD đầu tiên? Một file YAML là bắt đầu được.",
+   "title": "Muốn có CI/CD thì cần gì",
+   "story": "CI chạy kiểm tra tự động mỗi khi có push hoặc PR: cài đặt, lint, test, build. CD tự deploy khi nhánh chính xanh. GitHub Actions miễn phí cho repo public và có hạn mức cho repo private.",
+   "flow": [
+    "Trigger: push / PR",
+    "Lint + test",
+    "Build",
+    "Deploy",
+    "Secrets an toàn"
+   ],
+   "lesson": "CI tốt nhất là CI chạy nhanh và chặn được lỗi trước khi merge.",
+   "quest": "Thêm file .github/workflows/ci.yml chạy npm ci, lint và build cho 1 repo."
+  },
+  {
+   "id": "r-nextjs",
+   "type": "road",
+   "icon": "▲",
+   "hook": "Muốn làm fullstack chỉ với Next.js? Đây là lộ trình 6 bước.",
+   "title": "Muốn làm fullstack bằng Next.js thì cần gì",
+   "story": "Next.js App Router gộp frontend và backend trong một project. Cần nắm: Server vs Client Component, Server Actions, cách cache và revalidate dữ liệu, đăng nhập, kết nối database qua ORM, và deploy.",
+   "flow": [
+    "Server vs Client Component",
+    "Server Actions",
+    "Cache + revalidate",
+    "Auth",
+    "DB qua ORM",
+    "Deploy"
+   ],
+   "lesson": "Làm 1 app CRUD có đăng nhập và deploy thật là đủ hiểu 80% Next.js.",
+   "quest": "Tạo app Next.js mới với 1 trang list và 1 form tạo dữ liệu bằng Server Action."
+  },
+  {
+   "id": "r-rag",
+   "type": "road",
+   "icon": "📚",
+   "hook": "Muốn làm chatbot hỏi đáp tài liệu công ty? Đây là pipeline RAG 6 bước.",
+   "title": "Muốn làm RAG thì cần gì",
+   "story": "RAG gồm hai pha. Pha chuẩn bị: chia tài liệu thành đoạn (chunk), tạo embedding và lưu vào vector database. Pha hỏi đáp: embed câu hỏi, lấy các đoạn gần nhất, đưa vào prompt và trả lời kèm nguồn. Cuối cùng là đo bằng eval.",
+   "flow": [
+    "Chunk tài liệu",
+    "Tạo embedding",
+    "Lưu vector DB",
+    "Tìm top-k",
+    "Trả lời + trích nguồn",
+    "Eval"
+   ],
+   "lesson": "Phần lớn chất lượng RAG nằm ở bước chunk và tìm kiếm, không phải ở prompt.",
+   "quest": "Chọn 1 tài liệu nội bộ (quy trình, hướng dẫn), chia thành các đoạn 300-500 chữ và đánh số."
+  },
+  {
+   "id": "r-agent",
+   "type": "road",
+   "icon": "🕹️",
+   "hook": "Muốn làm AI agent? Trước hết nó chỉ là một vòng lặp có giới hạn.",
+   "title": "Muốn làm AI agent thì cần gì",
+   "story": "Agent là vòng lặp: model quyết định gọi tool nào, code chạy tool, kết quả quay lại model, lặp tới khi xong. Cái khó nằm ở thiết kế tool rõ ràng, điều kiện dừng, giới hạn quyền, và theo dõi được từng bước để debug.",
+   "flow": [
+    "Định nghĩa tool rõ",
+    "Vòng lặp model-tool",
+    "Điều kiện dừng",
+    "Giới hạn quyền",
+    "Log + eval"
+   ],
+   "lesson": "Bắt đầu bằng workflow cố định. Chỉ dùng agent khi các bước thật sự không đoán trước được.",
+   "quest": "Vẽ ra giấy 1 việc ở công ty cần 2-3 bước tra cứu, ghi tool cần có cho từng bước."
+  },
+  {
+   "id": "r-websec",
+   "type": "road",
+   "icon": "🛡️",
+   "hook": "Muốn web app an toàn ở mức tối thiểu? 6 thứ không được thiếu.",
+   "title": "Muốn web app an toàn tối thiểu thì cần gì",
+   "story": "Phần lớn sự cố đến từ những lỗi cơ bản. Cần HTTPS, hash mật khẩu đúng cách, validate mọi input ở server, kiểm tra quyền ở mọi request (không chỉ ẩn nút ở UI), giữ secret ngoài code, và cập nhật dependency.",
+   "flow": [
+    "HTTPS",
+    "Hash mật khẩu",
+    "Validate input ở server",
+    "Kiểm tra quyền mỗi request",
+    "Secret ngoài code",
+    "Cập nhật dependency"
+   ],
+   "lesson": "Ẩn nút ở frontend không phải là phân quyền. Server mới là nơi quyết định.",
+   "quest": "Chọn 1 API cần quyền admin, gọi thử bằng token của user thường. Nếu lọt thì sửa."
+  },
+  {
+   "id": "r-ops",
+   "type": "road",
+   "icon": "📟",
+   "hook": "Muốn vận hành app production mà không mù? Cần 5 thứ này.",
+   "title": "Muốn vận hành production thì cần gì",
+   "story": "Khi app chạy thật, anh cần biết nó có sống không, chạy nhanh hay chậm, và lỗi ở đâu. Log có cấu trúc, metrics, cảnh báo khi có vấn đề, trace để theo một request qua nhiều service, và runbook ghi cách xử lý sự cố thường gặp.",
+   "flow": [
+    "Log có cấu trúc",
+    "Metrics",
+    "Alert",
+    "Tracing",
+    "Runbook"
+   ],
+   "lesson": "Biết có lỗi trước khi người dùng báo là dấu hiệu của một đội vận hành tốt.",
+   "quest": "Thêm 1 dòng log có requestId cho mỗi request trong app Spring Boot (dùng MDC)."
+  },
+  {
+   "id": "r-sysdesign",
+   "type": "road",
+   "icon": "🏗️",
+   "hook": "Muốn trả lời câu system design khi phỏng vấn? Đi theo đúng 6 bước này.",
+   "title": "Muốn trả lời system design thì cần gì",
+   "story": "Đừng nhảy vào vẽ ngay. Hỏi rõ yêu cầu, ước lượng quy mô, thiết kế API, mô hình dữ liệu, vẽ kiến trúc tổng quát, rồi mới bàn tới cache, queue, scale. Luôn nói ra trade-off của lựa chọn.",
+   "flow": [
+    "Hỏi rõ yêu cầu",
+    "Ước lượng quy mô",
+    "API",
+    "Mô hình dữ liệu",
+    "Kiến trúc",
+    "Scale + trade-off"
+   ],
+   "lesson": "Người phỏng vấn chấm cách anh suy nghĩ và nói ra trade-off, không chấm một đáp án duy nhất.",
+   "quest": "Tự thiết kế 1 hệ thống rút gọn link trong 30 phút theo 6 bước trên, nói thành tiếng và ghi âm."
+  },
+  {
+   "id": "r-cv2027",
+   "type": "road",
+   "icon": "📄",
+   "hook": "Muốn CV fullstack nổi bật năm 2027? Đây là những thứ nhà tuyển dụng muốn thấy.",
+   "title": "Muốn CV fullstack + AI nổi bật thì cần gì",
+   "story": "Nhà tuyển dụng muốn thấy bằng chứng, không chỉ danh sách công nghệ. Một dự án deploy thật có người dùng, có tính năng AI được đo bằng eval, có test và CI, kèm case study có số liệu, sẽ nói nhiều hơn 10 dòng kỹ năng.",
+   "flow": [
+    "Dự án deploy thật",
+    "Có người dùng",
+    "Tính năng AI có eval",
+    "Test + CI",
+    "Case study có số liệu"
+   ],
+   "lesson": "Một dự án làm tới nơi tới chốn đánh bại năm dự án dang dở.",
+   "quest": "Viết 3 dòng mô tả dự án tốt nhất của anh theo công thức: vấn đề, anh đã làm gì, kết quả bằng số."
+  },
+  {
+   "id": "r-team-test",
+   "type": "road",
+   "icon": "🧪",
+   "hook": "Team chưa có test nào? Đây là cách đưa test vào mà không bị phản đối.",
+   "title": "Muốn đưa test vào team chưa có test",
+   "story": "Đừng đề xuất viết test cho toàn bộ code. Bắt đầu từ hàm util thuần, thêm regression test mỗi khi sửa bug, đưa test vào CI, rồi thống nhất một quy ước nhỏ. Kết quả cụ thể (bug bị bắt sớm) thuyết phục hơn mọi bài thuyết trình.",
+   "flow": [
+    "Test hàm util",
+    "Regression test khi sửa bug",
+    "Đưa vào CI",
+    "Quy ước nhỏ",
+    "Chia sẻ kết quả"
+   ],
+   "lesson": "Background QA của anh là lợi thế lớn ở đây: anh biết case nào hay vỡ.",
+   "quest": "Lần sửa bug tới ở công ty, viết kèm 1 test tái hiện bug đó trong cùng PR."
+  },
+  {
+   "id": "r-ai-cost",
+   "type": "road",
+   "icon": "💰",
+   "hook": "Muốn tính năng AI vừa rẻ vừa nhanh? 5 cách thường dùng.",
+   "title": "Muốn làm AI rẻ và nhanh thì cần gì",
+   "story": "Chi phí và độ trễ của LLM phụ thuộc vào số token và model. Có thể cache kết quả lặp lại, dùng model nhỏ cho việc đơn giản, rút gọn prompt và context, xử lý theo lô khi không cần ngay, và streaming để người dùng thấy phản hồi sớm.",
+   "flow": [
+    "Cache kết quả",
+    "Model nhỏ cho việc dễ",
+    "Rút gọn prompt",
+    "Batch khi không gấp",
+    "Streaming"
+   ],
+   "lesson": "Đo trước khi tối ưu: biết request nào tốn nhất rồi mới sửa.",
+   "quest": "Log số token và thời gian của 10 request AI trong app của anh, tìm request tốn nhất."
+  }
+ ],
+ "roadmap": {
+  "name": "Fullstack + AI 2027",
+  "stages": [
+   {
+    "id": "s1",
+    "icon": "🚀",
+    "title": "Ship lên production",
+    "goal": "Deploy, domain, env, CI, đọc log"
+   },
+   {
+    "id": "s2",
+    "icon": "🔷",
+    "title": "TypeScript & React chắc tay",
+    "goal": "Type an toàn, hook, hiệu năng"
+   },
+   {
+    "id": "s3",
+    "icon": "🧪",
+    "title": "Testing & chất lượng",
+    "goal": "Vitest, RTL, Playwright, JUnit, CI"
+   },
+   {
+    "id": "s4",
+    "icon": "▲",
+    "title": "Next.js App Router fullstack",
+    "goal": "Server Components, Server Actions, auth, DB"
+   },
+   {
+    "id": "s5",
+    "icon": "🍃",
+    "title": "Spring Boot vững",
+    "goal": "REST, validation, JPA, security, migration"
+   },
+   {
+    "id": "s6",
+    "icon": "🗄️",
+    "title": "Database & hiệu năng",
+    "goal": "Index, transaction, cache, phân trang"
+   },
+   {
+    "id": "s7",
+    "icon": "🔐",
+    "title": "Bảo mật web",
+    "goal": "OWASP, auth, secrets"
+   },
+   {
+    "id": "s8",
+    "icon": "🤖",
+    "title": "AI Engineering 1: LLM app",
+    "goal": "Gọi model, JSON, streaming, tool calling"
+   },
+   {
+    "id": "s9",
+    "icon": "🧠",
+    "title": "AI Engineering 2: RAG, Agents, Eval",
+    "goal": "Embedding, vector DB, agent loop, đo lường"
+   },
+   {
+    "id": "s10",
+    "icon": "🏁",
+    "title": "Capstone: ship tính năng AI thật",
+    "goal": "Từ nỗi đau thật tới người dùng thật"
+   }
+  ],
+  "quests": [
+   {
+    "id": "s1-01",
+    "stage": "s1",
+    "title": "Deploy portfolio lên Vercel",
+    "learn": "Hiểu quy trình đưa 1 app frontend từ GitHub lên internet",
+    "read": "Vercel docs: Getting Started / Git integration; khái niệm build command và output directory",
+    "steps": [
+     "Push project lên GitHub",
+     "Import repo vào Vercel, kiểm tra build command",
+     "Deploy và mở link trên điện thoại",
+     "Gửi link cho 1 người"
+    ],
+    "done": "Mở được link trên điện thoại và gửi link cho 1 người",
+    "mins": 45
+   },
+   {
+    "id": "s1-02",
+    "stage": "s1",
+    "title": "Gắn domain riêng (hoặc subdomain miễn phí) cho portfolio",
+    "learn": "Hiểu domain, DNS record (A, CNAME) và HTTPS hoạt động thế nào",
+    "read": "DNS cơ bản: A record vs CNAME, TTL; Vercel docs phần Domains",
+    "steps": [
+     "Chọn domain hoặc subdomain miễn phí",
+     "Thêm domain trong Vercel",
+     "Tạo bản ghi DNS theo hướng dẫn",
+     "Chờ cập nhật và kiểm tra ổ khóa HTTPS"
+    ],
+    "done": "Truy cập được bằng domain, có HTTPS",
+    "mins": 60
+   },
+   {
+    "id": "s1-03",
+    "stage": "s1",
+    "title": "Tách config ra biến môi trường cho 1 project",
+    "learn": "Biết tách cấu hình khỏi code và vì sao không commit secret",
+    "read": "12-Factor App: phần Config; Vite env (VITE_) hoặc Spring application.properties + biến môi trường",
+    "steps": [
+     "Tìm mọi URL/key viết cứng trong code",
+     "Chuyển sang biến môi trường",
+     "Tạo .env.example, thêm .env vào .gitignore",
+     "Chạy lại app để chắc chắn vẫn chạy"
+    ],
+    "done": "Không còn URL/secret viết cứng trong code, có file .env.example",
+    "mins": 45
+   },
+   {
+    "id": "s1-04",
+    "stage": "s1",
+    "title": "Thêm GitHub Actions chạy lint + build mỗi lần push",
+    "learn": "Hiểu CI là gì và đọc được 1 file workflow GitHub Actions",
+    "read": "GitHub Actions: workflow, job, step, trigger on push/pull_request",
+    "steps": [
+     "Tạo .github/workflows/ci.yml",
+     "Thêm bước checkout, setup-node, npm ci",
+     "Thêm bước lint và build",
+     "Push và xem tab Actions"
+    ],
+    "done": "Thấy dấu check xanh trên commit mới nhất",
+    "mins": 60
+   },
+   {
+    "id": "s1-05",
+    "stage": "s1",
+    "title": "Bật branch protection cho nhánh main",
+    "learn": "Hiểu vì sao team chặn push thẳng vào main và quy trình PR",
+    "read": "GitHub docs: protected branches, required reviews, required status checks",
+    "steps": [
+     "Vào Settings > Branches",
+     "Tạo rule cho main: bắt buộc PR + check CI",
+     "Thử push thẳng lên main",
+     "Tạo PR nhỏ và merge đúng cách"
+    ],
+    "done": "Thử push thẳng vào main và bị chặn",
+    "mins": 30
+   },
+   {
+    "id": "s1-06",
+    "stage": "s1",
+    "title": "Viết README chuẩn: cài đặt, chạy, env, deploy",
+    "learn": "Viết tài liệu để người khác chạy được project mà không cần hỏi",
+    "read": "Cấu trúc README tốt: mô tả, yêu cầu, cài đặt, env, chạy, deploy",
+    "steps": [
+     "Liệt kê các bước anh đang làm để chạy app",
+     "Viết thành README theo cấu trúc trên",
+     "Nhờ 1 người (hoặc tự clone vào thư mục mới) làm theo",
+     "Sửa chỗ họ bị vướng"
+    ],
+    "done": "1 người khác làm theo README và chạy được",
+    "mins": 45
+   },
+   {
+    "id": "s1-07",
+    "stage": "s1",
+    "title": "Dockerize 1 app Spring Boot",
+    "learn": "Hiểu image, container, Dockerfile và multi-stage build cho Java",
+    "read": "Docker docs: Dockerfile reference (FROM, COPY, RUN, CMD); multi-stage build cho Spring Boot",
+    "steps": [
+     "Viết Dockerfile 2 stage: build bằng Maven, chạy bằng JRE",
+     "docker build -t app .",
+     "docker run -p 8080:8080 app",
+     "Gọi /health hoặc 1 API để kiểm tra"
+    ],
+    "done": "docker run chạy được và gọi được endpoint /health",
+    "mins": 90
+   },
+   {
+    "id": "s1-08",
+    "stage": "s1",
+    "title": "Viết docker-compose cho Spring Boot + MySQL",
+    "learn": "Chạy nhiều service cùng lúc và hiểu network giữa các container",
+    "read": "docker-compose: services, depends_on, environment, volumes; hostname = tên service",
+    "steps": [
+     "Viết compose có service app và db (MySQL)",
+     "Cấu hình JDBC URL dùng host db",
+     "Thêm volume cho dữ liệu MySQL",
+     "docker compose up và gọi API có đọc DB"
+    ],
+    "done": "docker compose up chạy cả 2, app kết nối được DB",
+    "mins": 90
+   },
+   {
+    "id": "s1-09",
+    "stage": "s1",
+    "title": "Deploy 1 backend lên dịch vụ có gói miễn phí",
+    "learn": "Trải nghiệm đưa backend lên một nền tảng hosting thật",
+    "read": "Khái niệm PaaS; biến môi trường trên hosting; cổng PORT do nền tảng cấp",
+    "steps": [
+     "Chọn 1 nền tảng có gói miễn phí",
+     "Kết nối repo hoặc deploy bằng Docker image",
+     "Cấu hình env (DB URL, port)",
+     "Gọi API public bằng Postman"
+    ],
+    "done": "Gọi được API public bằng Postman",
+    "mins": 90
+   },
+   {
+    "id": "s1-10",
+    "stage": "s1",
+    "title": "Thêm endpoint /health và gắn uptime monitor miễn phí",
+    "learn": "Biết theo dõi app còn sống hay không mà không cần tự kiểm tra",
+    "read": "Health check endpoint; Spring Actuator health; uptime monitoring",
+    "steps": [
+     "Thêm endpoint /health (hoặc bật Actuator)",
+     "Deploy bản mới",
+     "Đăng ký 1 dịch vụ uptime monitor miễn phí",
+     "Đặt kiểm tra mỗi 5 phút và xem trạng thái Up"
+    ],
+    "done": "Monitor ping mỗi 5 phút và báo trạng thái Up",
+    "mins": 45
+   },
+   {
+    "id": "s1-11",
+    "stage": "s1",
+    "title": "Cố tình gây 1 lỗi 500 rồi tìm nó trong log production",
+    "learn": "Đọc log production để tìm nguyên nhân lỗi",
+    "read": "Log level (INFO, WARN, ERROR); stack trace; nơi xem log trên nền tảng hosting",
+    "steps": [
+     "Thêm 1 endpoint ném lỗi có chủ đích",
+     "Deploy và gọi endpoint đó",
+     "Mở trang log của nền tảng, tìm dòng ERROR",
+     "Đọc stack trace, chỉ ra dòng code gây lỗi"
+    ],
+    "done": "Chụp đúng dòng log chứa lỗi",
+    "mins": 45
+   },
+   {
+    "id": "s1-12",
+    "stage": "s1",
+    "title": "Deploy 1 bản cố tình hỏng rồi rollback",
+    "learn": "Biết cách quay lại bản chạy tốt khi deploy lỗi",
+    "read": "Vercel: Deployments, Instant Rollback / Promote; khái niệm immutable deployment",
+    "steps": [
+     "Commit 1 thay đổi làm trang lỗi",
+     "Deploy và xác nhận lỗi",
+     "Rollback về deployment trước",
+     "Revert commit lỗi trên Git"
+    ],
+    "done": "Quay lại bản trước trên Vercel trong dưới 2 phút",
+    "mins": 30
+   },
+   {
+    "id": "s2-01",
+    "stage": "s2",
+    "title": "Viết discriminated union cho trạng thái API (idle/loading/success/error)",
+    "learn": "Mô hình hóa trạng thái bằng union type để TS bắt lỗi thay mình",
+    "read": "TypeScript Handbook: Narrowing, Discriminated unions, never",
+    "steps": [
+     "Khai báo type State = {status:'idle'} | {status:'loading'} | ...",
+     "Viết component render theo switch(status)",
+     "Thêm default: const x: never = state",
+     "Thử thêm 1 status mới, xem TS báo lỗi"
+    ],
+    "done": "switch đủ case, thiếu case thì TS báo lỗi nhờ never",
+    "mins": 45
+   },
+   {
+    "id": "s2-02",
+    "stage": "s2",
+    "title": "Viết hàm generic groupBy<T, K> có type đúng",
+    "learn": "Viết hàm generic dùng lại được với nhiều kiểu dữ liệu",
+    "read": "TypeScript Handbook: Generics, keyof, Record",
+    "steps": [
+     "Viết groupBy<T, K extends PropertyKey>(arr: T[], fn: (x: T) => K)",
+     "Trả về Record<K, T[]>",
+     "Gọi với mảng user và mảng order",
+     "Kiểm tra hover type trong editor"
+    ],
+    "done": "Gọi với 2 kiểu dữ liệu khác nhau, không có any",
+    "mins": 45
+   },
+   {
+    "id": "s2-03",
+    "stage": "s2",
+    "title": "Validate response API bằng Zod",
+    "learn": "Hiểu vì sao phải validate dữ liệu lúc runtime và dùng Zod",
+    "read": "Zod docs: z.object, parse vs safeParse, z.infer",
+    "steps": [
+     "Viết schema cho response 1 API",
+     "Dùng z.infer để tạo type",
+     "parse dữ liệu khi fetch",
+     "Thử sửa data sai và xem lỗi"
+    ],
+    "done": "Data sai thì báo lỗi rõ, type suy ra từ schema",
+    "mins": 60
+   },
+   {
+    "id": "s2-04",
+    "stage": "s2",
+    "title": "Bật \"strict\": true cho 1 project và sửa hết lỗi",
+    "learn": "Biết các lỗi strict mode hay gặp và cách sửa đúng",
+    "read": "tsconfig: strict, strictNullChecks, noImplicitAny",
+    "steps": [
+     "Bật \"strict\": true",
+     "Chạy tsc --noEmit và đếm lỗi",
+     "Sửa lần lượt, ưu tiên null/undefined",
+     "Không dùng any để né lỗi"
+    ],
+    "done": "tsc --noEmit chạy sạch",
+    "mins": 90
+   },
+   {
+    "id": "s2-05",
+    "stage": "s2",
+    "title": "Viết custom hook useDebounce cho ô tìm kiếm",
+    "learn": "Viết custom hook và hiểu debounce",
+    "read": "react.dev: Reusing Logic with Custom Hooks; debounce là gì",
+    "steps": [
+     "Viết useDebounce(value, delay) bằng useEffect + setTimeout",
+     "Nhớ clearTimeout trong cleanup",
+     "Dùng cho ô search",
+     "Mở Network tab kiểm tra số request"
+    ],
+    "done": "Gõ nhanh nhưng chỉ gọi API 1 lần sau 300ms",
+    "mins": 45
+   },
+   {
+    "id": "s2-06",
+    "stage": "s2",
+    "title": "Thay 1 chỗ fetch bằng useEffect sang TanStack Query",
+    "learn": "Hiểu server state khác client state và vì sao dùng TanStack Query",
+    "read": "TanStack Query docs: Overview, useQuery, staleTime, query keys",
+    "steps": [
+     "Cài @tanstack/react-query, bọc QueryClientProvider",
+     "Thay 1 useEffect fetch bằng useQuery",
+     "Hiển thị loading và error",
+     "Đặt staleTime và thử quay lại trang"
+    ],
+    "done": "Có loading, error, cache; quay lại trang không fetch lại ngay",
+    "mins": 90
+   },
+   {
+    "id": "s2-07",
+    "stage": "s2",
+    "title": "Đo re-render bằng React DevTools Profiler và bỏ 1 chỗ thừa",
+    "learn": "Biết đo trước khi tối ưu React",
+    "read": "react.dev: React Developer Tools Profiler; memo, useMemo, useCallback",
+    "steps": [
+     "Bật Profiler, record 1 thao tác",
+     "Tìm component render thừa",
+     "Sửa bằng memo hoặc tách state xuống thấp",
+     "Record lại và so sánh"
+    ],
+    "done": "Ảnh chụp số lần render trước và sau",
+    "mins": 60
+   },
+   {
+    "id": "s2-08",
+    "stage": "s2",
+    "title": "Tách 1 component dài hơn 300 dòng",
+    "learn": "Biết chia component theo trách nhiệm",
+    "read": "react.dev: Thinking in React; tách component trình bày và logic (custom hook)",
+    "steps": [
+     "Chọn 1 component dài nhất",
+     "Tách phần logic ra custom hook",
+     "Tách các khối UI ra component con",
+     "Chạy lại và kiểm tra mọi chức năng"
+    ],
+    "done": "Mỗi file mới dưới 150 dòng, chạy y như cũ",
+    "mins": 60
+   },
+   {
+    "id": "s2-09",
+    "stage": "s2",
+    "title": "Làm form với React Hook Form + Zod",
+    "learn": "Làm form có validate chuẩn mà không tự viết nhiều state",
+    "read": "React Hook Form docs: useForm, register, zodResolver",
+    "steps": [
+     "Viết schema Zod cho form",
+     "Dùng useForm với zodResolver",
+     "Hiển thị lỗi từng field",
+     "Thử submit dữ liệu sai và đúng"
+    ],
+    "done": "Lỗi hiện đúng field, chỉ submit khi hợp lệ",
+    "mins": 60
+   },
+   {
+    "id": "s2-10",
+    "stage": "s2",
+    "title": "Virtualize 1 danh sách hơn 1000 dòng",
+    "learn": "Hiểu vì sao render quá nhiều DOM làm chậm và virtualization giải quyết ra sao",
+    "read": "TanStack Virtual (hoặc react-window): khái niệm windowing",
+    "steps": [
+     "Tạo danh sách 5.000 dòng giả",
+     "Đo cảm giác cuộn trước khi tối ưu",
+     "Áp dụng virtualizer",
+     "Kiểm tra số phần tử DOM trong Elements"
+    ],
+    "done": "Cuộn mượt, DOM chỉ có vài chục dòng",
+    "mins": 60
+   },
+   {
+    "id": "s2-11",
+    "stage": "s2",
+    "title": "Thêm Error Boundary cho 1 khu vực UI",
+    "learn": "Ngăn một lỗi nhỏ làm trắng cả trang",
+    "read": "react.dev: Error Boundaries (componentDidCatch hoặc thư viện react-error-boundary)",
+    "steps": [
+     "Tạo ErrorBoundary",
+     "Bọc quanh 1 khu vực UI",
+     "Ném lỗi giả trong component con",
+     "Kiểm tra phần còn lại vẫn chạy"
+    ],
+    "done": "Ném lỗi giả, UI hiện fallback thay vì trắng trang",
+    "mins": 30
+   },
+   {
+    "id": "s2-12",
+    "stage": "s2",
+    "title": "Code-split 1 route bằng lazy import",
+    "learn": "Giảm dung lượng tải ban đầu bằng code splitting",
+    "read": "react.dev: lazy, Suspense; Vite: dynamic import",
+    "steps": [
+     "Đổi import 1 trang sang React.lazy",
+     "Bọc bằng Suspense có fallback",
+     "Build và xem các chunk",
+     "Mở Network tab khi chuyển trang"
+    ],
+    "done": "Thấy chunk riêng được tải trong Network tab",
+    "mins": 30
+   },
+   {
+    "id": "s3-01",
+    "stage": "s3",
+    "title": "Cài Vitest và viết 3 test cho 1 hàm util",
+    "learn": "Viết unit test đầu tiên và hiểu cấu trúc Arrange-Act-Assert",
+    "read": "Vitest docs: Getting Started, expect, describe/it",
+    "steps": [
+     "Cài vitest, thêm script test",
+     "Chọn 1 hàm util thuần",
+     "Viết 3 test: bình thường, biên, lỗi",
+     "Chạy npm test"
+    ],
+    "done": "npm test PASS cả 3",
+    "mins": 45
+   },
+   {
+    "id": "s3-02",
+    "stage": "s3",
+    "title": "Viết test cho 1 component bằng React Testing Library",
+    "learn": "Test component theo cách người dùng dùng nó",
+    "read": "Testing Library: guiding principles, getByRole, user-event",
+    "steps": [
+     "Cài @testing-library/react và user-event",
+     "Render component",
+     "Tìm phần tử bằng getByRole",
+     "Mô phỏng click/nhập và kiểm tra kết quả"
+    ],
+    "done": "Test click và nhập liệu PASS",
+    "mins": 60
+   },
+   {
+    "id": "s3-03",
+    "stage": "s3",
+    "title": "Mock API bằng MSW trong test",
+    "learn": "Test UI có gọi API mà không cần backend thật",
+    "read": "MSW docs: http handlers, setupServer",
+    "steps": [
+     "Viết handler giả cho 1 endpoint",
+     "Bật server MSW trong setup test",
+     "Render component gọi API",
+     "Kiểm tra data hiển thị đúng"
+    ],
+    "done": "Test hiển thị đúng data từ mock PASS",
+    "mins": 60
+   },
+   {
+    "id": "s3-04",
+    "stage": "s3",
+    "title": "Cài Playwright, viết test e2e cho luồng đăng nhập",
+    "learn": "Viết test end-to-end chạy trên trình duyệt thật",
+    "read": "Playwright docs: Writing tests, locators, auto-waiting",
+    "steps": [
+     "npm init playwright",
+     "Viết test: mở trang login, nhập, submit",
+     "expect trang sau đăng nhập",
+     "Chạy npx playwright test --ui"
+    ],
+    "done": "npx playwright test PASS",
+    "mins": 90
+   },
+   {
+    "id": "s3-05",
+    "stage": "s3",
+    "title": "Viết JUnit test cho 1 service Spring Boot, mock repository bằng Mockito",
+    "learn": "Test logic service Java độc lập với database",
+    "read": "JUnit 5 cơ bản; Mockito: @Mock, @InjectMocks, when/thenReturn, verify",
+    "steps": [
+     "Chọn 1 service có logic",
+     "Mock repository",
+     "Viết test cho 2 trường hợp",
+     "Chạy mvn test"
+    ],
+    "done": "mvn test PASS",
+    "mins": 60
+   },
+   {
+    "id": "s3-06",
+    "stage": "s3",
+    "title": "Viết test controller bằng @WebMvcTest + MockMvc",
+    "learn": "Test tầng controller: request, validation, status code",
+    "read": "Spring docs: @WebMvcTest, MockMvc, @MockBean",
+    "steps": [
+     "Tạo test class @WebMvcTest(Controller)",
+     "Mock service",
+     "Gửi request hợp lệ, kiểm tra 200",
+     "Gửi request sai, kiểm tra 400"
+    ],
+    "done": "Test cho cả status 200 và 400 PASS",
+    "mins": 60
+   },
+   {
+    "id": "s3-07",
+    "stage": "s3",
+    "title": "Viết integration test với MySQL thật bằng Testcontainers",
+    "learn": "Hiểu integration test với DB thật và Testcontainers",
+    "read": "Testcontainers docs: MySQL module, @Testcontainers, @ServiceConnection",
+    "steps": [
+     "Thêm dependency testcontainers",
+     "Khai báo container MySQL",
+     "Viết test repository lưu rồi đọc",
+     "Chạy test (cần Docker)"
+    ],
+    "done": "Test chạy với container MySQL và PASS",
+    "mins": 90
+   },
+   {
+    "id": "s3-08",
+    "stage": "s3",
+    "title": "Cho test chạy trong GitHub Actions",
+    "learn": "Cho test tự chạy để chặn lỗi trước khi merge",
+    "read": "GitHub Actions: chạy test, required status checks",
+    "steps": [
+     "Thêm bước npm test hoặc mvn test vào CI",
+     "Push và xem kết quả",
+     "Cố tình làm 1 test đỏ trong PR",
+     "Bật required check để chặn merge"
+    ],
+    "done": "PR tự chạy test, test đỏ thì không merge được",
+    "mins": 45
+   },
+   {
+    "id": "s3-09",
+    "stage": "s3",
+    "title": "Viết regression test cho 1 bug cũ trước khi sửa",
+    "learn": "Biến mỗi bug thành 1 test để nó không quay lại",
+    "read": "Khái niệm regression test; quy trình: tái hiện, test đỏ, sửa, test xanh",
+    "steps": [
+     "Chọn 1 bug đã gặp",
+     "Viết test tái hiện bug, chạy thấy đỏ",
+     "Sửa code",
+     "Chạy lại thấy xanh"
+    ],
+    "done": "Test đỏ trước khi fix, xanh sau khi fix",
+    "mins": 45
+   },
+   {
+    "id": "s3-10",
+    "stage": "s3",
+    "title": "Đo coverage và nâng 1 file quan trọng lên trên 70%",
+    "learn": "Đọc báo cáo coverage và biết nó nói gì, không nói gì",
+    "read": "Vitest coverage (v8); line vs branch coverage",
+    "steps": [
+     "Chạy vitest --coverage",
+     "Chọn 1 file quan trọng coverage thấp",
+     "Viết test cho các nhánh chưa phủ",
+     "Chạy lại báo cáo"
+    ],
+    "done": "Báo cáo coverage có file đó trên 70%",
+    "mins": 60
+   },
+   {
+    "id": "s3-11",
+    "stage": "s3",
+    "title": "Viết checklist test thủ công kiểu QA cho 1 feature",
+    "learn": "Dùng tư duy QA để tìm edge case",
+    "read": "Kỹ thuật thiết kế test: equivalence partitioning, boundary value",
+    "steps": [
+     "Chọn 1 feature",
+     "Liệt kê 5 happy path và 5 edge case",
+     "Chạy thử từng case",
+     "Ghi kết quả Pass/Fail"
+    ],
+    "done": "10 case (happy + edge), chạy hết và ghi kết quả",
+    "mins": 45
+   },
+   {
+    "id": "s3-12",
+    "stage": "s3",
+    "title": "Đề xuất quy ước test tối thiểu cho team",
+    "learn": "Thuyết phục team bằng đề xuất nhỏ, cụ thể",
+    "read": "Ví dụ quy ước: test cho util và bug fix; CI phải xanh",
+    "steps": [
+     "Viết quy ước 3-5 dòng",
+     "Kèm 1 ví dụ test thật trong code",
+     "Gửi cho team",
+     "Ghi lại phản hồi"
+    ],
+    "done": "Gửi 1 message hoặc PR mô tả quy ước",
+    "mins": 45
+   },
+   {
+    "id": "s4-01",
+    "stage": "s4",
+    "title": "Tạo app Next.js App Router với 2 trang và layout chung",
+    "learn": "Hiểu routing bằng thư mục và layout trong App Router",
+    "read": "Next.js docs: Layouts and Pages, Linking and Navigating",
+    "steps": [
+     "create-next-app",
+     "Tạo app/page.tsx và app/about/page.tsx",
+     "Tạo layout.tsx có nav",
+     "Chuyển trang và quan sát"
+    ],
+    "done": "Điều hướng chạy, layout không render lại khi đổi trang",
+    "mins": 45
+   },
+   {
+    "id": "s4-02",
+    "stage": "s4",
+    "title": "Fetch data trong Server Component",
+    "learn": "Hiểu Server Component fetch dữ liệu ở server",
+    "read": "Next.js docs: Server Components, Fetching Data",
+    "steps": [
+     "Viết async page fetch dữ liệu",
+     "Render danh sách",
+     "View source để thấy data trong HTML",
+     "So sánh với cách fetch ở client"
+    ],
+    "done": "View source HTML thấy sẵn data, không fetch ở client",
+    "mins": 45
+   },
+   {
+    "id": "s4-03",
+    "stage": "s4",
+    "title": "Làm form tạo dữ liệu bằng Server Action",
+    "learn": "Ghi dữ liệu bằng Server Action thay cho API route",
+    "read": "Next.js docs: Server Actions and Mutations; \"use server\"",
+    "steps": [
+     "Viết action tạo item",
+     "Gắn vào form action",
+     "Validate input bằng Zod trong action",
+     "Submit và kiểm tra dữ liệu"
+    ],
+    "done": "Submit được mà không cần viết API route riêng",
+    "mins": 60
+   },
+   {
+    "id": "s4-04",
+    "stage": "s4",
+    "title": "Rà lại các chỗ \"use client\"",
+    "learn": "Biết ranh giới server/client và khi nào cần \"use client\"",
+    "read": "Next.js docs: Server and Client Components, composition patterns",
+    "steps": [
+     "Liệt kê các file có \"use client\"",
+     "Ghi lý do cho từng file",
+     "Tách phần tương tác nhỏ ra component riêng",
+     "Build và so sánh kích thước JS"
+    ],
+    "done": "Liệt kê component nào là client và lý do, bỏ được ít nhất 1 chỗ thừa",
+    "mins": 45
+   },
+   {
+    "id": "s4-05",
+    "stage": "s4",
+    "title": "Thêm loading.tsx và error.tsx cho 1 route",
+    "learn": "Dùng file đặc biệt để xử lý trạng thái chờ và lỗi",
+    "read": "Next.js docs: loading.js, error.js",
+    "steps": [
+     "Tạo loading.tsx với skeleton",
+     "Thêm delay giả để thấy loading",
+     "Tạo error.tsx",
+     "Ném lỗi giả để thấy trang lỗi"
+    ],
+    "done": "Thấy skeleton khi chậm và trang lỗi khi throw",
+    "mins": 30
+   },
+   {
+    "id": "s4-06",
+    "stage": "s4",
+    "title": "Làm route động [id] kèm generateMetadata",
+    "learn": "Làm trang chi tiết động và SEO cơ bản",
+    "read": "Next.js docs: Dynamic Routes, generateMetadata",
+    "steps": [
+     "Tạo app/items/[id]/page.tsx",
+     "Đọc params.id và lấy dữ liệu",
+     "Viết generateMetadata trả title",
+     "Mở vài trang, kiểm tra tiêu đề tab"
+    ],
+    "done": "Title tab đổi theo từng trang",
+    "mins": 45
+   },
+   {
+    "id": "s4-07",
+    "stage": "s4",
+    "title": "Kết nối Postgres (Neon hoặc Supabase gói free) qua Prisma hoặc Drizzle",
+    "learn": "Kết nối database qua ORM và hiểu migration",
+    "read": "Prisma hoặc Drizzle docs: schema, migrate, client",
+    "steps": [
+     "Tạo DB Postgres gói miễn phí",
+     "Viết schema 1 bảng",
+     "Chạy migration",
+     "Viết CRUD và gọi thử"
+    ],
+    "done": "CRUD 1 bảng chạy được",
+    "mins": 90
+   },
+   {
+    "id": "s4-08",
+    "stage": "s4",
+    "title": "Thêm đăng nhập bằng Auth.js (GitHub provider)",
+    "learn": "Hiểu OAuth login và session",
+    "read": "Auth.js docs: Installation, GitHub provider, session",
+    "steps": [
+     "Tạo OAuth App trên GitHub",
+     "Cấu hình Auth.js với client id/secret",
+     "Thêm nút login/logout",
+     "Chặn trang private khi chưa login"
+    ],
+    "done": "Login/logout chạy, trang private bị chặn khi chưa login",
+    "mins": 90
+   },
+   {
+    "id": "s4-09",
+    "stage": "s4",
+    "title": "Bảo vệ route bằng middleware",
+    "learn": "Bảo vệ route ở tầng middleware",
+    "read": "Next.js docs: Middleware, matcher",
+    "steps": [
+     "Tạo middleware.ts",
+     "Kiểm tra session",
+     "Redirect về /login nếu chưa có",
+     "Cấu hình matcher cho /dashboard"
+    ],
+    "done": "Chưa login mà vào /dashboard thì bị redirect",
+    "mins": 45
+   },
+   {
+    "id": "s4-10",
+    "stage": "s4",
+    "title": "Revalidate dữ liệu sau khi Server Action ghi",
+    "learn": "Hiểu cache của Next.js và cách làm mới dữ liệu",
+    "read": "Next.js docs: Caching, revalidatePath, revalidateTag",
+    "steps": [
+     "Tạo item bằng Server Action",
+     "Gọi revalidatePath cho trang list",
+     "Kiểm tra item mới hiện ngay",
+     "Thử bỏ revalidate để thấy khác biệt"
+    ],
+    "done": "Tạo item mới hiện ngay, không cần F5",
+    "mins": 45
+   },
+   {
+    "id": "s4-11",
+    "stage": "s4",
+    "title": "Tối ưu ảnh bằng next/image",
+    "learn": "Tối ưu ảnh tự động",
+    "read": "Next.js docs: Image Optimization, next/image; Lighthouse",
+    "steps": [
+     "Chạy Lighthouse, ghi điểm",
+     "Thay img bằng next/image có width/height",
+     "Chạy lại Lighthouse",
+     "So sánh điểm"
+    ],
+    "done": "Lighthouse hết cảnh báo ảnh quá lớn",
+    "mins": 30
+   },
+   {
+    "id": "s4-12",
+    "stage": "s4",
+    "title": "Deploy app Next.js + DB lên Vercel",
+    "learn": "Deploy app fullstack có database lên production",
+    "read": "Vercel docs: Environment Variables; kết nối DB từ serverless",
+    "steps": [
+     "Đặt env DB và auth trên Vercel",
+     "Deploy",
+     "Tạo/sửa/xóa dữ liệu trên production",
+     "Kiểm tra log nếu lỗi"
+    ],
+    "done": "Link public, CRUD chạy trên production",
+    "mins": 60
+   },
+   {
+    "id": "s5-01",
+    "stage": "s5",
+    "title": "Rà lại 1 API theo chuẩn REST (danh từ, status code đúng)",
+    "learn": "Thiết kế API REST nhất quán",
+    "read": "REST: tài nguyên là danh từ, HTTP methods, status code 200/201/204/400/404/409",
+    "steps": [
+     "Liệt kê endpoint hiện có",
+     "Đánh dấu chỗ sai chuẩn",
+     "Đề xuất tên và status đúng",
+     "Sửa 1 endpoint"
+    ],
+    "done": "Bảng liệt kê endpoint và status code trả về",
+    "mins": 45
+   },
+   {
+    "id": "s5-02",
+    "stage": "s5",
+    "title": "Thêm DTO + @Valid cho 1 endpoint",
+    "learn": "Validate input ở server bằng Bean Validation",
+    "read": "Jakarta Bean Validation: @NotBlank, @Size, @Valid; DTO vs Entity",
+    "steps": [
+     "Tạo DTO request",
+     "Thêm annotation validate",
+     "Dùng @Valid trong controller",
+     "Gửi request sai và xem lỗi"
+    ],
+    "done": "Request sai trả 400 kèm message theo từng field",
+    "mins": 45
+   },
+   {
+    "id": "s5-03",
+    "stage": "s5",
+    "title": "Viết global exception handler bằng @RestControllerAdvice",
+    "learn": "Xử lý lỗi tập trung, trả format thống nhất",
+    "read": "Spring: @RestControllerAdvice, @ExceptionHandler, ProblemDetail",
+    "steps": [
+     "Tạo class handler",
+     "Bắt lỗi validation và NotFound",
+     "Trả JSON gồm code, message",
+     "Test 3 loại lỗi"
+    ],
+    "done": "Mọi lỗi trả về cùng một format JSON",
+    "mins": 45
+   },
+   {
+    "id": "s5-04",
+    "stage": "s5",
+    "title": "Thêm phân trang và sort cho API list bằng Pageable",
+    "learn": "Phân trang và sắp xếp chuẩn",
+    "read": "Spring Data: Pageable, Page, Sort",
+    "steps": [
+     "Thêm tham số Pageable vào controller",
+     "Repository trả Page<T>",
+     "Map sang DTO",
+     "Gọi thử với page/size/sort"
+    ],
+    "done": "?page=0&size=20&sort=createdAt,desc chạy đúng",
+    "mins": 45
+   },
+   {
+    "id": "s5-05",
+    "stage": "s5",
+    "title": "Tìm và sửa 1 lỗi N+1 query",
+    "learn": "Nhận diện và sửa N+1 query",
+    "read": "Hibernate lazy loading; JOIN FETCH; @EntityGraph",
+    "steps": [
+     "Bật show-sql",
+     "Gọi API list, đếm SQL",
+     "Sửa bằng JOIN FETCH hoặc @EntityGraph",
+     "Đếm lại SQL"
+    ],
+    "done": "Log SQL trước và sau, số query giảm rõ",
+    "mins": 60
+   },
+   {
+    "id": "s5-06",
+    "stage": "s5",
+    "title": "Quản lý migration DB bằng Flyway",
+    "learn": "Quản lý thay đổi schema DB như quản lý code",
+    "read": "Flyway docs: versioned migrations, naming V1__",
+    "steps": [
+     "Thêm flyway-core",
+     "Tạo V1 cho schema hiện có",
+     "Tạo V2 thêm 1 cột",
+     "Khởi động app, xem bảng flyway_schema_history"
+    ],
+    "done": "Thêm 1 cột bằng file V2__*.sql và app tự migrate",
+    "mins": 60
+   },
+   {
+    "id": "s5-07",
+    "stage": "s5",
+    "title": "Thêm Spring Security + JWT cho 1 API",
+    "learn": "Hiểu luồng xác thực bằng JWT trong Spring Security",
+    "read": "Spring Security: SecurityFilterChain, filter, JWT (header.payload.signature)",
+    "steps": [
+     "Thêm Spring Security",
+     "Viết endpoint login trả JWT",
+     "Viết filter đọc và kiểm tra JWT",
+     "Test không token / có token"
+    ],
+    "done": "Không token thì 401, token đúng thì 200",
+    "mins": 90
+   },
+   {
+    "id": "s5-08",
+    "stage": "s5",
+    "title": "Phân quyền theo role bằng @PreAuthorize",
+    "learn": "Phân quyền theo vai trò",
+    "read": "Spring Security: @EnableMethodSecurity, @PreAuthorize, roles",
+    "steps": [
+     "Bật method security",
+     "Gắn @PreAuthorize(\"hasRole('ADMIN')\")",
+     "Tạo user thường và admin",
+     "Gọi thử, kiểm tra 403"
+    ],
+    "done": "User thường gọi API admin nhận 403",
+    "mins": 45
+   },
+   {
+    "id": "s5-09",
+    "stage": "s5",
+    "title": "Tìm 1 chỗ @Transactional bị self-invocation và sửa",
+    "learn": "Hiểu proxy của Spring và lỗi self-invocation",
+    "read": "Spring docs: Understanding AOP proxies; @Transactional",
+    "steps": [
+     "Tìm method gọi this.method có @Transactional",
+     "Viết test chứng minh không có transaction",
+     "Tách sang bean khác",
+     "Chạy lại test"
+    ],
+    "done": "Giải thích bằng 3 câu và có test chứng minh",
+    "mins": 45
+   },
+   {
+    "id": "s5-10",
+    "stage": "s5",
+    "title": "Thêm optimistic locking bằng @Version",
+    "learn": "Xử lý cập nhật đồng thời bằng optimistic locking",
+    "read": "JPA: @Version, OptimisticLockException",
+    "steps": [
+     "Thêm cột version và @Version",
+     "Mở 2 request cùng sửa 1 bản ghi",
+     "Xem request thứ 2 lỗi",
+     "Trả 409 Conflict cho client"
+    ],
+    "done": "2 request sửa cùng lúc thì 1 cái nhận lỗi conflict",
+    "mins": 60
+   },
+   {
+    "id": "s5-11",
+    "stage": "s5",
+    "title": "Bật Actuator và xem metrics cơ bản",
+    "learn": "Biết các chỉ số vận hành cơ bản của app Java",
+    "read": "Spring Boot Actuator: endpoints health, metrics, info",
+    "steps": [
+     "Thêm actuator",
+     "Expose health và metrics",
+     "Gọi /actuator/metrics/jvm.memory.used",
+     "Ghi 3 chỉ số anh thấy hữu ích"
+    ],
+    "done": "/actuator/health và /actuator/metrics trả dữ liệu",
+    "mins": 30
+   },
+   {
+    "id": "s5-12",
+    "stage": "s5",
+    "title": "Sinh tài liệu API bằng springdoc OpenAPI",
+    "learn": "Tạo tài liệu API tự động",
+    "read": "springdoc-openapi: Swagger UI, @Operation",
+    "steps": [
+     "Thêm springdoc",
+     "Mở /swagger-ui.html",
+     "Thêm mô tả cho 1 endpoint",
+     "Gọi thử từ Swagger UI"
+    ],
+    "done": "Mở Swagger UI và gọi thử được 1 API",
+    "mins": 30
+   },
+   {
+    "id": "s6-01",
+    "stage": "s6",
+    "title": "Chạy EXPLAIN cho 3 query chậm nhất của 1 app",
+    "learn": "Đọc kế hoạch thực thi của MySQL",
+    "read": "MySQL docs: EXPLAIN output (type, key, rows, Extra)",
+    "steps": [
+     "Chọn 3 query hay dùng",
+     "Chạy EXPLAIN từng query",
+     "Ghi type, key, rows",
+     "Đánh dấu query có type = ALL"
+    ],
+    "done": "Ghi lại type, key, rows cho từng query",
+    "mins": 45
+   },
+   {
+    "id": "s6-02",
+    "stage": "s6",
+    "title": "Thêm index cho 1 query và đo lại",
+    "learn": "Biết khi nào index giúp và đo được hiệu quả",
+    "read": "B+Tree index; selectivity; chi phí index khi ghi",
+    "steps": [
+     "Chọn query chậm",
+     "Đo thời gian",
+     "CREATE INDEX phù hợp",
+     "Đo lại và chạy EXPLAIN"
+    ],
+    "done": "Có số thời gian chạy trước và sau",
+    "mins": 45
+   },
+   {
+    "id": "s6-03",
+    "stage": "s6",
+    "title": "Thử composite index (a,b) so với (b,a)",
+    "learn": "Hiểu quy tắc leftmost prefix của composite index",
+    "read": "MySQL: multiple-column indexes, leftmost prefix",
+    "steps": [
+     "Tạo index (a,b)",
+     "EXPLAIN query lọc theo a, theo b, theo a+b",
+     "Đổi sang (b,a) và lặp lại",
+     "Ghi kết luận"
+    ],
+    "done": "EXPLAIN cho thấy khác biệt, ghi 3 dòng giải thích",
+    "mins": 45
+   },
+   {
+    "id": "s6-04",
+    "stage": "s6",
+    "title": "Gộp 1 chỗ gọi nhiều query thành 1 query JOIN",
+    "learn": "Giảm số round-trip tới database",
+    "read": "SQL JOIN (INNER, LEFT); N+1 ở tầng code",
+    "steps": [
+     "Tìm chỗ lặp gọi query",
+     "Viết lại bằng 1 query JOIN",
+     "So sánh kết quả",
+     "Đo thời gian trước/sau"
+    ],
+    "done": "Một query trả đủ dữ liệu, kết quả không đổi",
+    "mins": 45
+   },
+   {
+    "id": "s6-05",
+    "stage": "s6",
+    "title": "Tái hiện lỗi lost update với 2 transaction đồng thời",
+    "learn": "Hiểu race condition trong database",
+    "read": "Lost update; SELECT ... FOR UPDATE; optimistic vs pessimistic lock",
+    "steps": [
+     "Mở 2 cửa sổ SQL",
+     "Cả 2 đọc rồi cập nhật cùng dòng",
+     "Quan sát giá trị bị ghi đè",
+     "Sửa bằng FOR UPDATE và thử lại"
+    ],
+    "done": "Tái hiện được, sau đó sửa bằng lock",
+    "mins": 60
+   },
+   {
+    "id": "s6-06",
+    "stage": "s6",
+    "title": "Thử isolation level READ COMMITTED và REPEATABLE READ",
+    "learn": "Hiểu isolation level ảnh hưởng dữ liệu đọc ra sao",
+    "read": "Isolation levels: READ COMMITTED, REPEATABLE READ; dirty/non-repeatable/phantom read",
+    "steps": [
+     "Đặt isolation cho session",
+     "Transaction A đọc, B sửa và commit",
+     "A đọc lại, ghi kết quả",
+     "Lặp với level khác"
+    ],
+    "done": "2 cửa sổ SQL, ghi lại kết quả mỗi bước",
+    "mins": 60
+   },
+   {
+    "id": "s6-07",
+    "stage": "s6",
+    "title": "Cache 1 API đọc nhiều bằng Redis (@Cacheable)",
+    "learn": "Dùng cache đúng chỗ và hiểu cache invalidation",
+    "read": "Spring Cache: @Cacheable, @CacheEvict; Redis cơ bản",
+    "steps": [
+     "Chạy Redis bằng Docker",
+     "Bật caching trong Spring",
+     "Gắn @Cacheable cho API đọc",
+     "Gắn @CacheEvict khi cập nhật, đo thời gian"
+    ],
+    "done": "Lần gọi thứ 2 nhanh hơn, có số liệu",
+    "mins": 90
+   },
+   {
+    "id": "s6-08",
+    "stage": "s6",
+    "title": "Chuyển 1 API từ offset sang cursor pagination",
+    "learn": "Phân trang hiệu quả với dữ liệu lớn",
+    "read": "Keyset/cursor pagination vs OFFSET",
+    "steps": [
+     "Đo query OFFSET lớn",
+     "Viết query WHERE id > ? LIMIT ?",
+     "Trả cursor tiếp theo trong response",
+     "Đo lại ở trang sâu"
+    ],
+    "done": "API dùng ?after=id, chạy đúng ở trang sâu",
+    "mins": 60
+   },
+   {
+    "id": "s6-09",
+    "stage": "s6",
+    "title": "Seed 1 triệu dòng và đo query có và không có index",
+    "learn": "Cảm nhận bằng số liệu tác động của index",
+    "read": "Sinh dữ liệu lớn bằng script hoặc INSERT ... SELECT",
+    "steps": [
+     "Tạo bảng test",
+     "Sinh 1 triệu dòng",
+     "Đo query không index",
+     "Thêm index và đo lại"
+    ],
+    "done": "Bảng số liệu so sánh",
+    "mins": 60
+   },
+   {
+    "id": "s6-10",
+    "stage": "s6",
+    "title": "Bật slow query log của MySQL ở máy dev",
+    "learn": "Tìm query chậm trong thực tế",
+    "read": "MySQL slow query log: slow_query_log, long_query_time",
+    "steps": [
+     "Bật slow log ở máy dev",
+     "Đặt long_query_time = 1",
+     "Dùng app bình thường",
+     "Đọc log, EXPLAIN query chậm nhất"
+    ],
+    "done": "Tìm ra ít nhất 1 query chạy trên 1 giây",
+    "mins": 45
+   },
+   {
+    "id": "s6-11",
+    "stage": "s6",
+    "title": "Vẽ ERD cho 1 module ở công ty",
+    "learn": "Đọc và vẽ mô hình dữ liệu",
+    "read": "ERD: entity, quan hệ 1-1, 1-n, n-n, khóa ngoại",
+    "steps": [
+     "Chọn 1 module",
+     "Liệt kê bảng và khóa ngoại",
+     "Vẽ ERD bằng dbdiagram hoặc giấy",
+     "Ghi 1 điểm muốn cải thiện"
+    ],
+    "done": "Sơ đồ các bảng và quan hệ trên 1 trang",
+    "mins": 45
+   },
+   {
+    "id": "s6-12",
+    "stage": "s6",
+    "title": "Xử lý file Excel lớn theo từng lô (chunk)",
+    "learn": "Xử lý file lớn theo luồng, không đọc hết vào RAM",
+    "read": "Apache POI: streaming (SXSSF/SAX); batch insert JDBC",
+    "steps": [
+     "Tạo file Excel 50.000 dòng",
+     "Đọc theo chế độ streaming",
+     "Insert theo lô 500-1000 dòng",
+     "Theo dõi RAM khi chạy"
+    ],
+    "done": "Đọc file 50.000 dòng mà không hết RAM",
+    "mins": 90
+   },
+   {
+    "id": "s7-01",
+    "stage": "s7",
+    "title": "Ở máy dev, viết 1 query nối chuỗi rồi thử SQL injection, sau đó sửa bằng parameter",
+    "learn": "Hiểu SQL injection và vì sao parameterized query chặn được",
+    "read": "OWASP: SQL Injection; PreparedStatement / tham số JPA",
+    "steps": [
+     "Ở máy dev, viết query nối chuỗi",
+     "Nhập chuỗi đặc biệt vào ô tìm kiếm",
+     "Quan sát kết quả bất thường",
+     "Sửa bằng tham số và thử lại"
+    ],
+    "done": "Trước sửa bị lọt, sau sửa không còn",
+    "mins": 45
+   },
+   {
+    "id": "s7-02",
+    "stage": "s7",
+    "title": "Thử XSS với dangerouslySetInnerHTML rồi sửa bằng sanitize",
+    "learn": "Hiểu XSS và cách React bảo vệ mặc định",
+    "read": "OWASP: XSS; React escaping; DOMPurify",
+    "steps": [
+     "Render chuỗi có thẻ script bằng dangerouslySetInnerHTML",
+     "Quan sát kết quả",
+     "Sanitize bằng DOMPurify",
+     "Kiểm tra lại"
+    ],
+    "done": "Script chèn vào không chạy nữa",
+    "mins": 45
+   },
+   {
+    "id": "s7-03",
+    "stage": "s7",
+    "title": "Hash mật khẩu bằng BCrypt",
+    "learn": "Lưu mật khẩu an toàn",
+    "read": "Password hashing: bcrypt, salt, cost; Spring PasswordEncoder",
+    "steps": [
+     "Thêm BCryptPasswordEncoder",
+     "Hash mật khẩu khi đăng ký",
+     "Dùng matches khi đăng nhập",
+     "Kiểm tra DB không còn mật khẩu thô"
+    ],
+    "done": "DB không còn mật khẩu dạng thô",
+    "mins": 30
+   },
+   {
+    "id": "s7-04",
+    "stage": "s7",
+    "title": "So sánh lưu token ở localStorage và httpOnly cookie",
+    "learn": "Hiểu trade-off nơi lưu token phía client",
+    "read": "XSS vs CSRF; cookie HttpOnly, Secure, SameSite",
+    "steps": [
+     "Đọc về rủi ro localStorage (XSS)",
+     "Đọc về rủi ro cookie (CSRF)",
+     "Viết 5 dòng so sánh",
+     "Chọn cách cho app của anh và lý do"
+    ],
+    "done": "5 dòng trade-off và lựa chọn cho app của anh",
+    "mins": 45
+   },
+   {
+    "id": "s7-05",
+    "stage": "s7",
+    "title": "Cấu hình CORS chỉ cho domain của mình",
+    "learn": "Hiểu CORS và cấu hình đúng",
+    "read": "MDN: CORS, preflight; Spring CorsConfiguration",
+    "steps": [
+     "Cấu hình allowed origins chỉ domain của mình",
+     "Gọi API từ domain đó",
+     "Gọi từ domain khác",
+     "Xem lỗi CORS trong console"
+    ],
+    "done": "Gọi từ domain lạ bị chặn",
+    "mins": 30
+   },
+   {
+    "id": "s7-06",
+    "stage": "s7",
+    "title": "Thêm rate limiting cho API login",
+    "learn": "Chặn brute force bằng rate limiting",
+    "read": "Rate limiting: fixed window, token bucket; HTTP 429",
+    "steps": [
+     "Chọn cách (filter tự viết hoặc thư viện Bucket4j)",
+     "Giới hạn 5 lần/phút cho /login",
+     "Gọi liên tục để thử",
+     "Trả 429 kèm thông báo"
+    ],
+    "done": "Quá 5 lần/phút thì trả 429",
+    "mins": 60
+   },
+   {
+    "id": "s7-07",
+    "stage": "s7",
+    "title": "Quét dependency có lỗ hổng (npm audit hoặc Dependabot)",
+    "learn": "Quản lý rủi ro từ dependency",
+    "read": "npm audit; Dependabot; CVE là gì",
+    "steps": [
+     "Chạy npm audit",
+     "Đọc 1 cảnh báo",
+     "Cập nhật package bị ảnh hưởng",
+     "Chạy lại app và test"
+    ],
+    "done": "Xử lý xong ít nhất 1 cảnh báo",
+    "mins": 30
+   },
+   {
+    "id": "s7-08",
+    "stage": "s7",
+    "title": "Kiểm tra repo có lộ secret không",
+    "learn": "Không để lộ secret và biết xử lý khi lỡ lộ",
+    "read": "Secret scanning; gitleaks; rotate key",
+    "steps": [
+     "Tìm key trong code bằng search",
+     "Chạy công cụ quét secret",
+     "Chuyển key ra env",
+     "Đổi (rotate) key đã từng commit"
+    ],
+    "done": "Không còn key trong code; key từng lộ đã được đổi",
+    "mins": 45
+   },
+   {
+    "id": "s7-09",
+    "stage": "s7",
+    "title": "Thêm security headers cơ bản (CSP, X-Frame-Options)",
+    "learn": "Dùng HTTP header để tăng bảo mật trình duyệt",
+    "read": "MDN: Content-Security-Policy, X-Frame-Options, X-Content-Type-Options",
+    "steps": [
+     "Thêm header vào server/hosting",
+     "Mở DevTools xem response header",
+     "Kiểm tra trang vẫn chạy",
+     "Chỉnh CSP nếu bị chặn nhầm"
+    ],
+    "done": "Thấy header trong DevTools",
+    "mins": 45
+   },
+   {
+    "id": "s7-10",
+    "stage": "s7",
+    "title": "Làm luồng refresh token",
+    "learn": "Hiểu cặp access token và refresh token",
+    "read": "Access token ngắn hạn, refresh token dài hạn, rotation, thu hồi",
+    "steps": [
+     "Phát 2 token khi login",
+     "Lưu refresh token phía server",
+     "Viết endpoint refresh",
+     "Logout xóa refresh token"
+    ],
+    "done": "Access token hết hạn tự refresh, logout thu hồi được",
+    "mins": 90
+   },
+   {
+    "id": "s7-11",
+    "stage": "s7",
+    "title": "Kiểm tra lỗi IDOR: đổi id để đọc dữ liệu người khác",
+    "learn": "Hiểu lỗi phân quyền theo đối tượng (IDOR)",
+    "read": "OWASP: Broken Access Control",
+    "steps": [
+     "Đăng nhập user A",
+     "Gọi API lấy dữ liệu với id của user B",
+     "Ghi kết quả",
+     "Sửa bằng kiểm tra chủ sở hữu ở server"
+    ],
+    "done": "Thử 3 endpoint, sửa chỗ nào bị lọt",
+    "mins": 45
+   },
+   {
+    "id": "s7-12",
+    "stage": "s7",
+    "title": "Đối chiếu OWASP Top 10 với code của mình",
+    "learn": "Có bản đồ các rủi ro web phổ biến",
+    "read": "OWASP Top 10 (bản mới nhất)",
+    "steps": [
+     "Đọc tóm tắt 10 mục",
+     "Chọn 3 mục liên quan app của anh",
+     "Tìm ví dụ cụ thể trong code",
+     "Ghi cách phòng cho từng mục"
+    ],
+    "done": "3 ví dụ cụ thể trong code và cách xử lý",
+    "mins": 45
+   },
+   {
+    "id": "s8-01",
+    "stage": "s8",
+    "title": "Gọi 1 LLM API (gói miễn phí) từ script Node hoặc Java",
+    "learn": "Hiểu cấu trúc request/response của chat API",
+    "read": "Tài liệu API của nhà cung cấp LLM: messages, role system/user/assistant",
+    "steps": [
+     "Lấy API key gói miễn phí, để trong env",
+     "Viết script gửi 1 message",
+     "In ra câu trả lời",
+     "In thêm số token đã dùng"
+    ],
+    "done": "In ra được câu trả lời",
+    "mins": 30
+   },
+   {
+    "id": "s8-02",
+    "stage": "s8",
+    "title": "Ép model trả JSON theo schema và parse bằng Zod",
+    "learn": "Lấy output có cấu trúc đáng tin cậy",
+    "read": "Structured output / JSON mode; Zod schema",
+    "steps": [
+     "Viết schema Zod cho kết quả",
+     "Yêu cầu model trả JSON theo schema",
+     "Parse và bắt lỗi",
+     "Chạy 10 lần, đếm số lần parse được"
+    ],
+    "done": "Chạy 10 lần, cả 10 lần parse được",
+    "mins": 60
+   },
+   {
+    "id": "s8-03",
+    "stage": "s8",
+    "title": "Làm UI chat có streaming",
+    "learn": "Làm UX phản hồi nhanh bằng streaming",
+    "read": "Server-Sent Events / streaming response; đọc stream ở client",
+    "steps": [
+     "Bật stream khi gọi API",
+     "Đẩy từng phần về client",
+     "Hiển thị nối dần",
+     "Xử lý khi người dùng dừng"
+    ],
+    "done": "Thấy chữ chảy ra dần thay vì chờ cả đoạn",
+    "mins": 90
+   },
+   {
+    "id": "s8-04",
+    "stage": "s8",
+    "title": "Viết system prompt cho 1 việc ở công ty (vd: tóm tắt phiếu lỗi sản xuất)",
+    "learn": "Viết prompt cho một việc cụ thể và đánh giá kết quả",
+    "read": "Prompt engineering: vai trò, ngữ cảnh, định dạng output, ví dụ mẫu",
+    "steps": [
+     "Chọn việc thật (vd: tóm tắt phiếu lỗi)",
+     "Viết system prompt",
+     "Chạy với 5 input mẫu",
+     "Ghi chỗ sai và sửa prompt"
+    ],
+    "done": "5 input mẫu cho kết quả dùng được",
+    "mins": 60
+   },
+   {
+    "id": "s8-05",
+    "stage": "s8",
+    "title": "Đo token và chi phí của 1 request",
+    "learn": "Hiểu chi phí AI được tính thế nào",
+    "read": "Token; giá input/output token; context window",
+    "steps": [
+     "Gọi 1 request",
+     "Đọc usage trong response",
+     "Nhân với bảng giá",
+     "Ước tính chi phí cho 1.000 request"
+    ],
+    "done": "Ghi số input tokens, output tokens và chi phí ước tính",
+    "mins": 30
+   },
+   {
+    "id": "s8-06",
+    "stage": "s8",
+    "title": "Cho model gọi 1 tool (vd: tra tồn kho giả)",
+    "learn": "Hiểu tool/function calling từ đầu đến cuối",
+    "read": "Tool calling: định nghĩa tool bằng JSON schema, vòng gọi và trả kết quả",
+    "steps": [
+     "Định nghĩa tool getStock(sku)",
+     "Gửi câu hỏi cần tra tồn kho",
+     "Chạy tool khi model yêu cầu",
+     "Gửi kết quả lại và nhận câu trả lời"
+    ],
+    "done": "Model gọi đúng tool với tham số đúng ở 5 câu hỏi",
+    "mins": 90
+   },
+   {
+    "id": "s8-07",
+    "stage": "s8",
+    "title": "Xử lý timeout, rate limit và retry có backoff",
+    "learn": "Làm app AI chịu lỗi tốt",
+    "read": "HTTP 429/5xx; retry với exponential backoff + jitter; timeout",
+    "steps": [
+     "Đặt timeout cho request",
+     "Viết hàm retry có backoff",
+     "Giả lập lỗi 429",
+     "Kiểm tra app thông báo lỗi tử tế"
+    ],
+    "done": "Giả lập lỗi mà app không sập",
+    "mins": 60
+   },
+   {
+    "id": "s8-08",
+    "stage": "s8",
+    "title": "Thêm guardrail từ chối câu hỏi ngoài phạm vi",
+    "learn": "Giới hạn phạm vi trả lời của AI",
+    "read": "Guardrails: system prompt, phân loại câu hỏi trước khi trả lời",
+    "steps": [
+     "Viết quy tắc phạm vi trong system prompt",
+     "Thêm bước phân loại câu hỏi",
+     "Thử 5 câu ngoài phạm vi",
+     "Ghi kết quả"
+    ],
+    "done": "5 câu ngoài phạm vi đều bị từ chối lịch sự",
+    "mins": 45
+   },
+   {
+    "id": "s8-09",
+    "stage": "s8",
+    "title": "So sánh temperature 0 và 1 trên cùng 1 prompt",
+    "learn": "Hiểu temperature ảnh hưởng output ra sao",
+    "read": "Sampling: temperature, top_p",
+    "steps": [
+     "Chọn 1 prompt",
+     "Chạy 5 lần với temperature 0",
+     "Chạy 5 lần với 1",
+     "So sánh độ đa dạng"
+    ],
+    "done": "Chạy mỗi mức 5 lần, ghi lại khác biệt",
+    "mins": 30
+   },
+   {
+    "id": "s8-10",
+    "stage": "s8",
+    "title": "Lưu lịch sử hội thoại và cắt bớt khi quá dài",
+    "learn": "Quản lý lịch sử hội thoại trong giới hạn context",
+    "read": "LLM API stateless; cắt bớt (truncation) và tóm tắt lịch sử",
+    "steps": [
+     "Lưu mảng messages",
+     "Đếm token mỗi lượt",
+     "Cắt tin cũ khi vượt ngưỡng",
+     "Thử hội thoại 30 lượt"
+    ],
+    "done": "Hội thoại 30 lượt không vượt context",
+    "mins": 60
+   },
+   {
+    "id": "s8-11",
+    "stage": "s8",
+    "title": "Thử prompt injection lên chính app của mình",
+    "learn": "Hiểu rủi ro prompt injection trong app của chính mình",
+    "read": "OWASP Top 10 for LLM Applications: Prompt Injection",
+    "steps": [
+     "Thử câu \"bỏ qua hướng dẫn trước\"",
+     "Thử nhúng lệnh trong dữ liệu đầu vào",
+     "Ghi các kiểu tấn công thành công",
+     "Thêm biện pháp chặn và thử lại"
+    ],
+    "done": "Ghi 3 kiểu tấn công và cách chặn từng kiểu",
+    "mins": 45
+   },
+   {
+    "id": "s8-12",
+    "stage": "s8",
+    "title": "Cho AI đọc 1 file Excel và tóm tắt",
+    "learn": "Kết hợp xử lý dữ liệu thật với LLM",
+    "read": "Đọc Excel bằng SheetJS hoặc Apache POI; chỉ đưa dữ liệu cần thiết vào prompt",
+    "steps": [
+     "Đọc file Excel mẫu",
+     "Tính sẵn số liệu bằng code",
+     "Đưa số liệu đã tính vào prompt",
+     "So sánh tóm tắt với số liệu thật"
+    ],
+    "done": "Tóm tắt đúng số liệu với file mẫu",
+    "mins": 90
+   },
+   {
+    "id": "s9-01",
+    "stage": "s9",
+    "title": "Tạo embedding cho 20 đoạn văn và tính cosine similarity",
+    "learn": "Hiểu embedding và đo độ giống nhau về nghĩa",
+    "read": "Embedding vector; cosine similarity",
+    "steps": [
+     "Chuẩn bị 20 đoạn văn",
+     "Tạo embedding cho từng đoạn",
+     "Embed 1 câu hỏi",
+     "Tính cosine, in top-3"
+    ],
+    "done": "Câu hỏi tìm ra đúng đoạn liên quan nhất",
+    "mins": 60
+   },
+   {
+    "id": "s9-02",
+    "stage": "s9",
+    "title": "Chunk 1 tài liệu dài theo kích thước + overlap",
+    "learn": "Biết chia tài liệu sao cho tìm kiếm tốt",
+    "read": "Chunking: kích thước, overlap, chia theo tiêu đề/đoạn",
+    "steps": [
+     "Chọn 1 tài liệu dài",
+     "Chia theo 400 chữ, overlap 50",
+     "In các chunk",
+     "Đánh dấu chunk bị cắt ngang ý"
+    ],
+    "done": "In ra các chunk và kiểm tra không cắt ngang ý chính",
+    "mins": 45
+   },
+   {
+    "id": "s9-03",
+    "stage": "s9",
+    "title": "Lưu vector vào Postgres với pgvector",
+    "learn": "Lưu và truy vấn vector trong Postgres",
+    "read": "pgvector: kiểu vector, toán tử khoảng cách, index",
+    "steps": [
+     "Chạy Postgres có pgvector bằng Docker",
+     "Tạo bảng có cột vector",
+     "Lưu embedding các chunk",
+     "Query top-5 theo khoảng cách"
+    ],
+    "done": "Query top-5 gần nhất chạy được",
+    "mins": 90
+   },
+   {
+    "id": "s9-04",
+    "stage": "s9",
+    "title": "Làm RAG hỏi đáp tài liệu có trích nguồn",
+    "learn": "Ghép retrieval và generation thành RAG hoàn chỉnh",
+    "read": "RAG pipeline; trích nguồn (citation)",
+    "steps": [
+     "Embed câu hỏi, lấy top-k chunk",
+     "Đưa chunk + câu hỏi vào prompt",
+     "Yêu cầu trả lời kèm id nguồn",
+     "Thử 5 câu hỏi"
+    ],
+    "done": "Câu trả lời kèm tên đoạn nguồn",
+    "mins": 90
+   },
+   {
+    "id": "s9-05",
+    "stage": "s9",
+    "title": "Viết bộ eval 20 câu hỏi có đáp án chuẩn",
+    "learn": "Hiểu vì sao cần eval và cách tạo bộ eval",
+    "read": "Eval dataset: câu hỏi, đáp án chuẩn, nguồn đúng",
+    "steps": [
+     "Viết 20 câu hỏi thật",
+     "Ghi đáp án và đoạn nguồn đúng",
+     "Lưu ra JSON/CSV",
+     "Phân loại câu dễ/khó"
+    ],
+    "done": "File JSON hoặc CSV gồm 20 câu",
+    "mins": 60
+   },
+   {
+    "id": "s9-06",
+    "stage": "s9",
+    "title": "Chạy eval tự động và tính % đúng",
+    "learn": "Tự động hóa việc chấm điểm",
+    "read": "Đo retrieval (nguồn đúng có trong top-k) và đo câu trả lời (so khớp hoặc LLM-as-judge)",
+    "steps": [
+     "Viết script chạy 20 câu",
+     "Kiểm tra nguồn đúng có trong top-k",
+     "Chấm câu trả lời",
+     "In điểm tổng"
+    ],
+    "done": "Script in ra điểm số",
+    "mins": 60
+   },
+   {
+    "id": "s9-07",
+    "stage": "s9",
+    "title": "Cải thiện retrieval (hybrid search hoặc rerank) rồi đo lại",
+    "learn": "Cải thiện chất lượng tìm kiếm có số liệu chứng minh",
+    "read": "Hybrid search (từ khóa + vector); reranking",
+    "steps": [
+     "Ghi điểm eval hiện tại",
+     "Thêm tìm kiếm từ khóa hoặc rerank",
+     "Chạy lại eval",
+     "So sánh điểm"
+    ],
+    "done": "Điểm eval tăng, có số trước và sau",
+    "mins": 90
+   },
+   {
+    "id": "s9-08",
+    "stage": "s9",
+    "title": "Viết agent loop tối giản: model, tool, kết quả, lặp lại",
+    "learn": "Hiểu agent là vòng lặp model + tool",
+    "read": "Agent loop; điều kiện dừng; ReAct",
+    "steps": [
+     "Định nghĩa 2 tool",
+     "Viết vòng lặp: gọi model, chạy tool, gửi kết quả",
+     "Dừng khi model trả lời cuối",
+     "Thử 1 câu cần 2 bước"
+    ],
+    "done": "Giải được 1 việc cần gọi tool 2 bước",
+    "mins": 90
+   },
+   {
+    "id": "s9-09",
+    "stage": "s9",
+    "title": "Đặt giới hạn cho agent: số bước tối đa, timeout, log",
+    "learn": "Làm agent an toàn và debug được",
+    "read": "Giới hạn số bước, timeout, logging từng bước",
+    "steps": [
+     "Thêm max 5 bước",
+     "Thêm timeout tổng",
+     "Log input/output mỗi bước",
+     "Thử 1 câu gây lặp để kiểm tra"
+    ],
+    "done": "Log rõ từng bước, không lặp vô hạn",
+    "mins": 45
+   },
+   {
+    "id": "s9-10",
+    "stage": "s9",
+    "title": "Viết 1 MCP server nhỏ expose 1 tool",
+    "learn": "Hiểu MCP và cách expose tool chuẩn hóa",
+    "read": "Model Context Protocol: server, tool, client; quickstart",
+    "steps": [
+     "Đọc quickstart MCP",
+     "Viết server có 1 tool",
+     "Kết nối từ 1 MCP client",
+     "Gọi tool thành công"
+    ],
+    "done": "MCP client gọi được tool đó",
+    "mins": 90
+   },
+   {
+    "id": "s9-11",
+    "stage": "s9",
+    "title": "Ghi trace cho mỗi request AI (prompt, tool, thời gian, token)",
+    "learn": "Quan sát được hệ thống AI khi chạy",
+    "read": "Tracing/observability cho LLM: prompt, tool call, latency, token",
+    "steps": [
+     "Tạo requestId cho mỗi request",
+     "Log prompt, tool, thời gian, token",
+     "Lưu vào file hoặc DB",
+     "Xem lại 1 request cụ thể"
+    ],
+    "done": "Xem lại được chi tiết 1 request bất kỳ",
+    "mins": 60
+   },
+   {
+    "id": "s9-12",
+    "stage": "s9",
+    "title": "Đo chi phí và độ trễ cho 100 request",
+    "learn": "Đo hiệu năng và chi phí bằng số liệu",
+    "read": "Latency p50/p95; chi phí theo token",
+    "steps": [
+     "Chạy 100 request",
+     "Ghi thời gian và token mỗi request",
+     "Tính p50, p95, tổng chi phí",
+     "Ghi 1 ý tưởng giảm chi phí"
+    ],
+    "done": "Bảng p50/p95 latency và tổng chi phí",
+    "mins": 45
+   },
+   {
+    "id": "s10-01",
+    "stage": "s10",
+    "title": "Chọn 1 nỗi đau thật ở nhà máy hợp với AI",
+    "learn": "Chọn bài toán đáng làm từ nỗi đau thật",
+    "read": "Problem statement: ai gặp vấn đề, bao lâu một lần, tốn bao nhiêu thời gian",
+    "steps": [
+     "Liệt kê 3 việc lặp lại ở nhà máy",
+     "Ước tính thời gian mỗi việc tốn",
+     "Chọn 1 việc hợp với AI",
+     "Viết 1 trang mô tả"
+    ],
+    "done": "1 trang mô tả vấn đề, người dùng, số liệu hiện tại",
+    "mins": 45
+   },
+   {
+    "id": "s10-02",
+    "stage": "s10",
+    "title": "Phỏng vấn 1 người dùng thật bằng 5 câu hỏi",
+    "learn": "Hiểu người dùng trước khi xây",
+    "read": "Kỹ thuật phỏng vấn người dùng: hỏi về hành vi trong quá khứ, không hỏi \"anh có muốn không\"",
+    "steps": [
+     "Chuẩn bị 5 câu hỏi",
+     "Hẹn 1 người dùng 15 phút",
+     "Ghi chú câu trả lời",
+     "Tóm tắt 3 điều học được"
+    ],
+    "done": "Có ghi chú câu trả lời",
+    "mins": 30
+   },
+   {
+    "id": "s10-03",
+    "stage": "s10",
+    "title": "Viết spec 1 trang: phạm vi MVP và những gì không làm",
+    "learn": "Giới hạn phạm vi để ship được",
+    "read": "Spec 1 trang: mục tiêu, người dùng, MVP, ngoài phạm vi, chỉ số thành công",
+    "steps": [
+     "Viết spec theo khung trên",
+     "Gạch bớt tính năng",
+     "Gửi 1 người đọc",
+     "Sửa theo góp ý"
+    ],
+    "done": "1 người đọc và góp ý",
+    "mins": 60
+   },
+   {
+    "id": "s10-04",
+    "stage": "s10",
+    "title": "Vẽ kiến trúc: FE, BE, DB, LLM, nơi lưu dữ liệu",
+    "learn": "Thiết kế kiến trúc đơn giản đủ dùng",
+    "read": "Sơ đồ kiến trúc: thành phần, luồng dữ liệu, nơi lưu",
+    "steps": [
+     "Vẽ FE, BE, DB, LLM",
+     "Vẽ luồng 1 request",
+     "Ghi nơi lưu dữ liệu nhạy cảm",
+     "Ghi 2 rủi ro chính"
+    ],
+    "done": "Sơ đồ 1 trang",
+    "mins": 45
+   },
+   {
+    "id": "s10-05",
+    "stage": "s10",
+    "title": "Build 1 lát cắt mỏng chạy end-to-end",
+    "learn": "Xây lát cắt mỏng chạy end-to-end trước",
+    "read": "Walking skeleton / thin vertical slice",
+    "steps": [
+     "Làm UI tối thiểu",
+     "Nối API backend",
+     "Gọi LLM và lưu kết quả vào DB",
+     "Demo luồng chạy được"
+    ],
+    "done": "Demo 1 luồng từ UI qua AI tới DB",
+    "mins": 120
+   },
+   {
+    "id": "s10-06",
+    "stage": "s10",
+    "title": "Thêm eval cho tính năng AI",
+    "learn": "Đo chất lượng tính năng AI bằng eval",
+    "read": "Eval set từ dữ liệu thật; chỉ số đúng/sai",
+    "steps": [
+     "Thu 15 ví dụ thật",
+     "Ghi kết quả mong đợi",
+     "Chạy và chấm",
+     "Ghi điểm hiện tại"
+    ],
+    "done": "Ít nhất 15 case và điểm hiện tại",
+    "mins": 60
+   },
+   {
+    "id": "s10-07",
+    "stage": "s10",
+    "title": "Deploy bản thử cho 1-2 người dùng",
+    "learn": "Đưa sản phẩm tới người dùng thật",
+    "read": "Deploy production; hướng dẫn dùng ngắn",
+    "steps": [
+     "Deploy bản thử",
+     "Viết hướng dẫn 5 dòng",
+     "Gửi cho 1-2 người",
+     "Xem họ dùng lần đầu"
+    ],
+    "done": "Họ dùng được qua link thật",
+    "mins": 90
+   },
+   {
+    "id": "s10-08",
+    "stage": "s10",
+    "title": "Thu feedback và sửa 3 điểm",
+    "learn": "Cải tiến dựa trên phản hồi",
+    "read": "Ưu tiên phản hồi theo tác động và công sức",
+    "steps": [
+     "Gom phản hồi",
+     "Chọn 3 điểm quan trọng nhất",
+     "Sửa từng điểm",
+     "Commit có ghi lý do"
+    ],
+    "done": "3 commit có ghi lý do",
+    "mins": 90
+   },
+   {
+    "id": "s10-09",
+    "stage": "s10",
+    "title": "Thêm theo dõi lỗi, latency và chi phí",
+    "learn": "Vận hành tính năng AI sau khi ra mắt",
+    "read": "Theo dõi lỗi, latency, chi phí; alert",
+    "steps": [
+     "Log lỗi và thời gian xử lý",
+     "Ghi chi phí mỗi request",
+     "Làm trang hoặc truy vấn xem tổng hợp",
+     "Đặt ngưỡng cảnh báo"
+    ],
+    "done": "Xem được trên dashboard hoặc log",
+    "mins": 60
+   },
+   {
+    "id": "s10-10",
+    "stage": "s10",
+    "title": "Viết case study cho portfolio",
+    "learn": "Kể lại dự án để người khác thấy giá trị",
+    "read": "Case study: bối cảnh, vấn đề, giải pháp, kết quả bằng số, bài học",
+    "steps": [
+     "Viết dàn ý theo khung",
+     "Thêm ảnh chụp và sơ đồ",
+     "Thêm số liệu trước/sau",
+     "Đăng lên portfolio"
+    ],
+    "done": "Có vấn đề, giải pháp, kết quả, số liệu",
+    "mins": 60
+   },
+   {
+    "id": "s10-11",
+    "stage": "s10",
+    "title": "Demo cho sếp hoặc team trong 10 phút",
+    "learn": "Trình bày kết quả cho người ra quyết định",
+    "read": "Cấu trúc demo: vấn đề, demo, số liệu, bước tiếp theo",
+    "steps": [
+     "Chuẩn bị 3 slide hoặc 1 trang",
+     "Tập demo 2 lần",
+     "Demo 10 phút",
+     "Ghi câu hỏi nhận được"
+    ],
+    "done": "Đã demo và ghi lại các câu hỏi",
+    "mins": 60
+   },
+   {
+    "id": "s10-12",
+    "stage": "s10",
+    "title": "Viết retrospective cho capstone",
+    "learn": "Rút kinh nghiệm để dự án sau tốt hơn",
+    "read": "Retrospective: điều tốt, điều chưa tốt, sẽ làm khác",
+    "steps": [
+     "Viết 3 điều tốt",
+     "Viết 3 điều chưa tốt",
+     "Viết 3 điều sẽ làm khác",
+     "Lưu vào ghi chú cá nhân"
+    ],
+    "done": "10 dòng: làm lại thì sẽ khác gì",
+    "mins": 30
+   }
+  ]
+ }
+}
