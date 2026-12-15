@@ -1,0 +1,574 @@
+[
+ {
+  "id": "linux",
+  "type": "legend",
+  "icon": "🐧",
+  "hook": "Năm 21 tuổi, một sinh viên viết hệ điều hành \"cho vui\". Giờ nó chạy trên 100% top 500 siêu máy tính.",
+  "title": "Linux: dự án \"chỉ là hobby\"",
+  "story": "Năm 1991, Linus Torvalds, sinh viên Đại học Helsinki, đăng lên một diễn đàn rằng mình đang viết một hệ điều hành, \"just a hobby, won't be big and professional\". Anh public code sớm, người khác vào dùng, báo lỗi rồi gửi patch. Hiện nay Linux chạy trên đa số server, mọi điện thoại Android và toàn bộ top 500 siêu máy tính.",
+  "flow": [
+   "Tò mò: OS chạy thế nào?",
+   "Tự viết bản nhỏ nhất",
+   "Public sớm cho người khác dùng",
+   "Nhận feedback, sửa",
+   "Cộng đồng lớn dần"
+  ],
+  "lesson": "Người giỏi không đợi \"đủ giỏi\" rồi mới làm. Họ làm bản nhỏ, public sớm và lớn lên nhờ feedback.",
+  "quest": "Push project đang làm lên GitHub ở chế độ public, kèm README 5 dòng: nó là gì, chạy thế nào, ảnh chụp màn hình."
+ },
+ {
+  "id": "git",
+  "type": "legend",
+  "icon": "🌳",
+  "hook": "Git bắt đầu được viết ngày 3/4/2005. Chỉ 4 ngày sau, nó đã tự quản lý được code của chính mình.",
+  "title": "Git: sinh ra từ nỗi đau thật",
+  "story": "Năm 2005, cộng đồng Linux mất quyền dùng miễn phí công cụ quản lý source BitKeeper. Linus Torvalds tự viết công cụ mới, và chỉ vài ngày sau Git đã self-hosting, tức là dùng Git để quản lý chính code của Git. Thiết kế cốt lõi: mỗi commit là một snapshot toàn bộ project, không phải một bản diff.",
+  "flow": [
+   "Gặp vấn đề thật",
+   "Chốt yêu cầu: nhanh, phân tán",
+   "Build bản tối thiểu",
+   "Tự dùng hằng ngày (dogfooding)"
+  ],
+  "lesson": "Tool tốt nhất thường sinh ra từ một nỗi đau có thật mà chính người làm phải chịu mỗi ngày.",
+  "quest": "Ghi ra 1 việc lặp đi lặp lại ở công ty mà anh thấy phiền nhất (ví dụ nhập Excel tay). Phác 3 bước để tool hóa nó."
+ },
+ {
+  "id": "javascript",
+  "type": "legend",
+  "icon": "⚡",
+  "hook": "Ngôn ngữ anh code mỗi ngày được tạo ra trong 10 ngày, và vẫn mang vết sẹo của 10 ngày đó tới hôm nay.",
+  "title": "JavaScript: 10 ngày, 30 năm",
+  "story": "Tháng 5/1995, Brendan Eich ở Netscape tạo ra bản đầu của JavaScript trong khoảng 10 ngày vì công ty cần ship gấp. Ngôn ngữ chạy được ngay, nhưng vài quyết định vội như typeof null === 'object' hay ép kiểu với == vẫn còn tới hôm nay, vì sửa sẽ làm vỡ hàng triệu website.",
+  "flow": [
+   "Deadline gấp",
+   "Ship nhanh bản chạy được",
+   "Hàng triệu người dùng",
+   "Không thể sửa lỗi thiết kế"
+  ],
+  "lesson": "Ship nhanh có giá trị, nhưng một số quyết định sẽ sống rất lâu: public API, DB schema, tên field. Những chỗ đó đáng để chậm lại suy nghĩ.",
+  "quest": "Mở 1 bảng DB hoặc 1 API anh từng thiết kế. Tìm 1 tên field hoặc kiểu dữ liệu mà giờ anh muốn đổi, ghi lại lý do."
+ },
+ {
+  "id": "python",
+  "type": "legend",
+  "icon": "🐍",
+  "hook": "Python bắt đầu là một dự án giết thời gian trong kỳ nghỉ Giáng sinh năm 1989.",
+  "title": "Python: dự án kỳ nghỉ",
+  "story": "Guido van Rossum muốn có việc để làm trong tuần lễ Giáng sinh năm 1989, nên bắt đầu viết một ngôn ngữ mới và đặt tên theo show hài Monty Python. Ông kiên trì phát triển nó suốt nhiều năm. Ngày nay Python là ngôn ngữ chính của AI và data.",
+  "flow": [
+   "Ý tưởng nhỏ",
+   "Bắt đầu ngay, không đợi",
+   "Kiên trì nhiều năm",
+   "Thành nền tảng của AI"
+  ],
+  "lesson": "Thứ tạo khác biệt không phải là có nhiều ý tưởng, mà là kiên trì với một ý tưởng đủ lâu.",
+  "quest": "Không mở project mới. Ghi 1 ý tưởng đang làm anh ngứa tay vào list \"để sau\", rồi làm 1 commit cho main quest."
+ },
+ {
+  "id": "vite",
+  "type": "legend",
+  "icon": "⚡",
+  "hook": "Vite, tool anh dùng mỗi ngày, ra đời vì một người chán cảnh ngồi chờ dev server khởi động.",
+  "title": "Vite: dám hỏi lại điều hiển nhiên",
+  "story": "Trước đây, dev server phải bundle toàn bộ project rồi mới chạy được, project càng lớn càng chờ lâu. Năm 2020, Evan You đặt câu hỏi: có thật sự cần bundle hết không? Trình duyệt hiện đại đã hiểu ES modules, nên Vite chỉ biên dịch đúng file mà trình duyệt yêu cầu. Dev server gần như khởi động tức thì. Khi build production, Vite vẫn bundle như bình thường.",
+  "flow": [
+   "Dev server chậm",
+   "Hỏi lại: có cần bundle hết?",
+   "Dùng native ES modules",
+   "Chỉ compile file được yêu cầu",
+   "Khởi động gần như tức thì"
+  ],
+  "lesson": "Đột phá thường đến từ việc hỏi lại một giả định mà ai cũng mặc nhiên chấp nhận. Muốn hỏi được thì phải hiểu tool chạy thế nào bên dưới.",
+  "quest": "Chạy npm run dev một project Vite, mở Network tab: thấy từng file .tsx được tải riêng lẻ. Rồi chạy npm run build và xem thư mục dist chỉ còn vài file. Ghi 3 dòng giải thích vì sao khác nhau."
+ },
+ {
+  "id": "redux",
+  "type": "legend",
+  "icon": "🔁",
+  "hook": "Redux ra đời vì một người cần demo \"du hành thời gian\" cho bài talk của mình.",
+  "title": "Redux: deadline là động lực",
+  "story": "Năm 2015, Dan Abramov chuẩn bị bài talk \"Hot Reloading with Time Travel\" ở React Europe. Để demo được việc tua lại state, anh viết một thư viện nhỏ dựa trên ý tưởng reducer. Thư viện đó là Redux, và nó trở thành chuẩn quản lý state của React suốt nhiều năm.",
+  "flow": [
+   "Hứa demo trước khán giả",
+   "Có deadline cứng",
+   "Build để kịp demo",
+   "Ra một thư viện lớn"
+  ],
+  "lesson": "Một deadline công khai trước mặt người khác là áp lực rất mạnh. Không ai quản lý thì tự tạo khán giả cho mình.",
+  "quest": "Nhắn cho 1 người bạn: \"Chủ nhật này mình demo cho bạn xem [tính năng X]\". Gửi ngay, đừng chỉ nghĩ."
+ },
+ {
+  "id": "nodejs",
+  "type": "legend",
+  "icon": "🟢",
+  "hook": "Người tạo ra Node.js từng lên sân khấu kể 10 điều ông hối hận về chính Node.",
+  "title": "Node.js: dám nhận sai",
+  "story": "Năm 2009, Ryan Dahl giới thiệu Node.js. Một trong những cảm hứng của ông là thanh tiến trình upload file trên Flickr: trình duyệt phải hỏi server liên tục chỉ để biết upload tới đâu. Ông muốn I/O không chặn (non-blocking). Năm 2018, ông có bài talk \"10 Things I Regret About Node.js\" rồi viết Deno để sửa những điều đó.",
+  "flow": [
+   "Thấy một chuyện bất tiện",
+   "Làm ra Node.js",
+   "Nhìn lại, nhận lỗi công khai",
+   "Làm lại tốt hơn (Deno)"
+  ],
+  "lesson": "Người giỏi review code cũ của mình một cách thẳng thắn. Biết mình sai ở đâu là dấu hiệu đã lên level.",
+  "quest": "Viết 3 dòng \"Điều mình hối hận\" về code của một project cũ, và với mỗi điều, nếu làm lại thì sẽ làm khác thế nào."
+ },
+ {
+  "id": "flappy",
+  "type": "legend",
+  "icon": "🐦",
+  "hook": "Một dev Việt làm game trong vài ngày, rồi nó đứng top App Store toàn thế giới.",
+  "title": "Flappy Bird: nhỏ mà hoàn chỉnh",
+  "story": "Nguyễn Hà Đông làm Flappy Bird trong vài ngày và phát hành năm 2013. Game chỉ có một thao tác là chạm, nhưng cảm giác chơi được chăm chút kỹ. Đầu năm 2014, nó đứng top bảng xếp hạng App Store và được cả thế giới nhắc tới.",
+  "flow": [
+   "Ý tưởng cực đơn giản",
+   "Làm xong trong vài ngày",
+   "Chăm chút cảm giác dùng",
+   "Ship"
+  ],
+  "lesson": "Một thứ nhỏ nhưng hoàn chỉnh và đã ship luôn thắng một thứ hoành tráng mà còn dang dở.",
+  "quest": "Chọn feature nhỏ nhất của main quest mà xong được trong hôm nay. Làm xong và commit hoặc deploy nó."
+ },
+ {
+  "id": "hopper",
+  "type": "legend",
+  "icon": "🐛",
+  "hook": "\"Bug\" đầu tiên được ghi nhận là một con bướm đêm thật, mắc kẹt trong máy tính năm 1947.",
+  "title": "Grace Hopper: debug có hệ thống",
+  "story": "Năm 1947, đội vận hành máy Harvard Mark II tìm thấy một con bướm đêm kẹt trong relay và dán nó vào sổ log với dòng \"First actual case of bug being found\". Grace Hopper là người làm câu chuyện này nổi tiếng. Bà cũng làm ra một trong những compiler đầu tiên (A-0, năm 1952), khi nhiều người vẫn tin máy tính chỉ biết làm toán.",
+  "flow": [
+   "Ghi nhận triệu chứng",
+   "Tìm đúng chỗ hỏng",
+   "Ghi log nguyên nhân",
+   "Sửa và phòng lặp lại"
+  ],
+  "lesson": "Debug giỏi là thói quen ghi chép: triệu chứng gì, nguyên nhân gốc là gì, sửa ra sao. Lần sau gặp lại sẽ nhanh gấp 10 lần.",
+  "quest": "Lần tới gặp bug, viết bug log 3 dòng: triệu chứng, nguyên nhân gốc, cách fix. Lưu vào 1 file bug-log.md."
+ },
+ {
+  "id": "instagram",
+  "type": "legend",
+  "icon": "📸",
+  "hook": "Instagram chỉ có 13 nhân viên khi được Facebook mua với giá 1 tỷ đô.",
+  "title": "Instagram: cắt bớt để thắng",
+  "story": "Instagram khởi đầu là Burbn, một app check-in có rất nhiều tính năng. Nhóm sáng lập thấy người dùng chỉ thực sự thích đăng ảnh, nên cắt gần hết phần còn lại và tập trung vào ảnh. Tháng 4/2012, Facebook mua Instagram với giá 1 tỷ đô, khi công ty mới có 13 người.",
+  "flow": [
+   "App nhiều tính năng",
+   "Đo xem user thích gì",
+   "Cắt bỏ phần còn lại",
+   "Làm thật tốt 1 thứ"
+  ],
+  "lesson": "Bớt tính năng mới là chỗ khó. Tập trung vào thứ người dùng thật sự cần thì đi nhanh hơn làm tất cả.",
+  "quest": "Liệt kê mọi feature dự định của main quest. Gạch bỏ một nửa, chỉ giữ những cái quan trọng nhất."
+ },
+ {
+  "id": "whatsapp",
+  "type": "legend",
+  "icon": "💬",
+  "hook": "WhatsApp được bán với giá 19 tỷ đô khi chỉ có khoảng 55 nhân viên.",
+  "title": "WhatsApp: chọn đúng tool",
+  "story": "Năm 2014, Facebook mua WhatsApp với giá khoảng 19 tỷ đô. Lúc đó app có hơn 400 triệu người dùng mỗi tháng nhưng công ty chỉ khoảng 55 người. Một lý do họ làm được là chọn Erlang, ngôn ngữ sinh ra cho hệ thống viễn thông cần chịu tải cao và gần như không được sập.",
+  "flow": [
+   "Hiểu bài toán (nhắn tin)",
+   "Chọn tech hợp bài toán",
+   "Team nhỏ vận hành",
+   "Scale hàng trăm triệu user"
+  ],
+  "lesson": "Chọn tech theo bài toán, không theo trend. Mỗi lựa chọn công nghệ đều nên trả lời được câu \"tại sao\".",
+  "quest": "Viết 3 dòng: tại sao công ty anh dùng Spring Boot + MySQL? Nếu được chọn lại từ đầu thì anh có đổi gì không, vì sao?"
+ },
+ {
+  "id": "svelte",
+  "type": "legend",
+  "icon": "🔥",
+  "hook": "Một người làm đồ họa cho báo đã tạo ra framework khiến dân frontend phải nghĩ lại cách làm việc.",
+  "title": "Svelte: background khác là lợi thế",
+  "story": "Rich Harris làm graphics editor ở báo The Guardian, chuyên làm các bài báo tương tác. Vì cần trang tải thật nhanh, anh tạo ra Svelte (2016): một framework xử lý phần lớn công việc lúc compile thay vì chạy ở trình duyệt. Góc nhìn từ nghề làm báo giúp anh thấy điều mà người khác bỏ qua.",
+  "flow": [
+   "Background khác thường",
+   "Thấy vấn đề người khác bỏ qua",
+   "Giải pháp mới (compile-time)",
+   "Ảnh hưởng cả cộng đồng"
+  ],
+  "lesson": "Background khác thường là vũ khí. Dân QA chuyển sang dev nhìn ra edge case mà dev thuần thường bỏ sót.",
+  "quest": "Dùng mắt QA: viết test case cho 1 feature của anh, gồm 3 happy path và 3 edge case (rỗng, quá dài, bấm 2 lần...)."
+ },
+ {
+  "id": "typescript",
+  "type": "legend",
+  "icon": "🔷",
+  "hook": "Người tạo ra TypeScript trước đó đã làm Turbo Pascal, Delphi và C#.",
+  "title": "TypeScript: 40 năm một nghề",
+  "story": "Anders Hejlsberg viết Turbo Pascal từ đầu thập niên 1980, sau đó dẫn dắt Delphi, rồi là kiến trúc sư chính của C#. Năm 2012, ông cùng đội ở Microsoft ra mắt TypeScript. Bốn thập kỷ chỉ đào sâu một mảng: ngôn ngữ lập trình và compiler.",
+  "flow": [
+   "Chọn 1 mảng",
+   "Đào sâu nhiều năm",
+   "Mỗi sản phẩm tốt hơn cái trước",
+   "Thành chuyên gia đỉnh cao"
+  ],
+  "lesson": "Đi sâu một mảng lâu dài đánh bại việc nhảy từ mảng này sang mảng khác.",
+  "quest": "Bật \"strict\": true cho 1 module trong project TypeScript của anh và sửa hết lỗi type xuất hiện."
+ },
+ {
+  "id": "www",
+  "type": "legend",
+  "icon": "🌐",
+  "hook": "Sếp đọc bản đề xuất World Wide Web và ghi lên bìa: \"Mơ hồ, nhưng thú vị\".",
+  "title": "Web: bắt đầu từ một đề xuất",
+  "story": "Năm 1989, Tim Berners-Lee ở CERN viết bản đề xuất \"Information Management: A Proposal\". Sếp của anh, Mike Sendall, ghi lên bìa \"Vague but exciting...\" và cho phép làm tiếp. Năm 1991, website đầu tiên chạy trên mạng.",
+  "flow": [
+   "Thấy vấn đề ở nơi làm việc",
+   "Viết đề xuất ngắn",
+   "Được cho phép thử",
+   "Làm demo chạy được"
+  ],
+  "lesson": "Ý tưởng ban đầu thường mơ hồ. Cứ viết ra, đưa cho người khác xem, rồi làm demo nhỏ.",
+  "quest": "Viết đề xuất 5 dòng cho 1 cải tiến ở công ty: vấn đề, giải pháp, lợi ích, công sức ước tính, bước đầu tiên."
+ },
+ {
+  "id": "frame",
+  "type": "fact",
+  "icon": "🎞️",
+  "hook": "Có thể bạn chưa biết: để mượt 60fps, mỗi frame anh chỉ có khoảng 16,7ms cho cả JS, layout lẫn paint.",
+  "title": "Ngân sách 16,7ms mỗi frame",
+  "story": "1000ms chia 60 frame ra khoảng 16,7ms mỗi frame. Trong khoảng đó trình duyệt phải chạy JS, tính style, layout, paint và composite. Một task JS chạy quá 50ms được gọi là long task, và đó là lúc UI bắt đầu giật, click bị trễ.",
+  "flow": [
+   "JavaScript",
+   "Style",
+   "Layout",
+   "Paint",
+   "Composite"
+  ],
+  "lesson": "Muốn UI mượt thì chia nhỏ việc nặng, tránh đọc layout ngay sau khi ghi (layout thrashing), và animate bằng transform/opacity.",
+  "quest": "Mở Chrome DevTools > Performance, record 5 giây khi dùng app của anh. Tìm 1 long task (góc đỏ) và xem hàm nào gây ra."
+ },
+ {
+  "id": "eventloop",
+  "type": "fact",
+  "icon": "🔄",
+  "hook": "log('A'); setTimeout(()=>log('B')); Promise.resolve().then(()=>log('C')); log('D'). In ra thứ tự nào?",
+  "title": "Event loop: microtask chạy trước",
+  "story": "Đáp án: A, D, C, B. Code đồng bộ chạy hết trước (A, D). Sau đó trình duyệt xả toàn bộ microtask queue, nơi chứa Promise (C). Chỉ khi đó mới tới macrotask như setTimeout (B), kể cả khi delay là 0.",
+  "flow": [
+   "Call stack chạy code đồng bộ",
+   "Xả hết microtask (Promise)",
+   "Render nếu cần",
+   "Lấy 1 macrotask (setTimeout)"
+  ],
+  "lesson": "setTimeout(fn, 0) không có nghĩa là chạy ngay. Hiểu thứ tự này giúp đọc được bug async và trả lời câu phỏng vấn kinh điển.",
+  "quest": "Tự viết 1 đoạn trộn setTimeout, Promise.then và async/await. Đoán output ra giấy trước rồi mới chạy để kiểm tra."
+ },
+ {
+  "id": "typeofnull",
+  "type": "fact",
+  "icon": "🕳️",
+  "hook": "Có thể bạn chưa biết: typeof null === 'object' là một bug từ bản JavaScript đầu tiên và không bao giờ được sửa.",
+  "title": "typeof null: bug sống 30 năm",
+  "story": "Trong bản cài đặt đầu tiên, mỗi giá trị JS mang một type tag, và tag của object là 0. Null được biểu diễn bằng con trỏ null, cũng toàn số 0, nên typeof null trả về 'object'. Đã có đề xuất sửa, nhưng bị từ chối vì sẽ làm vỡ quá nhiều website.",
+  "flow": [
+   "Type tag object = 0",
+   "null = con trỏ 0",
+   "typeof null → 'object'",
+   "Sửa sẽ vỡ web, nên giữ nguyên"
+  ],
+  "lesson": "Muốn kiểm tra object thì phải loại null ra trước: value !== null && typeof value === 'object'.",
+  "quest": "Viết hàm isPlainObject(v) trả true chỉ với object thường (không phải null, array hay Date). Test với 6 giá trị khác nhau."
+ },
+ {
+  "id": "float",
+  "type": "fact",
+  "icon": "🧮",
+  "hook": "0.1 + 0.2 === 0.3 trả về false. Nếu app tính tiền bằng double thì sớm muộn cũng lệch.",
+  "title": "0.1 + 0.2 ≠ 0.3",
+  "story": "Số thực được lưu theo chuẩn IEEE 754 ở hệ nhị phân, và 0.1 không biểu diễn chính xác được ở hệ 2, giống như 1/3 không viết hết được ở hệ 10. Kết quả là 0.1 + 0.2 = 0.30000000000000004. Ngôn ngữ nào dùng float/double cũng bị như vậy, kể cả Java.",
+  "flow": [
+   "Số thập phân",
+   "Đổi sang nhị phân",
+   "Bị làm tròn",
+   "Sai số tích lũy"
+  ],
+  "lesson": "Tiền tệ thì lưu bằng số nguyên (đơn vị nhỏ nhất) hoặc BigDecimal trong Java, và DECIMAL trong MySQL. Đừng dùng double hay FLOAT.",
+  "quest": "Tìm trong code công ty 1 chỗ tính tiền hoặc số lượng. Kiểm tra nó dùng double hay BigDecimal, cột DB là DECIMAL hay DOUBLE."
+ },
+ {
+  "id": "cors",
+  "type": "fact",
+  "icon": "🛂",
+  "hook": "Có thể bạn chưa biết: CORS do trình duyệt chặn chứ không phải server. Postman gọi được là vì vậy.",
+  "title": "CORS: người gác cổng là trình duyệt",
+  "story": "Với request đơn giản, server vẫn nhận và xử lý bình thường. Trình duyệt mới là bên quyết định có cho JavaScript đọc response hay không, dựa vào header Access-Control-Allow-Origin. Với request \"không đơn giản\" (có header custom, dùng PUT/DELETE...), trình duyệt gửi trước một request OPTIONS gọi là preflight; preflight bị từ chối thì request thật không được gửi.",
+  "flow": [
+   "JS gọi fetch sang domain khác",
+   "Trình duyệt gửi OPTIONS (preflight)",
+   "Server trả header Allow-*",
+   "Trình duyệt cho hoặc chặn JS đọc"
+  ],
+  "lesson": "Lỗi CORS phải sửa ở header phía server (ví dụ cấu hình CORS trong Spring), không sửa ở frontend.",
+  "quest": "Mở Network tab, tìm 1 request OPTIONS preflight trong app của anh. Đọc các header Access-Control-* của request và response."
+ },
+ {
+  "id": "jwt",
+  "type": "fact",
+  "icon": "🔓",
+  "hook": "Có thể bạn chưa biết: JWT chỉ được encode chứ không mã hóa. Ai cầm token cũng đọc được payload.",
+  "title": "JWT: ai cũng đọc được",
+  "story": "JWT gồm 3 phần header.payload.signature. Hai phần đầu chỉ là base64url, nên decode là đọc được ngay. Signature chỉ đảm bảo token không bị sửa, không giấu nội dung. Vì vậy tuyệt đối không bỏ password hay dữ liệu nhạy cảm vào payload.",
+  "flow": [
+   "Header (base64url)",
+   "Payload (base64url)",
+   "Signature = ký(header + payload)",
+   "Server verify chữ ký"
+  ],
+  "lesson": "Signature dùng để chống giả mạo, không dùng để che giấu. Đừng dán token thật lên các website lạ để decode.",
+  "quest": "Trong console trình duyệt, decode payload 1 JWT ở môi trường dev của anh: JSON.parse(atob(t.split('.')[1].replace(/-/g,'+').replace(/_/g,'/')))."
+ },
+ {
+  "id": "transactional",
+  "type": "fact",
+  "icon": "🪞",
+  "hook": "Gọi this.save() có @Transactional ngay trong cùng một class? Transaction sẽ không hề được mở.",
+  "title": "@Transactional và self-invocation",
+  "story": "Spring tạo transaction thông qua một proxy bọc quanh bean. Khi class khác gọi vào thì đi qua proxy nên có transaction. Nhưng nếu một method gọi method @Transactional khác trong cùng class bằng this, lời gọi đi thẳng vào object thật, bỏ qua proxy, và không có transaction nào cả.",
+  "flow": [
+   "Controller gọi service",
+   "Proxy mở transaction",
+   "service.a() gọi this.b()",
+   "b() đi vòng qua proxy, không có transaction"
+  ],
+  "lesson": "Đây là câu hỏi phỏng vấn Spring kinh điển. Cách sửa: tách method sang bean khác hoặc đặt @Transactional ở method được gọi từ bên ngoài.",
+  "quest": "Tìm trong code công ty 1 chỗ method gọi this.method() mà method được gọi có @Transactional. Ghi lại xem nó có bug này không."
+ },
+ {
+  "id": "nplus1",
+  "type": "fact",
+  "icon": "🐌",
+  "hook": "Một API list 100 đơn hàng có thể đang bắn 101 câu SQL mà anh không hề biết.",
+  "title": "N+1 query",
+  "story": "Với JPA/Hibernate, khi load 100 Order rồi gọi order.getItems() trong vòng lặp, lazy loading sẽ chạy thêm 1 query cho mỗi order: 1 query lấy danh sách cộng 100 query con. Data ít thì không thấy gì, lên production data thật là API chậm hẳn.",
+  "flow": [
+   "1 query lấy 100 order",
+   "Lặp từng order",
+   "Mỗi order thêm 1 query",
+   "Tổng cộng 101 query"
+  ],
+  "lesson": "Sửa bằng JOIN FETCH, @EntityGraph hoặc batch fetching. Luôn đếm số query của các API trả về danh sách.",
+  "quest": "Bật spring.jpa.show-sql=true, gọi 1 API list ở máy dev và đếm xem có bao nhiêu câu SQL được in ra."
+ },
+ {
+  "id": "index",
+  "type": "fact",
+  "icon": "📇",
+  "hook": "Query chậm 3 giây có thể còn 3ms chỉ nhờ một dòng CREATE INDEX.",
+  "title": "Index: mục lục của database",
+  "story": "Không có index, MySQL phải đọc từng dòng (full table scan), giống tìm một từ mà lật hết cuốn sách. Index B+Tree giống phần mục lục, nhảy thẳng tới đúng chỗ. Đổi lại, mỗi index làm thao tác ghi chậm hơn một chút và tốn thêm dung lượng.",
+  "flow": [
+   "Query có WHERE / JOIN",
+   "Có index? Nhảy thẳng tới dòng cần",
+   "Không có? Quét toàn bảng",
+   "EXPLAIN cho biết nó đang làm gì"
+  ],
+  "lesson": "Trong EXPLAIN, type = ALL nghĩa là đang quét toàn bảng. Index các cột hay dùng trong WHERE, JOIN và ORDER BY.",
+  "quest": "Chạy EXPLAIN cho 1 query thật ở công ty (trên DB dev). Ghi lại cột type, key và rows."
+ },
+ {
+  "id": "reactkey",
+  "type": "fact",
+  "icon": "🔑",
+  "hook": "Dùng index làm key trong React list có thể khiến ô input hiện chữ của dòng khác.",
+  "title": "key={index} và bug khó thấy",
+  "story": "React dùng key để biết phần tử nào là phần tử nào giữa các lần render. Nếu key là index, khi chèn thêm một item lên đầu list, mọi item bị lệch index nên React gán nhầm state, ví dụ chữ đang gõ trong input hay checkbox, sang item khác.",
+  "flow": [
+   "List dùng key = index",
+   "Chèn item lên đầu list",
+   "Index của mọi item bị lệch",
+   "State gắn nhầm item"
+  ],
+  "lesson": "Dùng id ổn định (id từ DB) làm key. key = index chỉ an toàn khi list không bao giờ thêm, xóa hay đổi thứ tự.",
+  "quest": "Tạo 1 list có input với key=index, gõ chữ vào dòng đầu rồi thêm item lên đầu list để tận mắt thấy bug. Sau đó sửa bằng id."
+ },
+ {
+  "id": "strictmode",
+  "type": "fact",
+  "icon": "👯",
+  "hook": "useEffect của anh chạy 2 lần ở môi trường dev? Đó không phải bug. React cố ý làm vậy.",
+  "title": "StrictMode chạy effect 2 lần",
+  "story": "Từ React 18, ở môi trường development, StrictMode cố ý mount, unmount rồi mount lại component để effect chạy hai lần. Mục đích là lộ ra những effect thiếu hàm cleanup, như quên hủy subscription, interval hay request. Ở production, effect chỉ chạy một lần.",
+  "flow": [
+   "Mount",
+   "Unmount giả lập (gọi cleanup)",
+   "Mount lại",
+   "Thiếu cleanup thì lộ bug"
+  ],
+  "lesson": "Đừng tắt StrictMode để \"sửa\". Hãy viết cleanup đúng: clearInterval, removeEventListener, AbortController cho fetch.",
+  "quest": "Tìm 1 useEffect có fetch trong code của anh và thêm AbortController để hủy request trong hàm cleanup."
+ },
+ {
+  "id": "tcp14kb",
+  "type": "fact",
+  "icon": "📦",
+  "hook": "Có thể bạn chưa biết: trang dưới khoảng 14KB có thể tải xong ngay trong lượt round-trip đầu tiên.",
+  "title": "Quy tắc 14KB",
+  "story": "Khi mới kết nối, TCP chưa biết mạng mạnh tới đâu nên chỉ gửi một lượng nhỏ trước (slow start). Thường là 10 gói, khoảng 14KB. Phần HTML và CSS quan trọng nằm gọn trong 14KB đầu thì trình duyệt có thể bắt đầu vẽ sớm hơn một vòng đi về mạng.",
+  "flow": [
+   "Mở kết nối TCP",
+   "Gửi đợt đầu khoảng 14KB",
+   "Chờ ACK",
+   "Mỗi đợt sau gửi nhiều hơn"
+  ],
+  "lesson": "Ưu tiên giữ nhỏ phần quan trọng nhất (HTML + CSS above-the-fold). Đó là lý do người ta inline critical CSS.",
+  "quest": "Mở Network tab trên portfolio của anh, xem kích thước (đã nén) của file HTML và CSS chính. Có dưới 14KB không?"
+ },
+ {
+  "id": "gitsnapshot",
+  "type": "fact",
+  "icon": "📸",
+  "hook": "Có thể bạn chưa biết: Git không lưu diff. Mỗi commit là một snapshot toàn bộ project.",
+  "title": "Git lưu snapshot, không lưu diff",
+  "story": "Mỗi commit trỏ tới một tree chứa toàn bộ file tại thời điểm đó. File nào không đổi thì Git chỉ trỏ lại blob cũ nên không tốn thêm chỗ. Còn diff mà anh thấy là do Git tính ra lúc hiển thị, khi so hai snapshot với nhau.",
+  "flow": [
+   "commit",
+   "tree (thư mục)",
+   "blob (nội dung file)",
+   "file không đổi thì dùng lại blob cũ"
+  ],
+  "lesson": "Hiểu snapshot thì branch, rebase hay reset không còn đáng sợ: chúng chỉ là con trỏ di chuyển giữa các snapshot.",
+  "quest": "Trong 1 repo, chạy git cat-file -p HEAD rồi git cat-file -p cho hash của tree để tự tay đi xem bên trong một commit."
+ },
+ {
+  "id": "r-deploy",
+  "type": "road",
+  "icon": "🚀",
+  "hook": "Muốn deploy app lên production lần đầu? Đây là 6 thứ anh cần.",
+  "title": "Muốn deploy lần đầu thì cần gì",
+  "story": "Deploy không phải phép màu. Đó là một chuỗi bước rõ ràng: code nằm trên Git, build ra file tĩnh hoặc bundle, cấu hình biến môi trường, đẩy lên hosting, trỏ domain, và biết đọc log khi có lỗi. Làm một lần trọn vẹn là anh hiểu hơn đọc 10 bài viết.",
+  "flow": [
+   "Git + GitHub",
+   "Build (npm run build)",
+   "Env variables",
+   "Hosting (Vercel)",
+   "Domain / DNS",
+   "Đọc logs khi lỗi"
+  ],
+  "lesson": "Production dạy những thứ dev environment không dạy được: env, cache, lỗi chỉ xảy ra khi đã deploy, và user thật.",
+  "quest": "Deploy 1 app nhỏ (hoặc portfolio) lên Vercel hôm nay và gửi link cho 1 người bạn."
+ },
+ {
+  "id": "r-ai",
+  "type": "road",
+  "icon": "🤖",
+  "hook": "Muốn thành AI Engineer? Không cần học lại toán từ đầu. Đây là lộ trình 5 bước.",
+  "title": "Muốn làm AI Engineer thì cần gì",
+  "story": "AI Engineer chủ yếu là kỹ sư phần mềm biết ghép LLM vào sản phẩm. Bắt đầu từ việc gọi API, ép model trả về JSON đúng schema, cho model gọi function (tool calling), tìm tài liệu liên quan để đưa vào prompt (RAG), và cuối cùng là đo xem nó đúng tới đâu (eval).",
+  "flow": [
+   "Gọi LLM API",
+   "Structured output (JSON)",
+   "Tool calling",
+   "RAG: embedding + vector search",
+   "Eval: đo độ đúng"
+  ],
+  "lesson": "Eval là phần phân biệt người làm demo với người làm sản phẩm. Không đo được thì không cải thiện được.",
+  "quest": "Viết 1 script gọi LLM (gói miễn phí) và bắt nó trả về JSON có 3 field cố định. Parse JSON đó và in ra."
+ },
+ {
+  "id": "r-senior-fe",
+  "type": "road",
+  "icon": "🏯",
+  "hook": "Từ junior lên senior frontend: không phải biết nhiều framework hơn, mà là 5 thứ này.",
+  "title": "Muốn lên Senior Frontend thì cần gì",
+  "story": "Senior không đo bằng số thư viện biết dùng. Họ hiểu trình duyệt render ra sao, thiết kế được state cho app lớn, viết test để dám refactor, làm UI dùng được cho mọi người (a11y), và giúp cả team code tốt hơn qua review và convention.",
+  "flow": [
+   "Rendering + performance",
+   "Kiến trúc state",
+   "Testing",
+   "Accessibility",
+   "Nâng cả team (review, convention)"
+  ],
+  "lesson": "Team anh chưa có automated test. Người đầu tiên mang test vào team là người tạo giá trị kiểu senior.",
+  "quest": "Cài Vitest và viết test đầu tiên cho 1 hàm util (format ngày, tính tổng...). Chạy cho tới khi thấy dòng PASS màu xanh."
+ },
+ {
+  "id": "r-spring",
+  "type": "road",
+  "icon": "🍃",
+  "hook": "Muốn viết API Spring Boot \"chuẩn công ty lớn\"? Checklist 5 tầng đây.",
+  "title": "Muốn viết Spring Boot API chuẩn thì cần gì",
+  "story": "Một API tử tế tách rõ các tầng: Controller nhận request, Service chứa nghiệp vụ, Repository nói chuyện với DB. Dữ liệu vào ra qua DTO có validation. Lỗi được xử lý tập trung ở một chỗ. Các thao tác ghi nằm trong transaction, và API danh sách luôn có phân trang.",
+  "flow": [
+   "Controller → Service → Repository",
+   "DTO + @Valid",
+   "@ControllerAdvice xử lý lỗi",
+   "@Transactional đúng chỗ",
+   "Pagination"
+  ],
+  "lesson": "Trả entity thẳng ra API là cách nhanh nhất để lộ dữ liệu và dính lỗi vòng lặp JSON. Luôn dùng DTO.",
+  "quest": "Thêm @Valid và 1 global exception handler (@RestControllerAdvice) cho 1 endpoint. Gửi request sai để thấy lỗi trả về gọn gàng."
+ },
+ {
+  "id": "r-codebase",
+  "type": "road",
+  "icon": "🗺️",
+  "hook": "Vào codebase lạ mà choáng? Người giỏi dùng 5 bước này để hiểu nó trong 1 tuần.",
+  "title": "Muốn đọc hiểu codebase lạ nhanh",
+  "story": "Đừng đọc từng file từ trên xuống. Trước tiên chạy được app, tìm điểm vào, rồi chọn một hành động của user và lần theo nó từ UI tới tận câu SQL. Vẽ lại đường đi đó ra giấy. Sau đó sửa một bug nhỏ để chứng minh mình đã hiểu.",
+  "flow": [
+   "Chạy được app",
+   "Tìm entry point",
+   "Trace 1 request từ đầu đến cuối",
+   "Vẽ sơ đồ",
+   "Sửa 1 bug nhỏ"
+  ],
+  "lesson": "Hiểu theo một lát cắt dọc (một tính năng từ UI tới DB) nhanh hơn nhiều so với đọc theo chiều ngang từng thư mục.",
+  "quest": "Chọn 1 nút bấm trong app công ty. Trace từ onClick tới API, tới service, tới câu SQL. Vẽ lại bằng 5 ô vuông."
+ },
+ {
+  "id": "r-debug",
+  "type": "road",
+  "icon": "🔍",
+  "hook": "Debug giỏi không phải nhờ đoán hay. Đó là một quy trình 5 bước.",
+  "title": "Muốn debug giỏi thì cần gì",
+  "story": "Người debug giỏi không đoán bừa. Họ làm cho bug xảy ra lại được, thu hẹp vùng nghi ngờ bằng cách chia đôi (comment nửa code, hoặc dùng git bisect để tìm commit gây lỗi), đặt giả thuyết, kiểm chứng bằng log hoặc debugger, rồi viết test để bug không quay lại.",
+  "flow": [
+   "Tái hiện được bug",
+   "Thu hẹp (chia đôi, git bisect)",
+   "Đặt giả thuyết",
+   "Kiểm chứng (log, debugger)",
+   "Fix + test chống tái phát"
+  ],
+  "lesson": "Nếu chưa tái hiện được bug thì chưa nên sửa. Fix khi chưa hiểu nguyên nhân thì bug sẽ quay lại.",
+  "quest": "Lần tới gặp bug, dùng breakpoint trong DevTools hoặc IntelliJ thay vì console.log. Xem biến tại đúng thời điểm lỗi xảy ra."
+ },
+ {
+  "id": "r-learn",
+  "type": "road",
+  "icon": "🧠",
+  "hook": "Muốn học một công nghệ mới trong 1 tuần mà không rơi vào tutorial hell?",
+  "title": "Muốn học tech mới mà không kẹt tutorial",
+  "story": "Đọc phần Getting Started khoảng 30 phút là đủ để bắt đầu. Sau đó build ngay thứ nhỏ nhất có thể. Vướng ở đâu thì tra docs đúng chỗ đó. Cuối tuần, viết lại từ đầu mà không nhìn code cũ, rồi giải thích lại bằng lời của mình. Chỗ nào giải thích không trôi là chỗ chưa hiểu.",
+  "flow": [
+   "Getting Started 30 phút",
+   "Build thứ nhỏ nhất",
+   "Vướng đâu tra docs đó",
+   "Viết lại không nhìn",
+   "Giải thích bằng lời"
+  ],
+  "lesson": "Não nhớ thứ nó phải tự lôi ra, không nhớ thứ nó chỉ đọc qua. Viết lại không nhìn là bài kiểm tra thật.",
+  "quest": "Chọn 1 khái niệm anh dùng mà chưa hiểu rõ. Viết 5 câu giải thích nó như đang dạy một người mới vào nghề."
+ },
+ {
+  "id": "r-interview",
+  "type": "road",
+  "icon": "🎯",
+  "hook": "Phỏng vấn Java backend 2 năm kinh nghiệm thường hỏi xoay quanh 5 vùng này.",
+  "title": "Muốn qua phỏng vấn Java backend",
+  "story": "Phần lớn câu hỏi rơi vào: Java core (OOP, Collections, equals/hashCode), Spring core (IoC, DI, bean scope), JPA và transaction, SQL cùng index, và system design cơ bản. Người phỏng vấn thích hỏi \"tại sao\" hơn là \"là gì\".",
+  "flow": [
+   "Java core + Collections",
+   "Spring: IoC, DI, Bean",
+   "JPA + Transaction",
+   "SQL + Index",
+   "System design cơ bản"
+  ],
+  "lesson": "Trả lời theo khung: định nghĩa, ví dụ từ dự án thật, rồi trade-off. Ví dụ thật ghi điểm hơn định nghĩa thuộc lòng.",
+  "quest": "Tự trả lời thành tiếng câu \"Bean scope trong Spring là gì, khi nào dùng prototype?\" trong 2 phút và ghi âm lại. Nghe lại rồi sửa."
+ }
+]
